@@ -1,0 +1,67 @@
+{
+ "case": {
+  "library": "httomo",
+  "method": "fbp",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "band16",
+  "gpus": 1,
+  "gpu_model": "v100s",
+  "params": [
+   [
+    "shift",
+    0.5
+   ]
+  ],
+  "id": "k11-52544-band16-httomo-fbp-pipeline-shift0.5-1xv100s"
+ },
+ "rep": 1,
+ "order_in_job": 18,
+ "status": "failed",
+ "exit_codes": [
+  1
+ ],
+ "launch_at": 1796747735.2922835,
+ "worker_exit_s": 0.57,
+ "node": "node-001",
+ "slurm_job": "job-035",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-013",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:35:35",
+ "gpu_use": [
+  {
+   "uuid": "device-013",
+   "peak_mib": 0,
+   "time_util_mib": [
+    [
+     1796747735.361,
+     0,
+     0
+    ]
+   ],
+   "mean_util_pct": 0.0
+  }
+ ],
+ "input": "$NEXUS/k11-52544.nxs",
+ "input_warmup": {
+  "seconds": 15.14,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$NEXUS/k11-52544/k11-52544-imaging.h5"
+  ]
+ },
+ "check_slice": null,
+ "workers": [
+  null
+ ],
+ "split": "none",
+ "failure_reason": "Worker exit 1"
+}

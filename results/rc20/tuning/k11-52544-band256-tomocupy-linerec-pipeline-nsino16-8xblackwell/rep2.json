@@ -1,0 +1,1815 @@
+{
+ "case": {
+  "library": "tomocupy",
+  "method": "linerec",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "band256",
+  "gpus": 8,
+  "gpu_model": "blackwell",
+  "params": [
+   [
+    "nsino",
+    16
+   ]
+  ],
+  "id": "k11-52544-band256-tomocupy-linerec-pipeline-nsino16-8xblackwell"
+ },
+ "rep": 2,
+ "order_in_job": 71,
+ "status": "ok",
+ "exit_codes": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "launch_at": 1796793741.2796123,
+ "worker_exit_s": 19.98,
+ "node": "node-006",
+ "slurm_job": "job-044",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-021",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "1",
+   "uuid": "device-022",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "2",
+   "uuid": "device-023",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "3",
+   "uuid": "device-024",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "4",
+   "uuid": "device-025",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "5",
+   "uuid": "device-026",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "6",
+   "uuid": "device-027",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "7",
+   "uuid": "device-028",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-09 05:22:41",
+ "gpu_use": [
+  {
+   "uuid": "device-021",
+   "peak_mib": 29089,
+   "time_util_mib": [
+    [
+     1796793741.38,
+     0,
+     0
+    ],
+    [
+     1796793741.922,
+     0,
+     0
+    ],
+    [
+     1796793742.425,
+     0,
+     1
+    ],
+    [
+     1796793742.958,
+     0,
+     1
+    ],
+    [
+     1796793743.506,
+     0,
+     1
+    ],
+    [
+     1796793744.061,
+     0,
+     1
+    ],
+    [
+     1796793744.624,
+     0,
+     3
+    ],
+    [
+     1796793745.128,
+     0,
+     29
+    ],
+    [
+     1796793745.63,
+     0,
+     15573
+    ],
+    [
+     1796793746.131,
+     0,
+     15573
+    ],
+    [
+     1796793746.631,
+     0,
+     15639
+    ],
+    [
+     1796793747.132,
+     0,
+     15647
+    ],
+    [
+     1796793747.632,
+     0,
+     15647
+    ],
+    [
+     1796793748.133,
+     0,
+     15647
+    ],
+    [
+     1796793748.633,
+     0,
+     15647
+    ],
+    [
+     1796793749.134,
+     0,
+     15647
+    ],
+    [
+     1796793749.634,
+     0,
+     15647
+    ],
+    [
+     1796793750.135,
+     36,
+     15647
+    ],
+    [
+     1796793750.635,
+     36,
+     15647
+    ],
+    [
+     1796793751.135,
+     0,
+     20649
+    ],
+    [
+     1796793751.636,
+     3,
+     21967
+    ],
+    [
+     1796793752.136,
+     0,
+     21967
+    ],
+    [
+     1796793752.637,
+     0,
+     21975
+    ],
+    [
+     1796793753.137,
+     0,
+     26525
+    ],
+    [
+     1796793753.638,
+     0,
+     26525
+    ],
+    [
+     1796793754.138,
+     0,
+     29089
+    ],
+    [
+     1796793754.639,
+     4,
+     29089
+    ],
+    [
+     1796793755.139,
+     9,
+     29089
+    ],
+    [
+     1796793755.639,
+     100,
+     29089
+    ],
+    [
+     1796793756.14,
+     100,
+     29089
+    ],
+    [
+     1796793756.64,
+     100,
+     29089
+    ],
+    [
+     1796793757.141,
+     100,
+     29089
+    ],
+    [
+     1796793757.641,
+     100,
+     29089
+    ],
+    [
+     1796793758.153,
+     30,
+     14007
+    ],
+    [
+     1796793760.745,
+     0,
+     13992
+    ]
+   ],
+   "mean_util_pct": 17.7
+  },
+  {
+   "uuid": "device-022",
+   "peak_mib": 29089,
+   "time_util_mib": [
+    [
+     1796793741.381,
+     0,
+     0
+    ],
+    [
+     1796793741.922,
+     0,
+     0
+    ],
+    [
+     1796793742.427,
+     0,
+     1
+    ],
+    [
+     1796793742.962,
+     0,
+     1
+    ],
+    [
+     1796793743.512,
+     0,
+     1
+    ],
+    [
+     1796793744.063,
+     0,
+     1
+    ],
+    [
+     1796793744.624,
+     0,
+     3
+    ],
+    [
+     1796793745.129,
+     0,
+     27
+    ],
+    [
+     1796793745.63,
+     0,
+     15573
+    ],
+    [
+     1796793746.131,
+     0,
+     15573
+    ],
+    [
+     1796793746.631,
+     0,
+     15639
+    ],
+    [
+     1796793747.132,
+     0,
+     15647
+    ],
+    [
+     1796793747.632,
+     0,
+     15647
+    ],
+    [
+     1796793748.133,
+     0,
+     15647
+    ],
+    [
+     1796793748.633,
+     0,
+     15647
+    ],
+    [
+     1796793749.134,
+     0,
+     15647
+    ],
+    [
+     1796793749.634,
+     0,
+     15647
+    ],
+    [
+     1796793750.135,
+     38,
+     15647
+    ],
+    [
+     1796793750.635,
+     38,
+     15647
+    ],
+    [
+     1796793751.135,
+     0,
+     20649
+    ],
+    [
+     1796793751.636,
+     1,
+     21967
+    ],
+    [
+     1796793752.136,
+     0,
+     21967
+    ],
+    [
+     1796793752.637,
+     9,
+     26525
+    ],
+    [
+     1796793753.137,
+     0,
+     26525
+    ],
+    [
+     1796793753.638,
+     0,
+     26525
+    ],
+    [
+     1796793754.138,
+     0,
+     29089
+    ],
+    [
+     1796793754.639,
+     7,
+     29089
+    ],
+    [
+     1796793755.139,
+     0,
+     29089
+    ],
+    [
+     1796793755.639,
+     100,
+     29089
+    ],
+    [
+     1796793756.14,
+     100,
+     29089
+    ],
+    [
+     1796793756.64,
+     100,
+     29089
+    ],
+    [
+     1796793757.141,
+     100,
+     29089
+    ],
+    [
+     1796793757.641,
+     100,
+     29089
+    ],
+    [
+     1796793758.168,
+     27,
+     14007
+    ],
+    [
+     1796793760.746,
+     0,
+     0
+    ]
+   ],
+   "mean_util_pct": 17.7
+  },
+  {
+   "uuid": "device-023",
+   "peak_mib": 29089,
+   "time_util_mib": [
+    [
+     1796793741.385,
+     0,
+     0
+    ],
+    [
+     1796793741.922,
+     0,
+     0
+    ],
+    [
+     1796793742.434,
+     0,
+     1
+    ],
+    [
+     1796793742.969,
+     0,
+     1
+    ],
+    [
+     1796793743.515,
+     0,
+     1
+    ],
+    [
+     1796793744.063,
+     0,
+     1
+    ],
+    [
+     1796793744.624,
+     0,
+     22
+    ],
+    [
+     1796793745.13,
+     0,
+     561
+    ],
+    [
+     1796793745.63,
+     0,
+     15573
+    ],
+    [
+     1796793746.131,
+     0,
+     15573
+    ],
+    [
+     1796793746.631,
+     0,
+     15639
+    ],
+    [
+     1796793747.132,
+     0,
+     15647
+    ],
+    [
+     1796793747.632,
+     0,
+     15647
+    ],
+    [
+     1796793748.133,
+     0,
+     15647
+    ],
+    [
+     1796793748.633,
+     0,
+     15647
+    ],
+    [
+     1796793749.134,
+     0,
+     15647
+    ],
+    [
+     1796793749.634,
+     0,
+     15647
+    ],
+    [
+     1796793750.135,
+     37,
+     15647
+    ],
+    [
+     1796793750.635,
+     37,
+     15647
+    ],
+    [
+     1796793751.136,
+     0,
+     20649
+    ],
+    [
+     1796793751.636,
+     3,
+     21967
+    ],
+    [
+     1796793752.136,
+     0,
+     21967
+    ],
+    [
+     1796793752.637,
+     0,
+     21975
+    ],
+    [
+     1796793753.137,
+     0,
+     26525
+    ],
+    [
+     1796793753.638,
+     0,
+     26525
+    ],
+    [
+     1796793754.138,
+     23,
+     29089
+    ],
+    [
+     1796793754.639,
+     4,
+     29089
+    ],
+    [
+     1796793755.139,
+     0,
+     29089
+    ],
+    [
+     1796793755.639,
+     100,
+     29089
+    ],
+    [
+     1796793756.14,
+     100,
+     29089
+    ],
+    [
+     1796793756.64,
+     100,
+     29089
+    ],
+    [
+     1796793757.141,
+     100,
+     29089
+    ],
+    [
+     1796793757.641,
+     100,
+     29089
+    ],
+    [
+     1796793758.181,
+     0,
+     13995
+    ],
+    [
+     1796793760.747,
+     0,
+     0
+    ]
+   ],
+   "mean_util_pct": 17.3
+  },
+  {
+   "uuid": "device-024",
+   "peak_mib": 29089,
+   "time_util_mib": [
+    [
+     1796793741.396,
+     0,
+     0
+    ],
+    [
+     1796793741.922,
+     0,
+     0
+    ],
+    [
+     1796793742.437,
+     0,
+     1
+    ],
+    [
+     1796793742.979,
+     0,
+     1
+    ],
+    [
+     1796793743.523,
+     0,
+     1
+    ],
+    [
+     1796793744.063,
+     0,
+     3
+    ],
+    [
+     1796793744.624,
+     0,
+     3
+    ],
+    [
+     1796793745.13,
+     0,
+     29
+    ],
+    [
+     1796793745.63,
+     0,
+     15573
+    ],
+    [
+     1796793746.131,
+     0,
+     15573
+    ],
+    [
+     1796793746.631,
+     0,
+     15639
+    ],
+    [
+     1796793747.132,
+     0,
+     15647
+    ],
+    [
+     1796793747.632,
+     0,
+     15647
+    ],
+    [
+     1796793748.133,
+     0,
+     15647
+    ],
+    [
+     1796793748.633,
+     0,
+     15647
+    ],
+    [
+     1796793749.134,
+     0,
+     15647
+    ],
+    [
+     1796793749.634,
+     0,
+     15647
+    ],
+    [
+     1796793750.135,
+     36,
+     15647
+    ],
+    [
+     1796793750.635,
+     36,
+     15647
+    ],
+    [
+     1796793751.136,
+     0,
+     20649
+    ],
+    [
+     1796793751.636,
+     3,
+     21967
+    ],
+    [
+     1796793752.136,
+     0,
+     21967
+    ],
+    [
+     1796793752.637,
+     3,
+     21975
+    ],
+    [
+     1796793753.137,
+     0,
+     26525
+    ],
+    [
+     1796793753.638,
+     0,
+     26525
+    ],
+    [
+     1796793754.138,
+     0,
+     29089
+    ],
+    [
+     1796793754.639,
+     4,
+     29089
+    ],
+    [
+     1796793755.139,
+     0,
+     29089
+    ],
+    [
+     1796793755.639,
+     100,
+     29089
+    ],
+    [
+     1796793756.14,
+     100,
+     29089
+    ],
+    [
+     1796793756.64,
+     100,
+     29089
+    ],
+    [
+     1796793757.141,
+     100,
+     29089
+    ],
+    [
+     1796793757.641,
+     100,
+     29089
+    ],
+    [
+     1796793758.194,
+     0,
+     14007
+    ],
+    [
+     1796793760.747,
+     0,
+     0
+    ]
+   ],
+   "mean_util_pct": 16.6
+  },
+  {
+   "uuid": "device-025",
+   "peak_mib": 29089,
+   "time_util_mib": [
+    [
+     1796793741.396,
+     0,
+     0
+    ],
+    [
+     1796793741.922,
+     0,
+     0
+    ],
+    [
+     1796793742.44,
+     0,
+     0
+    ],
+    [
+     1796793742.98,
+     0,
+     1
+    ],
+    [
+     1796793743.534,
+     0,
+     1
+    ],
+    [
+     1796793744.066,
+     0,
+     1
+    ],
+    [
+     1796793744.624,
+     0,
+     1
+    ],
+    [
+     1796793745.13,
+     0,
+     23
+    ],
+    [
+     1796793745.63,
+     0,
+     15573
+    ],
+    [
+     1796793746.131,
+     0,
+     15573
+    ],
+    [
+     1796793746.631,
+     0,
+     15639
+    ],
+    [
+     1796793747.132,
+     0,
+     15647
+    ],
+    [
+     1796793747.632,
+     0,
+     15647
+    ],
+    [
+     1796793748.133,
+     0,
+     15647
+    ],
+    [
+     1796793748.633,
+     0,
+     15647
+    ],
+    [
+     1796793749.134,
+     0,
+     15647
+    ],
+    [
+     1796793749.634,
+     0,
+     15647
+    ],
+    [
+     1796793750.135,
+     34,
+     15647
+    ],
+    [
+     1796793750.635,
+     34,
+     15647
+    ],
+    [
+     1796793751.136,
+     0,
+     20649
+    ],
+    [
+     1796793751.636,
+     5,
+     21967
+    ],
+    [
+     1796793752.137,
+     0,
+     21967
+    ],
+    [
+     1796793752.637,
+     4,
+     21975
+    ],
+    [
+     1796793753.137,
+     0,
+     26525
+    ],
+    [
+     1796793753.638,
+     0,
+     26525
+    ],
+    [
+     1796793754.138,
+     22,
+     29089
+    ],
+    [
+     1796793754.639,
+     4,
+     29089
+    ],
+    [
+     1796793755.139,
+     38,
+     29089
+    ],
+    [
+     1796793755.64,
+     100,
+     29089
+    ],
+    [
+     1796793756.14,
+     100,
+     29089
+    ],
+    [
+     1796793756.64,
+     100,
+     29089
+    ],
+    [
+     1796793757.141,
+     100,
+     29089
+    ],
+    [
+     1796793757.641,
+     100,
+     29089
+    ],
+    [
+     1796793758.201,
+     0,
+     14007
+    ],
+    [
+     1796793760.747,
+     0,
+     0
+    ]
+   ],
+   "mean_util_pct": 18.3
+  },
+  {
+   "uuid": "device-026",
+   "peak_mib": 29089,
+   "time_util_mib": [
+    [
+     1796793741.405,
+     0,
+     0
+    ],
+    [
+     1796793741.922,
+     0,
+     0
+    ],
+    [
+     1796793742.447,
+     0,
+     0
+    ],
+    [
+     1796793742.984,
+     0,
+     1
+    ],
+    [
+     1796793743.542,
+     0,
+     1
+    ],
+    [
+     1796793744.07,
+     0,
+     3
+    ],
+    [
+     1796793744.624,
+     0,
+     22
+    ],
+    [
+     1796793745.13,
+     0,
+     561
+    ],
+    [
+     1796793745.63,
+     0,
+     15573
+    ],
+    [
+     1796793746.131,
+     0,
+     15573
+    ],
+    [
+     1796793746.631,
+     0,
+     15639
+    ],
+    [
+     1796793747.132,
+     0,
+     15647
+    ],
+    [
+     1796793747.632,
+     0,
+     15647
+    ],
+    [
+     1796793748.133,
+     0,
+     15647
+    ],
+    [
+     1796793748.633,
+     0,
+     15647
+    ],
+    [
+     1796793749.134,
+     0,
+     15647
+    ],
+    [
+     1796793749.634,
+     0,
+     15647
+    ],
+    [
+     1796793750.135,
+     35,
+     15647
+    ],
+    [
+     1796793750.635,
+     35,
+     15647
+    ],
+    [
+     1796793751.136,
+     0,
+     20649
+    ],
+    [
+     1796793751.636,
+     4,
+     21967
+    ],
+    [
+     1796793752.137,
+     0,
+     21967
+    ],
+    [
+     1796793752.637,
+     0,
+     21975
+    ],
+    [
+     1796793753.137,
+     0,
+     26525
+    ],
+    [
+     1796793753.638,
+     0,
+     26525
+    ],
+    [
+     1796793754.138,
+     10,
+     29089
+    ],
+    [
+     1796793754.639,
+     4,
+     29089
+    ],
+    [
+     1796793755.139,
+     0,
+     29089
+    ],
+    [
+     1796793755.64,
+     100,
+     29089
+    ],
+    [
+     1796793756.14,
+     100,
+     29089
+    ],
+    [
+     1796793756.64,
+     100,
+     29089
+    ],
+    [
+     1796793757.141,
+     100,
+     29089
+    ],
+    [
+     1796793757.641,
+     100,
+     29089
+    ],
+    [
+     1796793758.201,
+     0,
+     14007
+    ],
+    [
+     1796793760.748,
+     0,
+     0
+    ]
+   ],
+   "mean_util_pct": 16.8
+  },
+  {
+   "uuid": "device-027",
+   "peak_mib": 29089,
+   "time_util_mib": [
+    [
+     1796793741.414,
+     0,
+     0
+    ],
+    [
+     1796793741.922,
+     0,
+     0
+    ],
+    [
+     1796793742.451,
+     0,
+     0
+    ],
+    [
+     1796793742.989,
+     0,
+     1
+    ],
+    [
+     1796793743.548,
+     0,
+     1
+    ],
+    [
+     1796793744.07,
+     0,
+     3
+    ],
+    [
+     1796793744.624,
+     0,
+     3
+    ],
+    [
+     1796793745.13,
+     0,
+     37
+    ],
+    [
+     1796793745.63,
+     0,
+     15573
+    ],
+    [
+     1796793746.131,
+     0,
+     15573
+    ],
+    [
+     1796793746.631,
+     0,
+     15639
+    ],
+    [
+     1796793747.132,
+     0,
+     15647
+    ],
+    [
+     1796793747.632,
+     0,
+     15647
+    ],
+    [
+     1796793748.133,
+     0,
+     15647
+    ],
+    [
+     1796793748.633,
+     0,
+     15647
+    ],
+    [
+     1796793749.134,
+     0,
+     15647
+    ],
+    [
+     1796793749.634,
+     16,
+     15647
+    ],
+    [
+     1796793750.135,
+     34,
+     15647
+    ],
+    [
+     1796793750.635,
+     29,
+     15647
+    ],
+    [
+     1796793751.136,
+     0,
+     20649
+    ],
+    [
+     1796793751.636,
+     0,
+     21967
+    ],
+    [
+     1796793752.137,
+     0,
+     21967
+    ],
+    [
+     1796793752.637,
+     6,
+     26525
+    ],
+    [
+     1796793753.137,
+     0,
+     26525
+    ],
+    [
+     1796793753.638,
+     0,
+     26525
+    ],
+    [
+     1796793754.138,
+     9,
+     29089
+    ],
+    [
+     1796793754.639,
+     5,
+     29089
+    ],
+    [
+     1796793755.139,
+     0,
+     29089
+    ],
+    [
+     1796793755.64,
+     100,
+     29089
+    ],
+    [
+     1796793756.14,
+     100,
+     29089
+    ],
+    [
+     1796793756.64,
+     100,
+     29089
+    ],
+    [
+     1796793757.141,
+     100,
+     29089
+    ],
+    [
+     1796793757.641,
+     100,
+     29089
+    ],
+    [
+     1796793758.201,
+     0,
+     14007
+    ],
+    [
+     1796793760.748,
+     7,
+     0
+    ]
+   ],
+   "mean_util_pct": 17.3
+  },
+  {
+   "uuid": "device-028",
+   "peak_mib": 29089,
+   "time_util_mib": [
+    [
+     1796793741.421,
+     0,
+     0
+    ],
+    [
+     1796793741.922,
+     0,
+     0
+    ],
+    [
+     1796793742.454,
+     0,
+     0
+    ],
+    [
+     1796793742.993,
+     0,
+     1
+    ],
+    [
+     1796793743.553,
+     0,
+     3
+    ],
+    [
+     1796793744.07,
+     0,
+     22
+    ],
+    [
+     1796793744.624,
+     0,
+     22
+    ],
+    [
+     1796793745.13,
+     0,
+     559
+    ],
+    [
+     1796793745.63,
+     0,
+     15573
+    ],
+    [
+     1796793746.131,
+     0,
+     15573
+    ],
+    [
+     1796793746.631,
+     0,
+     15639
+    ],
+    [
+     1796793747.132,
+     0,
+     15647
+    ],
+    [
+     1796793747.632,
+     0,
+     15647
+    ],
+    [
+     1796793748.133,
+     0,
+     15647
+    ],
+    [
+     1796793748.633,
+     0,
+     15647
+    ],
+    [
+     1796793749.134,
+     0,
+     15647
+    ],
+    [
+     1796793749.634,
+     8,
+     15647
+    ],
+    [
+     1796793750.135,
+     36,
+     15647
+    ],
+    [
+     1796793750.635,
+     33,
+     15647
+    ],
+    [
+     1796793751.136,
+     0,
+     20649
+    ],
+    [
+     1796793751.636,
+     0,
+     21967
+    ],
+    [
+     1796793752.137,
+     0,
+     21967
+    ],
+    [
+     1796793752.637,
+     2,
+     26525
+    ],
+    [
+     1796793753.138,
+     0,
+     26525
+    ],
+    [
+     1796793753.638,
+     0,
+     26525
+    ],
+    [
+     1796793754.138,
+     0,
+     29089
+    ],
+    [
+     1796793754.639,
+     4,
+     29089
+    ],
+    [
+     1796793755.139,
+     0,
+     29089
+    ],
+    [
+     1796793755.64,
+     100,
+     29089
+    ],
+    [
+     1796793756.14,
+     100,
+     29089
+    ],
+    [
+     1796793756.64,
+     100,
+     29089
+    ],
+    [
+     1796793757.141,
+     100,
+     29089
+    ],
+    [
+     1796793757.641,
+     100,
+     29089
+    ],
+    [
+     1796793758.201,
+     0,
+     14007
+    ],
+    [
+     1796793760.748,
+     0,
+     0
+    ]
+   ],
+   "mean_util_pct": 16.7
+  }
+ ],
+ "input": "$W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 8.02,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/tuning/runs/k11-52544-band256-tomocupy-linerec-pipeline-nsino16-8xblackwell/rep2/w4/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 0.153,
+    "pipeline": 19.759,
+    "sync": 0.003
+   },
+   "versions": {
+    "tomocupy": "1.1.0"
+   },
+   "notes": [],
+   "started_at": 1796793741.4325204,
+   "nsino_per_chunk": 16,
+   "command": "$W/agents/remeasure/envs/tomocupy/bin/tomocupy recon --file-name $W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5 --reconstruction-type full --reconstruction-algorithm linerec --rotation-axis 1277.1174 --fbp-filter ramp --start-row 952 --end-row 984 --save-format h5 --out-path-name $W/agents/remeasure/tuning/volumes/k11-52544-band256-tomocupy-linerec-pipeline-nsino16-8xblackwell/w0/rec --logs-home $W/agents/remeasure/tuning/runs/k11-52544-band256-tomocupy-linerec-pipeline-nsino16-8xblackwell/rep2/w0 --nsino-per-chunk 16",
+   "durable_at": 1796793761.19682,
+   "output_shape": [
+    32,
+    2560,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     19.759
+    ],
+    "sync": [
+     0.003
+    ]
+   },
+   "host_peak_gib": 8.11,
+   "finished_at": 1796793761.1988075
+  },
+  {
+   "stages": {
+    "startup": 0.152,
+    "pipeline": 17.7,
+    "sync": 0.003
+   },
+   "versions": {
+    "tomocupy": "1.1.0"
+   },
+   "notes": [],
+   "started_at": 1796793741.4322915,
+   "nsino_per_chunk": 16,
+   "command": "$W/agents/remeasure/envs/tomocupy/bin/tomocupy recon --file-name $W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5 --reconstruction-type full --reconstruction-algorithm linerec --rotation-axis 1277.1174 --fbp-filter ramp --start-row 984 --end-row 1016 --save-format h5 --out-path-name $W/agents/remeasure/tuning/volumes/k11-52544-band256-tomocupy-linerec-pipeline-nsino16-8xblackwell/w1/rec --logs-home $W/agents/remeasure/tuning/runs/k11-52544-band256-tomocupy-linerec-pipeline-nsino16-8xblackwell/rep2/w1 --nsino-per-chunk 16",
+   "durable_at": 1796793759.137392,
+   "output_shape": [
+    32,
+    2560,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     17.7
+    ],
+    "sync": [
+     0.003
+    ]
+   },
+   "host_peak_gib": 8.11,
+   "finished_at": 1796793759.1389222
+  },
+  {
+   "stages": {
+    "startup": 0.151,
+    "pipeline": 17.38,
+    "sync": 0.003
+   },
+   "versions": {
+    "tomocupy": "1.1.0"
+   },
+   "notes": [],
+   "started_at": 1796793741.4325066,
+   "nsino_per_chunk": 16,
+   "command": "$W/agents/remeasure/envs/tomocupy/bin/tomocupy recon --file-name $W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5 --reconstruction-type full --reconstruction-algorithm linerec --rotation-axis 1277.1174 --fbp-filter ramp --start-row 1016 --end-row 1048 --save-format h5 --out-path-name $W/agents/remeasure/tuning/volumes/k11-52544-band256-tomocupy-linerec-pipeline-nsino16-8xblackwell/w2/rec --logs-home $W/agents/remeasure/tuning/runs/k11-52544-band256-tomocupy-linerec-pipeline-nsino16-8xblackwell/rep2/w2 --nsino-per-chunk 16",
+   "durable_at": 1796793758.8172739,
+   "output_shape": [
+    32,
+    2560,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     17.38
+    ],
+    "sync": [
+     0.003
+    ]
+   },
+   "host_peak_gib": 8.11,
+   "finished_at": 1796793758.8192286
+  },
+  {
+   "stages": {
+    "startup": 0.148,
+    "pipeline": 18.988,
+    "sync": 0.002
+   },
+   "versions": {
+    "tomocupy": "1.1.0"
+   },
+   "notes": [],
+   "started_at": 1796793741.4326005,
+   "nsino_per_chunk": 16,
+   "command": "$W/agents/remeasure/envs/tomocupy/bin/tomocupy recon --file-name $W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5 --reconstruction-type full --reconstruction-algorithm linerec --rotation-axis 1277.1174 --fbp-filter ramp --start-row 1048 --end-row 1080 --save-format h5 --out-path-name $W/agents/remeasure/tuning/volumes/k11-52544-band256-tomocupy-linerec-pipeline-nsino16-8xblackwell/w3/rec --logs-home $W/agents/remeasure/tuning/runs/k11-52544-band256-tomocupy-linerec-pipeline-nsino16-8xblackwell/rep2/w3 --nsino-per-chunk 16",
+   "durable_at": 1796793760.4261634,
+   "output_shape": [
+    32,
+    2560,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     18.988
+    ],
+    "sync": [
+     0.002
+    ]
+   },
+   "host_peak_gib": 8.11,
+   "finished_at": 1796793760.428115
+  },
+  {
+   "stages": {
+    "startup": 0.16,
+    "pipeline": 18.335,
+    "sync": 0.002
+   },
+   "versions": {
+    "tomocupy": "1.1.0"
+   },
+   "notes": [],
+   "started_at": 1796793741.4456658,
+   "nsino_per_chunk": 16,
+   "command": "$W/agents/remeasure/envs/tomocupy/bin/tomocupy recon --file-name $W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5 --reconstruction-type full --reconstruction-algorithm linerec --rotation-axis 1277.1174 --fbp-filter ramp --start-row 1080 --end-row 1112 --save-format h5 --out-path-name $W/agents/remeasure/tuning/volumes/k11-52544-band256-tomocupy-linerec-pipeline-nsino16-8xblackwell/w4/rec --logs-home $W/agents/remeasure/tuning/runs/k11-52544-band256-tomocupy-linerec-pipeline-nsino16-8xblackwell/rep2/w4 --nsino-per-chunk 16",
+   "durable_at": 1796793759.7898865,
+   "output_shape": [
+    32,
+    2560,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     18.335
+    ],
+    "sync": [
+     0.002
+    ]
+   },
+   "host_peak_gib": 8.12,
+   "finished_at": 1796793759.8240156
+  },
+  {
+   "stages": {
+    "startup": 0.158,
+    "pipeline": 18.658,
+    "sync": 0.002
+   },
+   "versions": {
+    "tomocupy": "1.1.0"
+   },
+   "notes": [],
+   "started_at": 1796793741.4441745,
+   "nsino_per_chunk": 16,
+   "command": "$W/agents/remeasure/envs/tomocupy/bin/tomocupy recon --file-name $W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5 --reconstruction-type full --reconstruction-algorithm linerec --rotation-axis 1277.1174 --fbp-filter ramp --start-row 1112 --end-row 1144 --save-format h5 --out-path-name $W/agents/remeasure/tuning/volumes/k11-52544-band256-tomocupy-linerec-pipeline-nsino16-8xblackwell/w5/rec --logs-home $W/agents/remeasure/tuning/runs/k11-52544-band256-tomocupy-linerec-pipeline-nsino16-8xblackwell/rep2/w5 --nsino-per-chunk 16",
+   "durable_at": 1796793760.1056876,
+   "output_shape": [
+    32,
+    2560,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     18.658
+    ],
+    "sync": [
+     0.002
+    ]
+   },
+   "host_peak_gib": 8.11,
+   "finished_at": 1796793760.107593
+  },
+  {
+   "stages": {
+    "startup": 0.145,
+    "pipeline": 19.311,
+    "sync": 0.002
+   },
+   "versions": {
+    "tomocupy": "1.1.0"
+   },
+   "notes": [],
+   "started_at": 1796793741.4324532,
+   "nsino_per_chunk": 16,
+   "command": "$W/agents/remeasure/envs/tomocupy/bin/tomocupy recon --file-name $W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5 --reconstruction-type full --reconstruction-algorithm linerec --rotation-axis 1277.1174 --fbp-filter ramp --start-row 1144 --end-row 1176 --save-format h5 --out-path-name $W/agents/remeasure/tuning/volumes/k11-52544-band256-tomocupy-linerec-pipeline-nsino16-8xblackwell/w6/rec --logs-home $W/agents/remeasure/tuning/runs/k11-52544-band256-tomocupy-linerec-pipeline-nsino16-8xblackwell/rep2/w6 --nsino-per-chunk 16",
+   "durable_at": 1796793760.7465394,
+   "output_shape": [
+    32,
+    2560,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     19.311
+    ],
+    "sync": [
+     0.002
+    ]
+   },
+   "host_peak_gib": 8.11,
+   "finished_at": 1796793760.748386
+  },
+  {
+   "stages": {
+    "startup": 0.157,
+    "pipeline": 18.013,
+    "sync": 0.002
+   },
+   "versions": {
+    "tomocupy": "1.1.0"
+   },
+   "notes": [],
+   "started_at": 1796793741.445452,
+   "nsino_per_chunk": 16,
+   "command": "$W/agents/remeasure/envs/tomocupy/bin/tomocupy recon --file-name $W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5 --reconstruction-type full --reconstruction-algorithm linerec --rotation-axis 1277.1174 --fbp-filter ramp --start-row 1176 --end-row 1208 --save-format h5 --out-path-name $W/agents/remeasure/tuning/volumes/k11-52544-band256-tomocupy-linerec-pipeline-nsino16-8xblackwell/w7/rec --logs-home $W/agents/remeasure/tuning/runs/k11-52544-band256-tomocupy-linerec-pipeline-nsino16-8xblackwell/rep2/w7 --nsino-per-chunk 16",
+   "durable_at": 1796793759.4655755,
+   "output_shape": [
+    32,
+    2560,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     18.013
+    ],
+    "sync": [
+     0.002
+    ]
+   },
+   "host_peak_gib": 8.11,
+   "finished_at": 1796793759.4672575
+  }
+ ],
+ "split": "rows",
+ "total_s": 19.92,
+ "stages": {
+  "startup": 0.153,
+  "pipeline": 19.759,
+  "sync": 0.003
+ },
+ "versions": {
+  "tomocupy": "1.1.0"
+ },
+ "host_peak_gib": 64.89
+}

@@ -1,0 +1,77 @@
+{
+ "library": "astra",
+ "version": "2.5.0",
+ "case": "lamino512",
+ "task": "cgls",
+ "host": "node-002",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-029",
+ "cpus": "10",
+ "load_seconds": 0.3494147011078894,
+ "init_seconds": 0.46289696590974927,
+ "baseline_gib": 0.2674560546875,
+ "rows": [
+  {
+   "iterations": 5,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 5.14524733228609,
+   "gpu_peak_gib": 3.7596435546875,
+   "error": 0.570644077370133,
+   "error_fov": 0.52565475468357
+  },
+  {
+   "iterations": 10,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 8.600116780027747,
+   "gpu_peak_gib": 3.7596435546875,
+   "error": 0.4368796167293167,
+   "error_fov": 0.41582830664585807
+  },
+  {
+   "iterations": 20,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 15.447213879786432,
+   "gpu_peak_gib": 3.7596435546875,
+   "error": 0.3420009433953205,
+   "error_fov": 0.3187070201060891
+  },
+  {
+   "iterations": 40,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 29.21266637230292,
+   "gpu_peak_gib": 3.7596435546875,
+   "error": 0.33926312063442304,
+   "error_fov": 0.3157444401744624
+  },
+  {
+   "iterations": 80,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 56.67567464802414,
+   "gpu_peak_gib": 3.7596435546875,
+   "error": 0.34977039302950175,
+   "error_fov": 0.3221315362088714
+  },
+  {
+   "iterations": 160,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 111.7946973061189,
+   "gpu_peak_gib": 3.7596435546875,
+   "error": 0.36501767663236667,
+   "error_fov": 0.33274665653254815
+  }
+ ],
+ "relax": null,
+ "warmup_seconds": 2.519826219417155
+}

@@ -1,0 +1,67 @@
+tomojax cone512 check
+astra cone512 check
+tigre cone512 check
+leap cone512 check
+cil cone512 check
+tomojax cone512 adjoint
+astra cone512 adjoint
+tigre cone512 adjoint
+leap cone512 adjoint
+cil cone512 adjoint
+tomojax cone512 fdk --repeats 3 --tag r1
+astra cone512 fdk --repeats 3 --tag r1
+tigre cone512 fdk --repeats 3 --tag r1
+leap cone512 fdk --repeats 3 --tag r1
+cil cone512 fdk --repeats 3 --tag r1
+tomojax cone512 fdk --repeats 3 --tag r2
+astra cone512 fdk --repeats 3 --tag r2
+tigre cone512 fdk --repeats 3 --tag r2
+leap cone512 fdk --repeats 3 --tag r2
+cil cone512 fdk --repeats 3 --tag r2
+tomojax cone512 fdk --repeats 3 --tag r3
+astra cone512 fdk --repeats 3 --tag r3
+tigre cone512 fdk --repeats 3 --tag r3
+leap cone512 fdk --repeats 3 --tag r3
+cil cone512 fdk --repeats 3 --tag r3
+tomojax cone512 cgls --budgets 20 --repeats 1 --tag r1
+astra cone512 cgls --budgets 20 --repeats 1 --tag r1
+tigre cone512 cgls --budgets 20 --repeats 1 --tag r1
+leap cone512 cgls --budgets 20 --repeats 1 --tag r1
+cil cone512 cgls --budgets 20 --repeats 1 --tag r1
+tomojax cone512 cgls --budgets 20 --repeats 1 --tag r2
+astra cone512 cgls --budgets 20 --repeats 1 --tag r2
+tigre cone512 cgls --budgets 20 --repeats 1 --tag r2
+leap cone512 cgls --budgets 20 --repeats 1 --tag r2
+cil cone512 cgls --budgets 20 --repeats 1 --tag r2
+tomojax cone512 cgls --budgets 20 --repeats 1 --tag r3
+astra cone512 cgls --budgets 20 --repeats 1 --tag r3
+tigre cone512 cgls --budgets 20 --repeats 1 --tag r3
+leap cone512 cgls --budgets 20 --repeats 1 --tag r3
+cil cone512 cgls --budgets 20 --repeats 1 --tag r3
+tomojax cone512 sirt --budgets 50 --repeats 1 --tag r1
+astra cone512 sirt --budgets 50 --repeats 1 --relax 1.75 --tag r1
+astra cone512 sirt --budgets 50 --repeats 1 --tag r1
+tigre cone512 sirt --budgets 50 --repeats 1 --relax 1.75 --tag r1
+tigre cone512 sirt --budgets 50 --repeats 1 --tag r1
+leap cone512 sirt --budgets 50 --repeats 1 --tag r1
+cil cone512 sirt --budgets 50 --repeats 1 --relax 1.75 --tag r1
+cil cone512 sirt --budgets 50 --repeats 1 --tag r1
+tomojax cone512 sirt --budgets 50 --repeats 1 --tag r2
+astra cone512 sirt --budgets 50 --repeats 1 --relax 1.75 --tag r2
+astra cone512 sirt --budgets 50 --repeats 1 --tag r2
+tigre cone512 sirt --budgets 50 --repeats 1 --relax 1.75 --tag r2
+tigre cone512 sirt --budgets 50 --repeats 1 --tag r2
+leap cone512 sirt --budgets 50 --repeats 1 --tag r2
+cil cone512 sirt --budgets 50 --repeats 1 --relax 1.75 --tag r2
+cil cone512 sirt --budgets 50 --repeats 1 --tag r2
+tomojax cone512 sirt --budgets 50 --repeats 1 --tag r3
+astra cone512 sirt --budgets 50 --repeats 1 --relax 1.75 --tag r3
+astra cone512 sirt --budgets 50 --repeats 1 --tag r3
+tigre cone512 sirt --budgets 50 --repeats 1 --relax 1.75 --tag r3
+tigre cone512 sirt --budgets 50 --repeats 1 --tag r3
+leap cone512 sirt --budgets 50 --repeats 1 --tag r3
+cil cone512 sirt --budgets 50 --repeats 1 --relax 1.75 --tag r3
+cil cone512 sirt --budgets 50 --repeats 1 --tag r3
+tomojax cone512 default --repeats 1 --methods cgls,sirt --tag r1
+tomojax cone512 default --repeats 1 --methods cgls,sirt --tag r2
+tomojax cone512 default --repeats 1 --methods cgls,sirt --tag r3

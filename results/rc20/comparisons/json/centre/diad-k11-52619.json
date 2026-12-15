@@ -1,0 +1,29 @@
+{
+ "scan": "k11-52619",
+ "views": 8000,
+ "angles_span": 180.0001204264716,
+ "full": {
+  "tomojax": -6.833674836842051,
+  "tomojax_seconds": 2.95559597061947,
+  "algotom_default": -5.5,
+  "algotom_default_seconds": 21.50714580109343,
+  "algotom_wide": -5.5,
+  "algotom_wide_seconds": 22.45789735717699
+ },
+ "left240": {
+  "tomojax": 113.1754392499363,
+  "tomojax_seconds": 0.9649997092783451,
+  "algotom_default": 113.75,
+  "algotom_default_seconds": 19.69235224928707,
+  "algotom_wide": 113.75,
+  "algotom_wide_seconds": 23.33298269705847
+ },
+ "right240": {
+  "tomojax": -126.81638876321351,
+  "tomojax_seconds": 0.9935160120949149,
+  "algotom_default": -126.25,
+  "algotom_default_seconds": 19.749122662935406,
+  "algotom_wide": -126.25,
+  "algotom_wide_seconds": 23.895869550760835
+ }
+}

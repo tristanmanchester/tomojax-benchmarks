@@ -1,0 +1,275 @@
+{
+ "case": {
+  "library": "tomocupy",
+  "method": "fourierrec",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "band256",
+  "gpus": 1,
+  "gpu_model": "blackwell",
+  "params": [
+   [
+    "nsino",
+    8
+   ]
+  ],
+  "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino8-1xblackwell"
+ },
+ "rep": 3,
+ "order_in_job": 90,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796794665.846611,
+ "worker_exit_s": 17.7,
+ "node": "node-006",
+ "slurm_job": "job-044",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-021",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-09 05:38:03",
+ "gpu_use": [
+  {
+   "uuid": "device-021",
+   "peak_mib": 16639,
+   "time_util_mib": [
+    [
+     1796794665.938,
+     0,
+     0
+    ],
+    [
+     1796794666.468,
+     0,
+     0
+    ],
+    [
+     1796794666.97,
+     0,
+     22
+    ],
+    [
+     1796794667.474,
+     0,
+     4837
+    ],
+    [
+     1796794667.974,
+     0,
+     9837
+    ],
+    [
+     1796794668.475,
+     0,
+     9903
+    ],
+    [
+     1796794668.975,
+     0,
+     9911
+    ],
+    [
+     1796794669.476,
+     0,
+     9911
+    ],
+    [
+     1796794669.976,
+     0,
+     9911
+    ],
+    [
+     1796794670.476,
+     0,
+     9911
+    ],
+    [
+     1796794670.977,
+     0,
+     9911
+    ],
+    [
+     1796794671.477,
+     11,
+     9911
+    ],
+    [
+     1796794671.977,
+     36,
+     9911
+    ],
+    [
+     1796794672.478,
+     18,
+     9911
+    ],
+    [
+     1796794672.978,
+     0,
+     12413
+    ],
+    [
+     1796794673.479,
+     5,
+     15355
+    ],
+    [
+     1796794673.979,
+     0,
+     15355
+    ],
+    [
+     1796794674.48,
+     2,
+     16639
+    ],
+    [
+     1796794674.98,
+     1,
+     16639
+    ],
+    [
+     1796794675.481,
+     18,
+     16639
+    ],
+    [
+     1796794675.981,
+     100,
+     16639
+    ],
+    [
+     1796794676.482,
+     100,
+     16639
+    ],
+    [
+     1796794676.982,
+     100,
+     16639
+    ],
+    [
+     1796794677.483,
+     100,
+     16639
+    ],
+    [
+     1796794677.983,
+     100,
+     16639
+    ],
+    [
+     1796794678.484,
+     100,
+     16639
+    ],
+    [
+     1796794678.984,
+     100,
+     16639
+    ],
+    [
+     1796794679.485,
+     100,
+     16639
+    ],
+    [
+     1796794679.985,
+     100,
+     16639
+    ],
+    [
+     1796794680.486,
+     100,
+     16639
+    ],
+    [
+     1796794680.986,
+     100,
+     16639
+    ],
+    [
+     1796794681.487,
+     100,
+     16639
+    ],
+    [
+     1796794681.987,
+     100,
+     16639
+    ],
+    [
+     1796794682.488,
+     0,
+     7293
+    ],
+    [
+     1796794682.988,
+     0,
+     0
+    ]
+   ],
+   "mean_util_pct": 39.7
+  }
+ ],
+ "input": "$W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 8.02,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/tuning/runs/k11-52544-band256-tomocupy-fourierrec-pipeline-nsino8-1xblackwell/rep3/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 0.168,
+    "pipeline": 16.78,
+    "sync": 0.261
+   },
+   "versions": {
+    "tomocupy": "1.1.0"
+   },
+   "notes": [],
+   "started_at": 1796794666.0141861,
+   "nsino_per_chunk": 8,
+   "command": "$W/agents/remeasure/envs/tomocupy/bin/tomocupy recon --file-name $W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5 --reconstruction-type full --reconstruction-algorithm fourierrec --rotation-axis 1277.1174 --fbp-filter ramp --start-row 952 --end-row 1208 --save-format h5 --out-path-name $W/agents/remeasure/tuning/volumes/k11-52544-band256-tomocupy-fourierrec-pipeline-nsino8-1xblackwell/w0/rec --logs-home $W/agents/remeasure/tuning/runs/k11-52544-band256-tomocupy-fourierrec-pipeline-nsino8-1xblackwell/rep3/w0 --nsino-per-chunk 8",
+   "durable_at": 1796794683.0568361,
+   "output_shape": [
+    256,
+    2560,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     16.78
+    ],
+    "sync": [
+     0.261
+    ]
+   },
+   "host_peak_gib": 13.13,
+   "finished_at": 1796794683.1368446
+  }
+ ],
+ "split": "none",
+ "total_s": 17.21,
+ "stages": {
+  "startup": 0.168,
+  "pipeline": 16.78,
+  "sync": 0.261
+ },
+ "versions": {
+  "tomocupy": "1.1.0"
+ },
+ "host_peak_gib": 13.13
+}

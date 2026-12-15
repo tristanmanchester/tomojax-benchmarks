@@ -1,0 +1,40 @@
+{
+ "library": "tigre",
+ "version": "3.3.1",
+ "case": "cone1024",
+ "task": "adjoint",
+ "host": "node-001",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-002",
+ "cpus": "10",
+ "load_seconds": 1.5744518511928618,
+ "init_seconds": 1.3069820990785956,
+ "baseline_gib": 0.2674560546875,
+ "rows": [
+  {
+   "lhs": 263405376523.84918,
+   "rhs": 263405484510.65613,
+   "mismatch": 4.0996415525065556e-07,
+   "probe": "positive"
+  },
+  {
+   "lhs": -821902.7356021167,
+   "rhs": -514728.9987195278,
+   "mismatch": 0.3737349002221739,
+   "probe": "gaussian"
+  },
+  {
+   "lhs": -1605002.9073086218,
+   "rhs": -1515520.295443118,
+   "mismatch": 0.055752305156602025,
+   "probe": "gaussian"
+  },
+  {
+   "lhs": 1366167.095653177,
+   "rhs": 847239.2150559901,
+   "mismatch": 0.3798421746858738,
+   "probe": "gaussian"
+  }
+ ],
+ "relax": null
+}

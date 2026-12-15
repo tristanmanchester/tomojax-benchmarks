@@ -1,0 +1,28 @@
+{
+ "library": "tigre",
+ "version": "3.3.1",
+ "case": "cone1024",
+ "task": "sirt",
+ "host": "node-002",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-005",
+ "cpus": "10",
+ "load_seconds": 1.701079220045358,
+ "init_seconds": 1.4011287069879472,
+ "baseline_gib": 0.2674560546875,
+ "rows": [
+  {
+   "iterations": 50,
+   "weight": null,
+   "relax": 1.75,
+   "rep": 0,
+   "seconds": 783.8236939818598,
+   "gpu_peak_gib": 4.5877685546875,
+   "stdout": "SIRT algorithm in progress.\nEstimated time until completion : 00:13:29\nAlgorithm will finish at        : 04:57:54",
+   "error": 0.12742785178360277,
+   "error_fov": 0.125680938346738
+  }
+ ],
+ "relax": 1.75,
+ "warmup_seconds": 27.856339334975928
+}

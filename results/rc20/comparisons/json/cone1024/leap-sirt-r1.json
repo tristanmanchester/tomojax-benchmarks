@@ -1,0 +1,27 @@
+{
+ "library": "leap",
+ "version": "git 63c9544",
+ "case": "cone1024",
+ "task": "sirt",
+ "host": "node-002",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-005",
+ "cpus": "10",
+ "load_seconds": 1.6621512710116804,
+ "init_seconds": 0.8623284315690398,
+ "baseline_gib": 0.2674560546875,
+ "rows": [
+  {
+   "iterations": 50,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 1960.3422841229476,
+   "gpu_peak_gib": 8.7147216796875,
+   "error": 0.09682848379645183,
+   "error_fov": 0.09235249732523294
+  }
+ ],
+ "relax": null,
+ "warmup_seconds": 73.83296856097877
+}

@@ -1,0 +1,113 @@
+{
+ "case": {
+  "library": "tomopy",
+  "method": "gridrec",
+  "mode": "staged",
+  "scan": "k11-52544",
+  "region": "full",
+  "gpus": 0,
+  "gpu_model": "v100s",
+  "params": [],
+  "id": "k11-52544-full-tomopy-gridrec-staged-cpu-v100s"
+ },
+ "rep": 3,
+ "order_in_job": 51,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796773959.1091013,
+ "worker_exit_s": 378.94,
+ "node": "node-001",
+ "slurm_job": "job-039",
+ "cpus": 40,
+ "gpus": [],
+ "date": "2026-12-08 23:58:58",
+ "gpu_use": [],
+ "input": "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 15.22,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-52544-full-tomopy-gridrec-staged-cpu-v100s/rep3/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 2.985,
+    "read": 84.995,
+    "correct": 62.98,
+    "recon": 207.42,
+    "write": 20.214
+   },
+   "versions": {
+    "tomopy": "1.15.3"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; CPU only, all allocated cores"
+   ],
+   "started_at": 1796773962.0936284,
+   "durable_at": 1796774337.8449345,
+   "band_times": {
+    "read": [
+     10.334,
+     10.63,
+     10.575,
+     10.762,
+     10.647,
+     10.542,
+     10.768,
+     10.737
+    ],
+    "correct": [
+     7.832,
+     7.918,
+     8.029,
+     8.042,
+     7.934,
+     7.925,
+     7.942,
+     7.358
+    ],
+    "recon": [
+     25.868,
+     26.089,
+     26.135,
+     25.744,
+     25.461,
+     27.29,
+     23.085,
+     27.748
+    ],
+    "write": [
+     2.278,
+     3.199,
+     2.242,
+     2.372,
+     2.238,
+     2.904,
+     2.307,
+     2.657,
+     0.017
+    ]
+   },
+   "host_peak_gib": 71.96,
+   "finished_at": 1796774337.890415
+  }
+ ],
+ "split": "none",
+ "total_s": 378.74,
+ "stages": {
+  "startup": 2.985,
+  "read": 84.995,
+  "correct": 62.98,
+  "recon": 207.42,
+  "write": 20.214
+ },
+ "versions": {
+  "tomopy": "1.15.3"
+ },
+ "host_peak_gib": 71.96
+}

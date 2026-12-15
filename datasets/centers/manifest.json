@@ -1,0 +1,5372 @@
+{
+ "name": "centre-heldout-v1",
+ "seed": 20261207,
+ "convention": "axis at column (n-1)/2 - center_px",
+ "generator": "heldout.py",
+ "generator_sha256": "45abc8f5497c8305a07640f5227168d06bbe4f6da7d0b03dbb0c9ad7b8d70750",
+ "versions": {
+  "tomojax": "1.0.0rc18",
+  "astra": "2.5.0",
+  "tigre": "AttributeError(\"module 'tigre' has no attribute '__version__'\")",
+  "numpy": "2.5.5",
+  "cupy": "14.2.0",
+  "gvxr": "2.0.10"
+ },
+ "scans": [
+  {
+   "id": "analytic-00",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 2048,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 900,
+   "center_px": -430.3748282573089,
+   "truncated": false,
+   "radius_px": 308.1329660238489,
+   "eccentricity_px": 64.40424407628417,
+   "eccentric_angle_deg": 183.3569787782975,
+   "photons": 30000.0,
+   "peak": 2.5,
+   "flats": "k11-52567",
+   "band": 2,
+   "column0": null,
+   "stripes": false,
+   "seed": 305788078,
+   "com_center_px": -430.37481119628,
+   "sources": {
+    "flats": "k11-52567",
+    "rows": [
+     1076,
+     1084
+    ],
+    "cols": [
+     490,
+     2538
+    ],
+    "stripes": "k11-52549 rows 1067:1075 cols 123:2171"
+   },
+   "corrected_rms_defect": 0.009240120649337769,
+   "file": "scans/analytic-00.npz",
+   "sha256": "6b242ebe7ebc33a7dff1e9feb3a155e3baa2baef0ebe7ecf7a011f78dd6f496d"
+  },
+  {
+   "id": "analytic-01",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 360,
+   "center_px": 153.9031542373149,
+   "truncated": false,
+   "radius_px": 29.212097657926464,
+   "eccentricity_px": 38.789060796832544,
+   "eccentric_angle_deg": 61.154370905848424,
+   "photons": 10000.0,
+   "peak": 1.2,
+   "flats": "k11-52544",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 690138489,
+   "com_center_px": 153.89984193096763,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     300,
+     308
+    ],
+    "cols": [
+     810,
+     1322
+    ],
+    "stripes": "k11-52548 rows 1081:1089 cols 174:686"
+   },
+   "corrected_rms_defect": 0.011438364163041115,
+   "file": "scans/analytic-01.npz",
+   "sha256": "97f6e836b74a51f016e7afe274ea6b1da55a16d1f48adb8b9fad41edd495f377"
+  },
+  {
+   "id": "analytic-02",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 181,
+   "center_px": 188.12537760562148,
+   "truncated": false,
+   "radius_px": 19.4598685715847,
+   "eccentricity_px": 24.455591136020335,
+   "eccentric_angle_deg": 29.622139754128206,
+   "photons": 30000.0,
+   "peak": 0.4,
+   "flats": "k11-52544",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 2084304360,
+   "com_center_px": 188.1242318242608,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     1094,
+     1606
+    ],
+    "stripes": "k11-52611 rows 1084:1092 cols 1870:2382"
+   },
+   "corrected_rms_defect": 0.007473142351955175,
+   "file": "scans/analytic-02.npz",
+   "sha256": "59e0e75435662016b847e0af4004db67100aca7c38f21ca605eccedae5c6657c"
+  },
+  {
+   "id": "analytic-03",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 1024,
+   "rows": 8,
+   "turn": "full",
+   "views": 3600,
+   "center_px": 429.3228450480812,
+   "truncated": true,
+   "radius_px": 271.5085045820074,
+   "eccentricity_px": 59.650600682521876,
+   "eccentric_angle_deg": 321.92694801144614,
+   "photons": 30000.0,
+   "peak": 0.4,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": false,
+   "seed": 468527128,
+   "com_center_px": null,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     3,
+     11
+    ],
+    "cols": [
+     277,
+     1301
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.02033958025276661,
+   "file": "scans/analytic-03.npz",
+   "sha256": "a4098e5490e1b29a0e700d3be6d1d1c88f543a10251e08245a2a1d78c901ba36"
+  },
+  {
+   "id": "analytic-04",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 2048,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 180,
+   "center_px": -662.4007196112436,
+   "truncated": false,
+   "radius_px": 112.56439934107183,
+   "eccentricity_px": 62.453665447365424,
+   "eccentric_angle_deg": 260.55777548114844,
+   "photons": 3000.0,
+   "peak": 2.5,
+   "flats": "k11-52619",
+   "band": 4,
+   "column0": null,
+   "stripes": false,
+   "seed": 285798221,
+   "com_center_px": -662.4007926190047,
+   "sources": {
+    "flats": "k11-52619",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     132,
+     2180
+    ],
+    "stripes": "k11-52607 rows 1078:1086 cols 156:2204"
+   },
+   "corrected_rms_defect": 0.02066376432776451,
+   "file": "scans/analytic-04.npz",
+   "sha256": "12b419b90a8436f2f1b5196eb0604439cd2de9bf50ecbfa998bd46d02862ec6d"
+  },
+  {
+   "id": "analytic-05",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 2048,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 1801,
+   "center_px": 274.16561956190606,
+   "truncated": false,
+   "radius_px": 500.01986321924187,
+   "eccentricity_px": 20.51201600117176,
+   "eccentric_angle_deg": 279.0647619081796,
+   "photons": 10000.0,
+   "peak": 0.4,
+   "flats": "k11-52567",
+   "band": 3,
+   "column0": null,
+   "stripes": false,
+   "seed": 1103788685,
+   "com_center_px": 274.1656038783161,
+   "sources": {
+    "flats": "k11-52567",
+    "rows": [
+     1500,
+     1508
+    ],
+    "cols": [
+     148,
+     2196
+    ],
+    "stripes": "k11-52557 rows 1075:1083 cols 432:2480"
+   },
+   "corrected_rms_defect": 0.011428046971559525,
+   "file": "scans/analytic-05.npz",
+   "sha256": "2dc37b0cdabe8cad4c79036bbee2b5a08d4ef4bd490b2602e6d13abac89a5e27"
+  },
+  {
+   "id": "analytic-06",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 512,
+   "rows": 8,
+   "turn": "full",
+   "views": 3600,
+   "center_px": -172.63259737744843,
+   "truncated": false,
+   "radius_px": 28.973611950454234,
+   "eccentricity_px": 34.089268752355636,
+   "eccentric_angle_deg": 9.716372939409496,
+   "photons": 3000.0,
+   "peak": 0.4,
+   "flats": "k11-52625",
+   "band": 4,
+   "column0": null,
+   "stripes": false,
+   "seed": 5950132,
+   "com_center_px": -172.63284482257313,
+   "sources": {
+    "flats": "k11-52625",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     1939,
+     2451
+    ],
+    "stripes": "k11-52605 rows 1064:1072 cols 854:1366"
+   },
+   "corrected_rms_defect": 0.01920616254210472,
+   "file": "scans/analytic-06.npz",
+   "sha256": "7e043dc70699113eae4865cbf49dad221762437961a9b673c7439f4d112c5e0a"
+  },
+  {
+   "id": "analytic-07",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 1800,
+   "center_px": -106.76375098990249,
+   "truncated": true,
+   "radius_px": 232.4492089387182,
+   "eccentricity_px": 15.529417000379873,
+   "eccentric_angle_deg": 21.02728166439267,
+   "photons": 3000.0,
+   "peak": 1.2,
+   "flats": "k11-52625",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 1407828479,
+   "com_center_px": null,
+   "sources": {
+    "flats": "k11-52625",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     2015,
+     2527
+    ],
+    "stripes": "k11-52621 rows 1081:1089 cols 1500:2012"
+   },
+   "corrected_rms_defect": 0.02377329021692276,
+   "file": "scans/analytic-07.npz",
+   "sha256": "640698bc7b6794dd1138d6eb2cbe19fe7fcef8cbb86a763effcb05a159cc0f5b"
+  },
+  {
+   "id": "analytic-08",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 181,
+   "center_px": -38.00807527888455,
+   "truncated": false,
+   "radius_px": 159.54086485327278,
+   "eccentricity_px": 14.123985345576813,
+   "eccentric_angle_deg": 189.10762939832674,
+   "photons": 30000.0,
+   "peak": 1.2,
+   "flats": "k11-52605",
+   "band": 3,
+   "column0": null,
+   "stripes": true,
+   "seed": 453870815,
+   "com_center_px": -38.00785682231924,
+   "sources": {
+    "flats": "k11-52605",
+    "rows": [
+     1500,
+     1508
+    ],
+    "cols": [
+     1596,
+     2108
+    ],
+    "stripes": "k11-52544 rows 1074:1082 cols 955:1467"
+   },
+   "corrected_rms_defect": 0.00885435938835144,
+   "file": "scans/analytic-08.npz",
+   "sha256": "4a5c593cb281b8d5d0d965a5ea3f147560c6201784251844bf5b4a7e1271d1ed"
+  },
+  {
+   "id": "analytic-09",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 901,
+   "center_px": -448.7424320039366,
+   "truncated": false,
+   "radius_px": 12.0,
+   "eccentricity_px": 0.0,
+   "eccentric_angle_deg": 235.13403575366576,
+   "photons": 30000.0,
+   "peak": 2.5,
+   "flats": "k11-52567",
+   "band": 3,
+   "column0": null,
+   "stripes": true,
+   "seed": 1197984524,
+   "com_center_px": -448.7382599591216,
+   "sources": {
+    "flats": "k11-52567",
+    "rows": [
+     1500,
+     1508
+    ],
+    "cols": [
+     739,
+     1763
+    ],
+    "stripes": "k11-52625 rows 1079:1087 cols 778:1802"
+   },
+   "corrected_rms_defect": 0.007995238527655602,
+   "file": "scans/analytic-09.npz",
+   "sha256": "adaf94e9de669b9e6e588ed9fa94ebf8affde23682e560cfc6088fe1cad0a495"
+  },
+  {
+   "id": "analytic-10",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 1801,
+   "center_px": -224.0824528035694,
+   "truncated": true,
+   "radius_px": 394.26967410209085,
+   "eccentricity_px": 11.29966034916425,
+   "eccentric_angle_deg": 257.5690825299162,
+   "photons": 3000.0,
+   "peak": 0.4,
+   "flats": "k11-52619",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 168862937,
+   "com_center_px": null,
+   "sources": {
+    "flats": "k11-52619",
+    "rows": [
+     300,
+     308
+    ],
+    "cols": [
+     1493,
+     2517
+    ],
+    "stripes": "k11-52621 rows 1067:1075 cols 209:1233"
+   },
+   "corrected_rms_defect": 0.02047576569020748,
+   "file": "scans/analytic-10.npz",
+   "sha256": "14c99cf629498093287346b810959541edc5ca00035d9a4da0f3decb08ea4470"
+  },
+  {
+   "id": "analytic-11",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 1801,
+   "center_px": -102.06039874777946,
+   "truncated": false,
+   "radius_px": 75.58995606181766,
+   "eccentricity_px": 3.412176069924808,
+   "eccentric_angle_deg": 281.805926978702,
+   "photons": 30000.0,
+   "peak": 1.2,
+   "flats": "k11-52605",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 1576483181,
+   "com_center_px": -102.0585938144884,
+   "sources": {
+    "flats": "k11-52605",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     1762,
+     2274
+    ],
+    "stripes": "k11-52621 rows 1073:1081 cols 213:725"
+   },
+   "corrected_rms_defect": 0.008180661126971245,
+   "file": "scans/analytic-11.npz",
+   "sha256": "b2936c5e129311ece701803999b77fd512c5bd3a85a41300dfe58befb32e3be2"
+  },
+  {
+   "id": "analytic-12",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 512,
+   "rows": 8,
+   "turn": "full",
+   "views": 3600,
+   "center_px": 182.89592756457816,
+   "truncated": false,
+   "radius_px": 30.025817859349857,
+   "eccentricity_px": 11.671153658321801,
+   "eccentric_angle_deg": 166.37515187300954,
+   "photons": 3000.0,
+   "peak": 2.5,
+   "flats": "k11-52567",
+   "band": 3,
+   "column0": null,
+   "stripes": true,
+   "seed": 368122866,
+   "com_center_px": 182.8970726380351,
+   "sources": {
+    "flats": "k11-52567",
+    "rows": [
+     1500,
+     1508
+    ],
+    "cols": [
+     561,
+     1073
+    ],
+    "stripes": "k11-52615 rows 1088:1096 cols 466:978"
+   },
+   "corrected_rms_defect": 0.02097005397081375,
+   "file": "scans/analytic-12.npz",
+   "sha256": "b3e9692d4fda204a950cd0931f0c372b0dab376e150b070d43aa0fb8a641c753"
+  },
+  {
+   "id": "analytic-13",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 901,
+   "center_px": -15.631326445898253,
+   "truncated": true,
+   "radius_px": 366.13430921009353,
+   "eccentricity_px": 14.52948109598873,
+   "eccentric_angle_deg": 162.43273340720947,
+   "photons": 3000.0,
+   "peak": 0.4,
+   "flats": "k11-52557",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 1626875841,
+   "com_center_px": null,
+   "sources": {
+    "flats": "k11-52557",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     962,
+     1474
+    ],
+    "stripes": "k11-52605 rows 1070:1078 cols 1096:1608"
+   },
+   "corrected_rms_defect": 0.08618272095918655,
+   "file": "scans/analytic-13.npz",
+   "sha256": "d838c63cd25937900cc75ce3f202336961a0b3ce44880c0deeae98e29b3052bd"
+  },
+  {
+   "id": "analytic-14",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 181,
+   "center_px": 16.66872570097786,
+   "truncated": false,
+   "radius_px": 159.30217278327797,
+   "eccentricity_px": 11.728441902098002,
+   "eccentric_angle_deg": 31.28211126650507,
+   "photons": 10000.0,
+   "peak": 0.4,
+   "flats": "k11-52605",
+   "band": 1,
+   "column0": null,
+   "stripes": true,
+   "seed": 1445091999,
+   "com_center_px": 16.668639856934647,
+   "sources": {
+    "flats": "k11-52605",
+    "rows": [
+     700,
+     708
+    ],
+    "cols": [
+     2007,
+     2519
+    ],
+    "stripes": "k11-52605 rows 1085:1093 cols 1896:2408"
+   },
+   "corrected_rms_defect": 0.0119165675714612,
+   "file": "scans/analytic-14.npz",
+   "sha256": "0a9e1b581d848a5b4cd515882d6da0ba2e8a193637b9627687f501817dd0aef9"
+  },
+  {
+   "id": "analytic-15",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 900,
+   "center_px": -458.28045159334675,
+   "truncated": false,
+   "radius_px": 12.0,
+   "eccentricity_px": 0.0,
+   "eccentric_angle_deg": 330.2530979527685,
+   "photons": 30000.0,
+   "peak": 0.4,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 1518724282,
+   "com_center_px": -458.281462714953,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     5,
+     13
+    ],
+    "cols": [
+     357,
+     1381
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.025233691558241844,
+   "file": "scans/analytic-15.npz",
+   "sha256": "8d1565a080e936ea97f9eb3ed357d50f7239a730071a8e602b95babf5bd77ffa"
+  },
+  {
+   "id": "analytic-16",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 180,
+   "center_px": 399.1283032384203,
+   "truncated": false,
+   "radius_px": 63.814294228676864,
+   "eccentricity_px": 7.337086266394181,
+   "eccentric_angle_deg": 69.43275968610502,
+   "photons": 3000.0,
+   "peak": 1.2,
+   "flats": "k11-52619",
+   "band": 1,
+   "column0": null,
+   "stripes": true,
+   "seed": 1264311636,
+   "com_center_px": 399.12867677514816,
+   "sources": {
+    "flats": "k11-52619",
+    "rows": [
+     700,
+     708
+    ],
+    "cols": [
+     351,
+     1375
+    ],
+    "stripes": "k11-52621 rows 1075:1083 cols 727:1751"
+   },
+   "corrected_rms_defect": 0.019711824133992195,
+   "file": "scans/analytic-16.npz",
+   "sha256": "90e2bdc60e976da5940dd7bc9f730acc63db93027b0f8731e1eeb7ea68d60fdb"
+  },
+  {
+   "id": "analytic-17",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 1801,
+   "center_px": -365.01262177345103,
+   "truncated": false,
+   "radius_px": 67.66483368399324,
+   "eccentricity_px": 24.561350615657368,
+   "eccentric_angle_deg": 319.5030034637841,
+   "photons": 3000.0,
+   "peak": 0.4,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 1191919914,
+   "com_center_px": -365.0126358971943,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     7,
+     15
+    ],
+    "cols": [
+     114,
+     1138
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.030583156272768974,
+   "file": "scans/analytic-17.npz",
+   "sha256": "ec325f62a54b4777433db2367f3f296debb41fe614382af6791df7a96a62eeb9"
+  },
+  {
+   "id": "analytic-18",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 1800,
+   "center_px": -83.60983397609948,
+   "truncated": false,
+   "radius_px": 170.23206346401247,
+   "eccentricity_px": 8.172686808831369,
+   "eccentric_angle_deg": 330.1668681723812,
+   "photons": 3000.0,
+   "peak": 2.5,
+   "flats": "k11-52605",
+   "band": 3,
+   "column0": null,
+   "stripes": false,
+   "seed": 238400438,
+   "com_center_px": -83.61004563522522,
+   "sources": {
+    "flats": "k11-52605",
+    "rows": [
+     1500,
+     1508
+    ],
+    "cols": [
+     760,
+     1784
+    ],
+    "stripes": "k11-52559 rows 1084:1092 cols 994:2018"
+   },
+   "corrected_rms_defect": 0.02365061454474926,
+   "file": "scans/analytic-18.npz",
+   "sha256": "002bc1b7ef29dfbfae7a2eee58665568837f398557fe04c00fa3930a7fd9e67e"
+  },
+  {
+   "id": "analytic-19",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 2048,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 1801,
+   "center_px": -464.69053866086136,
+   "truncated": false,
+   "radius_px": 326.7248278914951,
+   "eccentricity_px": 138.34755174186122,
+   "eccentric_angle_deg": 205.30601903400037,
+   "photons": 3000.0,
+   "peak": 1.2,
+   "flats": "k11-52605",
+   "band": 2,
+   "column0": null,
+   "stripes": false,
+   "seed": 679117020,
+   "com_center_px": -464.6905396449888,
+   "sources": {
+    "flats": "k11-52605",
+    "rows": [
+     1076,
+     1084
+    ],
+    "cols": [
+     297,
+     2345
+    ],
+    "stripes": "k11-52544 rows 1064:1072 cols 337:2385"
+   },
+   "corrected_rms_defect": 0.021087806671857834,
+   "file": "scans/analytic-19.npz",
+   "sha256": "4deb1043919e2fee14523eaa371c84528c68d816e037eff125c7c390b2e2931d"
+  },
+  {
+   "id": "analytic-20",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 180,
+   "center_px": -123.1351233260878,
+   "truncated": false,
+   "radius_px": 88.6812882525553,
+   "eccentricity_px": 28.980470660842762,
+   "eccentric_angle_deg": 124.01124346302018,
+   "photons": 3000.0,
+   "peak": 1.2,
+   "flats": "k11-52557",
+   "band": 3,
+   "column0": null,
+   "stripes": true,
+   "seed": 1108009512,
+   "com_center_px": -123.13547180895176,
+   "sources": {
+    "flats": "k11-52557",
+    "rows": [
+     1500,
+     1508
+    ],
+    "cols": [
+     108,
+     620
+    ],
+    "stripes": "k11-52617 rows 1088:1096 cols 1365:1877"
+   },
+   "corrected_rms_defect": 0.06875815987586975,
+   "file": "scans/analytic-20.npz",
+   "sha256": "f4f388b6c105420ad1ce2a77fc20ee7c5f2f61a78152474e26d0ea49ef7de92e"
+  },
+  {
+   "id": "analytic-21",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 181,
+   "center_px": -323.35042504639154,
+   "truncated": false,
+   "radius_px": 51.1656275565442,
+   "eccentricity_px": 58.277139386813445,
+   "eccentric_angle_deg": 42.655969797294816,
+   "photons": 3000.0,
+   "peak": 2.5,
+   "flats": "k11-52625",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 2022445311,
+   "com_center_px": -323.35231356113945,
+   "sources": {
+    "flats": "k11-52625",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     716,
+     1740
+    ],
+    "stripes": "k11-52561 rows 1077:1085 cols 708:1732"
+   },
+   "corrected_rms_defect": 0.02071145549416542,
+   "file": "scans/analytic-21.npz",
+   "sha256": "dd2cf947e7e54cec64257f3e3cd981cce1b3796d912e6a9ad7f1b79d41f1e0d5"
+  },
+  {
+   "id": "analytic-22",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 2048,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 360,
+   "center_px": -154.57298257406944,
+   "truncated": false,
+   "radius_px": 387.48285590635817,
+   "eccentricity_px": 122.30066213518704,
+   "eccentric_angle_deg": 100.56445150428694,
+   "photons": 30000.0,
+   "peak": 1.2,
+   "flats": "k11-52544",
+   "band": 2,
+   "column0": null,
+   "stripes": true,
+   "seed": 1994949847,
+   "com_center_px": -154.5729877824715,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     1076,
+     1084
+    ],
+    "cols": [
+     179,
+     2227
+    ],
+    "stripes": "k11-52544 rows 1085:1093 cols 198:2246"
+   },
+   "corrected_rms_defect": 0.008363922126591206,
+   "file": "scans/analytic-22.npz",
+   "sha256": "86fd81c7455679e419d57d3585150d5f87176b8c3b628fc3b0f0cd53a58bfcc8"
+  },
+  {
+   "id": "analytic-23",
+   "model": "analytic",
+   "family": "capillary",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 1800,
+   "center_px": -121.46633672461603,
+   "truncated": true,
+   "radius_px": 176.37093945903524,
+   "eccentricity_px": 8.724455057126015,
+   "eccentric_angle_deg": 87.12154704251057,
+   "photons": 30000.0,
+   "peak": 0.4,
+   "flats": "k11-52567",
+   "band": 1,
+   "column0": null,
+   "stripes": true,
+   "seed": 292653395,
+   "com_center_px": null,
+   "sources": {
+    "flats": "k11-52567",
+    "rows": [
+     700,
+     708
+    ],
+    "cols": [
+     706,
+     1218
+    ],
+    "stripes": "k11-52549 rows 1068:1076 cols 1235:1747"
+   },
+   "corrected_rms_defect": 0.008157406002283096,
+   "file": "scans/analytic-23.npz",
+   "sha256": "5f916b2212094121f244b9f8c8b1ad2c79ced092bd668870a6dfe1eca5e80393"
+  },
+  {
+   "id": "astra-00",
+   "model": "astra",
+   "family": "fibres",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 361,
+   "center_px": -228.24327896686071,
+   "truncated": true,
+   "radius_px": 140.84975147034257,
+   "eccentricity_px": 24.50956962571749,
+   "eccentric_angle_deg": 117.04270678322632,
+   "photons": 30000.0,
+   "peak": 1.2,
+   "flats": "k11-52625",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 1720244346,
+   "com_center_px": null,
+   "sources": {
+    "flats": "k11-52625",
+    "rows": [
+     300,
+     308
+    ],
+    "cols": [
+     446,
+     958
+    ],
+    "stripes": "k11-52551 rows 1072:1080 cols 697:1209"
+   },
+   "corrected_rms_defect": 0.008635805919766426,
+   "file": "scans/astra-00.npz",
+   "sha256": "b12830f40aeec9da24d99a0933841a7dbe4caa615d0ec8bfa9d43644218a554d"
+  },
+  {
+   "id": "astra-01",
+   "model": "astra",
+   "family": "foam",
+   "n": 2048,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 900,
+   "center_px": 570.7072363059375,
+   "truncated": false,
+   "radius_px": 176.72424535433123,
+   "eccentricity_px": 127.44365909849435,
+   "eccentric_angle_deg": 14.517003026057424,
+   "photons": 3000.0,
+   "peak": 0.4,
+   "flats": "k11-52619",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 1332149752,
+   "com_center_px": 570.7072419725929,
+   "sources": {
+    "flats": "k11-52619",
+    "rows": [
+     300,
+     308
+    ],
+    "cols": [
+     170,
+     2218
+    ],
+    "stripes": "k11-52567 rows 1081:1089 cols 366:2414"
+   },
+   "corrected_rms_defect": 0.01952982135117054,
+   "file": "scans/astra-01.npz",
+   "sha256": "1e76cb799734e6195d8a3a9678914093d7b1af702204fd456a16d58100e66193"
+  },
+  {
+   "id": "astra-02",
+   "model": "astra",
+   "family": "fibres",
+   "n": 1024,
+   "rows": 8,
+   "turn": "full",
+   "views": 3600,
+   "center_px": 120.66725465114433,
+   "truncated": false,
+   "radius_px": 293.63217410915286,
+   "eccentricity_px": 15.663745427033973,
+   "eccentric_angle_deg": 279.3867858518093,
+   "photons": 30000.0,
+   "peak": 1.2,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": false,
+   "seed": 198406327,
+   "com_center_px": 120.66723209040356,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     7,
+     15
+    ],
+    "cols": [
+     171,
+     1195
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.02043088898062706,
+   "file": "scans/astra-02.npz",
+   "sha256": "c5e1a3f0d9dbb654e1c7f86e1d9095fc403a50ce365a4cd07ec57bf0b0f4becc"
+  },
+  {
+   "id": "astra-03",
+   "model": "astra",
+   "family": "fibres",
+   "n": 1024,
+   "rows": 8,
+   "turn": "full",
+   "views": 1800,
+   "center_px": 432.3908504317663,
+   "truncated": false,
+   "radius_px": 38.09192272705135,
+   "eccentricity_px": 13.964479897101619,
+   "eccentric_angle_deg": 243.80077006034696,
+   "photons": 30000.0,
+   "peak": 1.2,
+   "flats": "k11-52605",
+   "band": 1,
+   "column0": null,
+   "stripes": false,
+   "seed": 544731134,
+   "com_center_px": 432.39095556484574,
+   "sources": {
+    "flats": "k11-52605",
+    "rows": [
+     700,
+     708
+    ],
+    "cols": [
+     118,
+     1142
+    ],
+    "stripes": "k11-52595 rows 1087:1095 cols 394:1418"
+   },
+   "corrected_rms_defect": 0.008058436214923859,
+   "file": "scans/astra-03.npz",
+   "sha256": "d7cb4ad9a39b35d69d23bfa67399a0699726094026df9b414bee1beccb653d8c"
+  },
+  {
+   "id": "astra-04",
+   "model": "astra",
+   "family": "foam",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 181,
+   "center_px": -289.17224518100477,
+   "truncated": false,
+   "radius_px": 116.04633159584102,
+   "eccentricity_px": 31.658718208766587,
+   "eccentric_angle_deg": 17.769900558908148,
+   "photons": 30000.0,
+   "peak": 0.4,
+   "flats": "k11-52544",
+   "band": 3,
+   "column0": null,
+   "stripes": true,
+   "seed": 283672074,
+   "com_center_px": -289.17232320034896,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     1500,
+     1508
+    ],
+    "cols": [
+     1278,
+     2302
+    ],
+    "stripes": "k11-52549 rows 1084:1092 cols 1151:2175"
+   },
+   "corrected_rms_defect": 0.007868529297411442,
+   "file": "scans/astra-04.npz",
+   "sha256": "aae36b3b7fde7c136ab050a9bca32d41f2fa773a65404c482f40e775ed7a1374"
+  },
+  {
+   "id": "astra-05",
+   "model": "astra",
+   "family": "foam",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 181,
+   "center_px": -110.28089908820309,
+   "truncated": false,
+   "radius_px": 56.86931812134631,
+   "eccentricity_px": 1.1464583189076256,
+   "eccentric_angle_deg": 176.0860025183817,
+   "photons": 10000.0,
+   "peak": 2.5,
+   "flats": "k11-52567",
+   "band": 3,
+   "column0": null,
+   "stripes": true,
+   "seed": 218269577,
+   "com_center_px": -110.28079694722828,
+   "sources": {
+    "flats": "k11-52567",
+    "rows": [
+     1500,
+     1508
+    ],
+    "cols": [
+     2019,
+     2531
+    ],
+    "stripes": "k11-52625 rows 1065:1073 cols 1372:1884"
+   },
+   "corrected_rms_defect": 0.01657073199748993,
+   "file": "scans/astra-05.npz",
+   "sha256": "657ac3a9c9cdb3587eb4e1718a3526a3704d4b29592af3d613221293c224ee73"
+  },
+  {
+   "id": "astra-06",
+   "model": "astra",
+   "family": "fibres",
+   "n": 2048,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 360,
+   "center_px": -100.10401272872855,
+   "truncated": true,
+   "radius_px": 1345.871994704899,
+   "eccentricity_px": 120.34667141325843,
+   "eccentric_angle_deg": 95.68087711974768,
+   "photons": 10000.0,
+   "peak": 2.5,
+   "flats": "k11-52557",
+   "band": 1,
+   "column0": null,
+   "stripes": false,
+   "seed": 1885040709,
+   "com_center_px": null,
+   "sources": {
+    "flats": "k11-52557",
+    "rows": [
+     700,
+     708
+    ],
+    "cols": [
+     404,
+     2452
+    ],
+    "stripes": "k11-52613 rows 1066:1074 cols 135:2183"
+   },
+   "corrected_rms_defect": 0.06800293177366257,
+   "file": "scans/astra-06.npz",
+   "sha256": "db9765d11e23461c40c4cf5348f920fd258123292f9f13829c4732696f92c5d5"
+  },
+  {
+   "id": "astra-07",
+   "model": "astra",
+   "family": "foam",
+   "n": 2048,
+   "rows": 8,
+   "turn": "full",
+   "views": 720,
+   "center_px": 355.9484130207037,
+   "truncated": false,
+   "radius_px": 485.02026297518233,
+   "eccentricity_px": 120.520607268364,
+   "eccentric_angle_deg": 62.87288694580402,
+   "photons": 10000.0,
+   "peak": 1.2,
+   "flats": "k11-52567",
+   "band": 1,
+   "column0": null,
+   "stripes": true,
+   "seed": 2103542973,
+   "com_center_px": 355.9484323316859,
+   "sources": {
+    "flats": "k11-52567",
+    "rows": [
+     700,
+     708
+    ],
+    "cols": [
+     448,
+     2496
+    ],
+    "stripes": "k11-52549 rows 1082:1090 cols 46:2094"
+   },
+   "corrected_rms_defect": 0.012810543179512024,
+   "file": "scans/astra-07.npz",
+   "sha256": "baefe6e0df7b04f2eef39351e3d50cd9068bdf98a76fe470ce1c94dd4ee49b15"
+  },
+  {
+   "id": "astra-08",
+   "model": "astra",
+   "family": "foam",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 901,
+   "center_px": -67.89198087260618,
+   "truncated": false,
+   "radius_px": 71.57058441280279,
+   "eccentricity_px": 33.43014027862081,
+   "eccentric_angle_deg": 279.04253360095254,
+   "photons": 10000.0,
+   "peak": 1.2,
+   "flats": "k11-52557",
+   "band": 2,
+   "column0": null,
+   "stripes": true,
+   "seed": 1912245435,
+   "com_center_px": -67.89201504261905,
+   "sources": {
+    "flats": "k11-52557",
+    "rows": [
+     1076,
+     1084
+    ],
+    "cols": [
+     1908,
+     2420
+    ],
+    "stripes": "k11-52551 rows 1077:1085 cols 2006:2518"
+   },
+   "corrected_rms_defect": 0.02027406170964241,
+   "file": "scans/astra-08.npz",
+   "sha256": "cbb0bd754da362a720892bf697c3a0ccda40f00671a5047b41010873cd479c29"
+  },
+  {
+   "id": "astra-09",
+   "model": "astra",
+   "family": "foam",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 360,
+   "center_px": 229.43608080157847,
+   "truncated": true,
+   "radius_px": 229.73268728431432,
+   "eccentricity_px": 32.31005689457252,
+   "eccentric_angle_deg": 119.38397606691306,
+   "photons": 3000.0,
+   "peak": 1.2,
+   "flats": "k11-52625",
+   "band": 1,
+   "column0": null,
+   "stripes": true,
+   "seed": 50769113,
+   "com_center_px": null,
+   "sources": {
+    "flats": "k11-52625",
+    "rows": [
+     700,
+     708
+    ],
+    "cols": [
+     1236,
+     1748
+    ],
+    "stripes": "k11-52555 rows 1074:1082 cols 413:925"
+   },
+   "corrected_rms_defect": 0.022424135357141495,
+   "file": "scans/astra-09.npz",
+   "sha256": "a23ac8f12e2e682fc0bcd3b4077971a4e7f9137952f0e9c0732b528f590d2e3d"
+  },
+  {
+   "id": "astra-10",
+   "model": "astra",
+   "family": "foam",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 180,
+   "center_px": -79.5517842365812,
+   "truncated": false,
+   "radius_px": 134.16290072923928,
+   "eccentricity_px": 11.165893578869778,
+   "eccentric_angle_deg": 158.76832196227352,
+   "photons": 30000.0,
+   "peak": 2.5,
+   "flats": "k11-52567",
+   "band": 1,
+   "column0": null,
+   "stripes": false,
+   "seed": 1489189062,
+   "com_center_px": -79.55179145512585,
+   "sources": {
+    "flats": "k11-52567",
+    "rows": [
+     700,
+     708
+    ],
+    "cols": [
+     138,
+     650
+    ],
+    "stripes": "k11-52559 rows 1080:1088 cols 1759:2271"
+   },
+   "corrected_rms_defect": 0.011100872419774532,
+   "file": "scans/astra-10.npz",
+   "sha256": "367b5c012ac37bd97a3bbb732bcc7d472dec985acf3106c9103583a305074dd9"
+  },
+  {
+   "id": "astra-11",
+   "model": "astra",
+   "family": "fibres",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 1800,
+   "center_px": 50.978465080693724,
+   "truncated": false,
+   "radius_px": 115.68561137489802,
+   "eccentricity_px": 26.98870289588291,
+   "eccentric_angle_deg": 346.21014386180786,
+   "photons": 3000.0,
+   "peak": 0.4,
+   "flats": "k11-52544",
+   "band": 3,
+   "column0": null,
+   "stripes": false,
+   "seed": 237323026,
+   "com_center_px": 50.97844845882423,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     1500,
+     1508
+    ],
+    "cols": [
+     434,
+     946
+    ],
+    "stripes": "k11-52555 rows 1088:1096 cols 1625:2137"
+   },
+   "corrected_rms_defect": 0.01954333856701851,
+   "file": "scans/astra-11.npz",
+   "sha256": "2394842fb12323da6a12c8b9c1284f7bda1575557229d140d9eb85aa3fa9fb9e"
+  },
+  {
+   "id": "astra-12",
+   "model": "astra",
+   "family": "foam",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 1801,
+   "center_px": 211.33110479927663,
+   "truncated": false,
+   "radius_px": 19.341988608878214,
+   "eccentricity_px": 15.689973142944773,
+   "eccentric_angle_deg": 163.70056455608693,
+   "photons": 30000.0,
+   "peak": 0.4,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": false,
+   "seed": 2043563291,
+   "com_center_px": 211.3309947819065,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     9,
+     17
+    ],
+    "cols": [
+     287,
+     799
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.019214441999793053,
+   "file": "scans/astra-12.npz",
+   "sha256": "15a0718eac619719756e4e5fc57ada2586956e584d2ebd64ef7d593b194639ae"
+  },
+  {
+   "id": "astra-13",
+   "model": "astra",
+   "family": "fibres",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 901,
+   "center_px": 0.3900931287006131,
+   "truncated": true,
+   "radius_px": 306.67154214637947,
+   "eccentricity_px": 16.337495316122318,
+   "eccentric_angle_deg": 153.18941952950303,
+   "photons": 3000.0,
+   "peak": 1.2,
+   "flats": "k11-52625",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 655024560,
+   "com_center_px": null,
+   "sources": {
+    "flats": "k11-52625",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     602,
+     1114
+    ],
+    "stripes": "k11-52544 rows 1078:1086 cols 178:690"
+   },
+   "corrected_rms_defect": 0.02542630396783352,
+   "file": "scans/astra-13.npz",
+   "sha256": "45a2f3377e1e307f75c3f175c27e318054ca30bc9c1290527ebe7a0a02b66caf"
+  },
+  {
+   "id": "astra-14",
+   "model": "astra",
+   "family": "fibres",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 181,
+   "center_px": -136.62113823755527,
+   "truncated": false,
+   "radius_px": 68.1341680601592,
+   "eccentricity_px": 0.8049336353638137,
+   "eccentric_angle_deg": 286.4170857686796,
+   "photons": 3000.0,
+   "peak": 1.2,
+   "flats": "k11-52544",
+   "band": 2,
+   "column0": null,
+   "stripes": false,
+   "seed": 606182158,
+   "com_center_px": -136.62116755979503,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     1076,
+     1084
+    ],
+    "cols": [
+     1554,
+     2066
+    ],
+    "stripes": "k11-52625 rows 1077:1085 cols 435:947"
+   },
+   "corrected_rms_defect": 0.02015342004597187,
+   "file": "scans/astra-14.npz",
+   "sha256": "0c66635febc84f5b10885d74f759805c7ecfe162f90f6032068c99417bf568ba"
+  },
+  {
+   "id": "astra-15",
+   "model": "astra",
+   "family": "fibres",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 360,
+   "center_px": -432.8318732086709,
+   "truncated": false,
+   "radius_px": 12.0,
+   "eccentricity_px": 0.0,
+   "eccentric_angle_deg": 194.426240723428,
+   "photons": 30000.0,
+   "peak": 1.2,
+   "flats": "k11-52544",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 1086223023,
+   "com_center_px": -432.83201048974684,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     68,
+     1092
+    ],
+    "stripes": "k11-52553 rows 1084:1092 cols 1255:2279"
+   },
+   "corrected_rms_defect": 0.007947270758450031,
+   "file": "scans/astra-15.npz",
+   "sha256": "774383a77341145e27f3a12b143b66efb9daf0493af43a4b65e2c2aa093282d5"
+  },
+  {
+   "id": "astra-16",
+   "model": "astra",
+   "family": "foam",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 901,
+   "center_px": -225.91574652533026,
+   "truncated": false,
+   "radius_px": 164.80505358409695,
+   "eccentricity_px": 45.257161140982056,
+   "eccentric_angle_deg": 149.60518207077521,
+   "photons": 3000.0,
+   "peak": 1.2,
+   "flats": "k11-52557",
+   "band": 2,
+   "column0": null,
+   "stripes": false,
+   "seed": 1178245861,
+   "com_center_px": -225.91575848460604,
+   "sources": {
+    "flats": "k11-52557",
+    "rows": [
+     1076,
+     1084
+    ],
+    "cols": [
+     1458,
+     2482
+    ],
+    "stripes": "k11-52611 rows 1074:1082 cols 1380:2404"
+   },
+   "corrected_rms_defect": 0.04400531202554703,
+   "file": "scans/astra-16.npz",
+   "sha256": "0e73251659ab1224392920e16ce6b1fd9b33154cb0bf4a32d7bae988e183093f"
+  },
+  {
+   "id": "astra-17",
+   "model": "astra",
+   "family": "fibres",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 360,
+   "center_px": -274.15558607248136,
+   "truncated": false,
+   "radius_px": 81.41512135482444,
+   "eccentricity_px": 65.06928535361101,
+   "eccentric_angle_deg": 160.8159317305799,
+   "photons": 10000.0,
+   "peak": 0.4,
+   "flats": "k11-52544",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 1184825209,
+   "com_center_px": -274.1555794354723,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     300,
+     308
+    ],
+    "cols": [
+     863,
+     1887
+    ],
+    "stripes": "k11-52563 rows 1087:1095 cols 992:2016"
+   },
+   "corrected_rms_defect": 0.01154622994363308,
+   "file": "scans/astra-17.npz",
+   "sha256": "c42d3162ac663e7b9eb09a411b2c7199245a7403b32540d0d0203865c6eb46bb"
+  },
+  {
+   "id": "astra-18",
+   "model": "astra",
+   "family": "foam",
+   "n": 2048,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 901,
+   "center_px": -670.9823832073973,
+   "truncated": false,
+   "radius_px": 113.38659000364817,
+   "eccentricity_px": 135.52741597613144,
+   "eccentric_angle_deg": 310.68222427943886,
+   "photons": 10000.0,
+   "peak": 1.2,
+   "flats": "k11-52605",
+   "band": 1,
+   "column0": null,
+   "stripes": false,
+   "seed": 1206732007,
+   "com_center_px": -670.9824207555785,
+   "sources": {
+    "flats": "k11-52605",
+    "rows": [
+     700,
+     708
+    ],
+    "cols": [
+     0,
+     2048
+    ],
+    "stripes": "k11-52613 rows 1077:1085 cols 23:2071"
+   },
+   "corrected_rms_defect": 0.011951619759202003,
+   "file": "scans/astra-18.npz",
+   "sha256": "61589644f1356fbeb56d85693889f13d806ead90e719108439bf69ee648ca0bd"
+  },
+  {
+   "id": "astra-19",
+   "model": "astra",
+   "family": "foam",
+   "n": 1024,
+   "rows": 8,
+   "turn": "full",
+   "views": 1800,
+   "center_px": -150.6015526813755,
+   "truncated": false,
+   "radius_px": 215.51277036077488,
+   "eccentricity_px": 18.118271698791013,
+   "eccentric_angle_deg": 3.8446753839896974,
+   "photons": 30000.0,
+   "peak": 1.2,
+   "flats": "k11-52619",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 206462414,
+   "com_center_px": -150.60156290890586,
+   "sources": {
+    "flats": "k11-52619",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     635,
+     1659
+    ],
+    "stripes": "k11-52595 rows 1070:1078 cols 1524:2548"
+   },
+   "corrected_rms_defect": 0.00856648851186037,
+   "file": "scans/astra-19.npz",
+   "sha256": "fc6fbc37c500659cc5287649f11f4bed2a658d26c012d476a121254242536f0a"
+  },
+  {
+   "id": "astra-20",
+   "model": "astra",
+   "family": "fibres",
+   "n": 2048,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 901,
+   "center_px": -329.56924635065366,
+   "truncated": false,
+   "radius_px": 442.34967521549214,
+   "eccentricity_px": 88.80548629390329,
+   "eccentric_angle_deg": 46.155469322611786,
+   "photons": 3000.0,
+   "peak": 1.2,
+   "flats": "k11-52625",
+   "band": 1,
+   "column0": null,
+   "stripes": true,
+   "seed": 678669297,
+   "com_center_px": -329.5692195464851,
+   "sources": {
+    "flats": "k11-52625",
+    "rows": [
+     700,
+     708
+    ],
+    "cols": [
+     56,
+     2104
+    ],
+    "stripes": "k11-52605 rows 1067:1075 cols 159:2207"
+   },
+   "corrected_rms_defect": 0.02204243652522564,
+   "file": "scans/astra-20.npz",
+   "sha256": "5537763774fd5e2149a7cd7de553191a628ceae8d55fcf1b7d148348553fb0aa"
+  },
+  {
+   "id": "astra-21",
+   "model": "astra",
+   "family": "foam",
+   "n": 1024,
+   "rows": 8,
+   "turn": "full",
+   "views": 1800,
+   "center_px": -194.92798207431468,
+   "truncated": false,
+   "radius_px": 128.34284253469318,
+   "eccentricity_px": 9.513457446667562,
+   "eccentric_angle_deg": 125.0946149640794,
+   "photons": 10000.0,
+   "peak": 1.2,
+   "flats": "k11-52557",
+   "band": 2,
+   "column0": null,
+   "stripes": true,
+   "seed": 1874998094,
+   "com_center_px": -194.92797583769573,
+   "sources": {
+    "flats": "k11-52557",
+    "rows": [
+     1076,
+     1084
+    ],
+    "cols": [
+     1070,
+     2094
+    ],
+    "stripes": "k11-52615 rows 1086:1094 cols 729:1753"
+   },
+   "corrected_rms_defect": 0.06289070099592209,
+   "file": "scans/astra-21.npz",
+   "sha256": "70f93e257739c30dab8c57a1aaa6663dd65abfb1f0b3e8579780a04e92f31016"
+  },
+  {
+   "id": "astra-22",
+   "model": "astra",
+   "family": "foam",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 900,
+   "center_px": 45.35447276904674,
+   "truncated": false,
+   "radius_px": 179.23006338483955,
+   "eccentricity_px": 8.39101217954058,
+   "eccentric_angle_deg": 153.48868973222554,
+   "photons": 30000.0,
+   "peak": 2.5,
+   "flats": "k11-52567",
+   "band": 3,
+   "column0": null,
+   "stripes": true,
+   "seed": 1430940078,
+   "com_center_px": 45.35451423849085,
+   "sources": {
+    "flats": "k11-52567",
+    "rows": [
+     1500,
+     1508
+    ],
+    "cols": [
+     684,
+     1196
+    ],
+    "stripes": "k11-52549 rows 1079:1087 cols 1931:2443"
+   },
+   "corrected_rms_defect": 0.011179004795849323,
+   "file": "scans/astra-22.npz",
+   "sha256": "a86b6e53397b941b897c1859e0a420a43bd2c38b5d25d63adadd2e7da6c3a401"
+  },
+  {
+   "id": "astra-23",
+   "model": "astra",
+   "family": "foam",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 360,
+   "center_px": 153.63342992227493,
+   "truncated": true,
+   "radius_px": 211.81376738264186,
+   "eccentricity_px": 15.161508723624584,
+   "eccentric_angle_deg": 276.5291119490996,
+   "photons": 30000.0,
+   "peak": 0.4,
+   "flats": "k11-52544",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 963407526,
+   "com_center_px": null,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     222,
+     734
+    ],
+    "stripes": "k11-52553 rows 1080:1088 cols 1715:2227"
+   },
+   "corrected_rms_defect": 0.008090243674814701,
+   "file": "scans/astra-23.npz",
+   "sha256": "d7e2bf722d2c46f1190df2d7777d7fdc9989ff81a770ec36f1e57c4fd06a7403"
+  },
+  {
+   "id": "tigre-00",
+   "model": "tigre",
+   "family": "rock",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 361,
+   "center_px": 54.0,
+   "truncated": false,
+   "radius_px": 76.4203962247822,
+   "eccentricity_px": 33.1280317915781,
+   "eccentric_angle_deg": 181.1560875425547,
+   "photons": 10000.0,
+   "peak": 1.2,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": false,
+   "seed": 1072832720,
+   "com_center_px": 53.99934974145984,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     12,
+     20
+    ],
+    "cols": [
+     841,
+     1353
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.024479679763317108,
+   "file": "scans/tigre-00.npz",
+   "sha256": "1c4772f7f93dfdcbf6f660f01c024ae98a1ff6c2e5d9d01f0561b8b62d715355"
+  },
+  {
+   "id": "tigre-01",
+   "model": "tigre",
+   "family": "rock",
+   "n": 1024,
+   "rows": 8,
+   "turn": "full",
+   "views": 1800,
+   "center_px": -240.0,
+   "truncated": false,
+   "radius_px": 155.51985065783376,
+   "eccentricity_px": 37.46940308305121,
+   "eccentric_angle_deg": 158.6836575145046,
+   "photons": 30000.0,
+   "peak": 0.4,
+   "flats": "k11-52605",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 94644959,
+   "com_center_px": -239.99486914775548,
+   "sources": {
+    "flats": "k11-52605",
+    "rows": [
+     300,
+     308
+    ],
+    "cols": [
+     149,
+     1173
+    ],
+    "stripes": "k11-52563 rows 1077:1085 cols 484:1508"
+   },
+   "corrected_rms_defect": 0.008678426966071129,
+   "file": "scans/tigre-01.npz",
+   "sha256": "3f0fcaabc3f22366624c370c4d73127bdf8d50685c71463fbb5d7ba4b00b1431"
+  },
+  {
+   "id": "tigre-02",
+   "model": "tigre",
+   "family": "rock",
+   "n": 2048,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 900,
+   "center_px": 206.0,
+   "truncated": true,
+   "radius_px": 1356.0100548237679,
+   "eccentricity_px": 155.74849857478856,
+   "eccentric_angle_deg": 286.2708241896456,
+   "photons": 10000.0,
+   "peak": 2.5,
+   "flats": "k11-52544",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 1524568606,
+   "com_center_px": null,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     300,
+     308
+    ],
+    "cols": [
+     81,
+     2129
+    ],
+    "stripes": "k11-52609 rows 1065:1073 cols 157:2205"
+   },
+   "corrected_rms_defect": 0.024888262152671814,
+   "file": "scans/tigre-02.npz",
+   "sha256": "0e1a7aa5f9881d7abe18f953d145690eaeda6ddc9fa8b5beb466e740bcd48b1a"
+  },
+  {
+   "id": "tigre-03",
+   "model": "tigre",
+   "family": "rock",
+   "n": 512,
+   "rows": 8,
+   "turn": "full",
+   "views": 720,
+   "center_px": -56.0,
+   "truncated": false,
+   "radius_px": 114.2974648855533,
+   "eccentricity_px": 29.96238823409877,
+   "eccentric_angle_deg": 78.53995071961165,
+   "photons": 10000.0,
+   "peak": 0.4,
+   "flats": "k11-52557",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 2098387541,
+   "com_center_px": -55.99976931396594,
+   "sources": {
+    "flats": "k11-52557",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     1657,
+     2169
+    ],
+    "stripes": "k11-52563 rows 1066:1074 cols 1592:2104"
+   },
+   "corrected_rms_defect": 0.03705514967441559,
+   "file": "scans/tigre-03.npz",
+   "sha256": "ad12ec7e220ac46d94a684e840098a260a0151b710c75317ca00738f0a918777"
+  },
+  {
+   "id": "tigre-04",
+   "model": "tigre",
+   "family": "foam",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 1800,
+   "center_px": 210.0,
+   "truncated": false,
+   "radius_px": 17.920385634135148,
+   "eccentricity_px": 20.29927223203621,
+   "eccentric_angle_deg": 23.894935848749235,
+   "photons": 30000.0,
+   "peak": 2.5,
+   "flats": "k11-52625",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 904820148,
+   "com_center_px": 209.99917578830218,
+   "sources": {
+    "flats": "k11-52625",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     751,
+     1263
+    ],
+    "stripes": "k11-52555 rows 1083:1091 cols 747:1259"
+   },
+   "corrected_rms_defect": 0.008927023969590664,
+   "file": "scans/tigre-04.npz",
+   "sha256": "3713dcad2a5b365f1310d3e617a1f1c1f8d234477f4e8d8d9e85449a1e6fce62"
+  },
+  {
+   "id": "tigre-05",
+   "model": "tigre",
+   "family": "rock",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 180,
+   "center_px": 180.75,
+   "truncated": true,
+   "radius_px": 185.47345705621422,
+   "eccentricity_px": 1.802261342844131,
+   "eccentric_angle_deg": 175.0608050751153,
+   "photons": 3000.0,
+   "peak": 2.5,
+   "flats": "k11-52625",
+   "band": 3,
+   "column0": null,
+   "stripes": true,
+   "seed": 1108915412,
+   "com_center_px": null,
+   "sources": {
+    "flats": "k11-52625",
+    "rows": [
+     1500,
+     1508
+    ],
+    "cols": [
+     8,
+     520
+    ],
+    "stripes": "k11-52567 rows 1085:1093 cols 806:1318"
+   },
+   "corrected_rms_defect": 0.03333274647593498,
+   "file": "scans/tigre-05.npz",
+   "sha256": "550db4f83176161f46f97afc684728b0153f206200fa31794bbae6a4c5c2057b"
+  },
+  {
+   "id": "tigre-06",
+   "model": "tigre",
+   "family": "rock",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 181,
+   "center_px": -100.5,
+   "truncated": false,
+   "radius_px": 105.7013081514931,
+   "eccentricity_px": 26.973210325766836,
+   "eccentric_angle_deg": 225.82253875466728,
+   "photons": 10000.0,
+   "peak": 0.4,
+   "flats": "k11-52557",
+   "band": 3,
+   "column0": null,
+   "stripes": true,
+   "seed": 1962423190,
+   "com_center_px": -100.4979542482726,
+   "sources": {
+    "flats": "k11-52557",
+    "rows": [
+     1500,
+     1508
+    ],
+    "cols": [
+     2022,
+     2534
+    ],
+    "stripes": "k11-52613 rows 1077:1085 cols 893:1405"
+   },
+   "corrected_rms_defect": 0.019824353978037834,
+   "file": "scans/tigre-06.npz",
+   "sha256": "9ab83c6f234f53dadb18852924c903289cfaf6e949cc8db623b211a11e3897f7"
+  },
+  {
+   "id": "tigre-07",
+   "model": "tigre",
+   "family": "foam",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 1801,
+   "center_px": -45.25,
+   "truncated": false,
+   "radius_px": 419.1970128194892,
+   "eccentricity_px": 0.5425498445220456,
+   "eccentric_angle_deg": 77.14191703083225,
+   "photons": 30000.0,
+   "peak": 2.5,
+   "flats": "k11-52557",
+   "band": 1,
+   "column0": null,
+   "stripes": true,
+   "seed": 825686935,
+   "com_center_px": -45.25368466823977,
+   "sources": {
+    "flats": "k11-52557",
+    "rows": [
+     700,
+     708
+    ],
+    "cols": [
+     12,
+     1036
+    ],
+    "stripes": "k11-52559 rows 1083:1091 cols 39:1063"
+   },
+   "corrected_rms_defect": 0.07281181216239929,
+   "file": "scans/tigre-07.npz",
+   "sha256": "92d7460d77f7a9d7d1b576a0876cf9a2e53f947e3e077759fae43b2d32738bcc"
+  },
+  {
+   "id": "tigre-08",
+   "model": "tigre",
+   "family": "rock",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 900,
+   "center_px": -411.5,
+   "truncated": false,
+   "radius_px": 52.94972890109015,
+   "eccentricity_px": 8.713824163666214,
+   "eccentric_angle_deg": 53.98493469100126,
+   "photons": 3000.0,
+   "peak": 0.4,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 1743057337,
+   "com_center_px": -411.4995626244754,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     5,
+     13
+    ],
+    "cols": [
+     151,
+     1175
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.03063594363629818,
+   "file": "scans/tigre-08.npz",
+   "sha256": "2684c4475c3edcfa184c8c5b6b165ca8b304e249ab2132db49ca6cf55636ec51"
+  },
+  {
+   "id": "tigre-09",
+   "model": "tigre",
+   "family": "rock",
+   "n": 512,
+   "rows": 8,
+   "turn": "full",
+   "views": 360,
+   "center_px": 88.0,
+   "truncated": false,
+   "radius_px": 111.33307835349255,
+   "eccentricity_px": 37.56786797915069,
+   "eccentric_angle_deg": 260.6496782101704,
+   "photons": 30000.0,
+   "peak": 1.2,
+   "flats": "k11-52557",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 1966489603,
+   "com_center_px": 87.99947113278435,
+   "sources": {
+    "flats": "k11-52557",
+    "rows": [
+     300,
+     308
+    ],
+    "cols": [
+     362,
+     874
+    ],
+    "stripes": "k11-52625 rows 1078:1086 cols 1719:2231"
+   },
+   "corrected_rms_defect": 0.07483860105276108,
+   "file": "scans/tigre-09.npz",
+   "sha256": "e917c0bd0462a7a1713786ccee7dd341a582235841b14f3b13454aac18292f90"
+  },
+  {
+   "id": "tigre-10",
+   "model": "tigre",
+   "family": "rock",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 900,
+   "center_px": -3.5,
+   "truncated": false,
+   "radius_px": 114.59614831202755,
+   "eccentricity_px": 10.865344371702818,
+   "eccentric_angle_deg": 31.422598568785475,
+   "photons": 10000.0,
+   "peak": 0.4,
+   "flats": "k11-52544",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 1027571482,
+   "com_center_px": -3.498835149582817,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     103,
+     615
+    ],
+    "stripes": "k11-52595 rows 1072:1080 cols 1008:1520"
+   },
+   "corrected_rms_defect": 0.011933958157896996,
+   "file": "scans/tigre-10.npz",
+   "sha256": "4ea1121a122928d66859ac152eebbe5b9d1532578ccd298d76f589186ef5b40d"
+  },
+  {
+   "id": "tigre-11",
+   "model": "tigre",
+   "family": "foam",
+   "n": 2048,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 180,
+   "center_px": 898.0,
+   "truncated": false,
+   "radius_px": 22.614393541504292,
+   "eccentricity_px": 73.9913770954547,
+   "eccentric_angle_deg": 68.49763768272983,
+   "photons": 10000.0,
+   "peak": 0.4,
+   "flats": "k11-52567",
+   "band": 0,
+   "column0": null,
+   "stripes": false,
+   "seed": 745469873,
+   "com_center_px": 897.9654196964851,
+   "sources": {
+    "flats": "k11-52567",
+    "rows": [
+     300,
+     308
+    ],
+    "cols": [
+     267,
+     2315
+    ],
+    "stripes": "k11-52551 rows 1073:1081 cols 101:2149"
+   },
+   "corrected_rms_defect": 0.011137262918055058,
+   "file": "scans/tigre-11.npz",
+   "sha256": "93c1a90d456f967f00cbc742b46eababa2f87c8ea7bf21d93f32c696614ed638"
+  },
+  {
+   "id": "tigre-12",
+   "model": "tigre",
+   "family": "foam",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 900,
+   "center_px": 459.0,
+   "truncated": false,
+   "radius_px": 17.748352699945947,
+   "eccentricity_px": 4.670076036300934,
+   "eccentric_angle_deg": 17.515690376609278,
+   "photons": 30000.0,
+   "peak": 2.5,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 1833848769,
+   "com_center_px": 458.9934603972552,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     4,
+     12
+    ],
+    "cols": [
+     461,
+     1485
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.0262521430850029,
+   "file": "scans/tigre-12.npz",
+   "sha256": "234ec7b1f0b540c5b5d6e249cb56139eefe56c6cbf03cc200582f18d524a1049"
+  },
+  {
+   "id": "tigre-13",
+   "model": "tigre",
+   "family": "rock",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 180,
+   "center_px": 85.25,
+   "truncated": false,
+   "radius_px": 348.5618537003563,
+   "eccentricity_px": 19.333919876036525,
+   "eccentric_angle_deg": 272.3765129457749,
+   "photons": 3000.0,
+   "peak": 2.5,
+   "flats": "k11-52544",
+   "band": 2,
+   "column0": null,
+   "stripes": true,
+   "seed": 1700910310,
+   "com_center_px": 85.24863690964298,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     1076,
+     1084
+    ],
+    "cols": [
+     1320,
+     2344
+    ],
+    "stripes": "k11-52611 rows 1083:1091 cols 411:1435"
+   },
+   "corrected_rms_defect": 0.036675579845905304,
+   "file": "scans/tigre-13.npz",
+   "sha256": "2f8cd63687f434b7e251d940c4a816dcdd735421bd6f937b39dac976408d1e22"
+  },
+  {
+   "id": "tigre-14",
+   "model": "tigre",
+   "family": "rock",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 360,
+   "center_px": -109.75,
+   "truncated": true,
+   "radius_px": 655.8774282403444,
+   "eccentricity_px": 5.742070433885447,
+   "eccentric_angle_deg": 170.49023950234152,
+   "photons": 3000.0,
+   "peak": 1.2,
+   "flats": "k11-52544",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 1713337955,
+   "com_center_px": null,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     300,
+     308
+    ],
+    "cols": [
+     1244,
+     2268
+    ],
+    "stripes": "k11-52548 rows 1081:1089 cols 994:2018"
+   },
+   "corrected_rms_defect": 0.028656722977757454,
+   "file": "scans/tigre-14.npz",
+   "sha256": "e82f44f882006d64786b394ea6e89aa19f6512451765c1c5a756c6a29a7d2912"
+  },
+  {
+   "id": "tigre-15",
+   "model": "tigre",
+   "family": "rock",
+   "n": 1024,
+   "rows": 8,
+   "turn": "full",
+   "views": 360,
+   "center_px": -47.25,
+   "truncated": false,
+   "radius_px": 153.99428633929918,
+   "eccentricity_px": 55.0939888813033,
+   "eccentric_angle_deg": 134.22971589318794,
+   "photons": 30000.0,
+   "peak": 2.5,
+   "flats": "k11-52619",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 1963749420,
+   "com_center_px": -47.24765016825165,
+   "sources": {
+    "flats": "k11-52619",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     296,
+     1320
+    ],
+    "stripes": "k11-52613 rows 1071:1079 cols 993:2017"
+   },
+   "corrected_rms_defect": 0.00986062828451395,
+   "file": "scans/tigre-15.npz",
+   "sha256": "45f87ea18a24f96688b004908e7d7c339d290908a32d6754f6b53cabc4075b0d"
+  },
+  {
+   "id": "tigre-16",
+   "model": "tigre",
+   "family": "foam",
+   "n": 512,
+   "rows": 8,
+   "turn": "full",
+   "views": 3600,
+   "center_px": 208.0,
+   "truncated": false,
+   "radius_px": 12.0,
+   "eccentricity_px": 0.0,
+   "eccentric_angle_deg": 35.096947914778255,
+   "photons": 10000.0,
+   "peak": 0.4,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": false,
+   "seed": 1199921957,
+   "com_center_px": 207.99983520841658,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     8,
+     16
+    ],
+    "cols": [
+     860,
+     1372
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.024048468098044395,
+   "file": "scans/tigre-16.npz",
+   "sha256": "6f33e464043b27c18050cfefc9750796bd62179cd0f12104bc93f24068d53184"
+  },
+  {
+   "id": "tigre-17",
+   "model": "tigre",
+   "family": "rock",
+   "n": 512,
+   "rows": 8,
+   "turn": "full",
+   "views": 1800,
+   "center_px": -86.5,
+   "truncated": false,
+   "radius_px": 117.63127560872994,
+   "eccentricity_px": 11.48188183766536,
+   "eccentric_angle_deg": 161.95841397526658,
+   "photons": 30000.0,
+   "peak": 2.5,
+   "flats": "k11-52619",
+   "band": 1,
+   "column0": null,
+   "stripes": false,
+   "seed": 2040636969,
+   "com_center_px": -86.50022423067333,
+   "sources": {
+    "flats": "k11-52619",
+    "rows": [
+     700,
+     708
+    ],
+    "cols": [
+     942,
+     1454
+    ],
+    "stripes": "k11-52548 rows 1072:1080 cols 1491:2003"
+   },
+   "corrected_rms_defect": 0.01007039938122034,
+   "file": "scans/tigre-17.npz",
+   "sha256": "c72fc41c7c5e3fef71f882858f57d7aa0451d9fba0f0e2064464be9cebcff8d0"
+  },
+  {
+   "id": "tigre-18",
+   "model": "tigre",
+   "family": "rock",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 180,
+   "center_px": 51.75,
+   "truncated": true,
+   "radius_px": 277.73566605302085,
+   "eccentricity_px": 11.291207938713114,
+   "eccentric_angle_deg": 257.31890654427553,
+   "photons": 30000.0,
+   "peak": 2.5,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 1805009824,
+   "com_center_px": null,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     6,
+     14
+    ],
+    "cols": [
+     907,
+     1419
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.0306391678750515,
+   "file": "scans/tigre-18.npz",
+   "sha256": "d8e444628be95a79e88a8358323fffbc85d90a84f7ded793a6c2b767a955d0df"
+  },
+  {
+   "id": "tigre-19",
+   "model": "tigre",
+   "family": "foam",
+   "n": 1024,
+   "rows": 8,
+   "turn": "full",
+   "views": 1800,
+   "center_px": 269.75,
+   "truncated": false,
+   "radius_px": 104.19813727682875,
+   "eccentricity_px": 5.445873845873185,
+   "eccentric_angle_deg": 245.82908815404127,
+   "photons": 3000.0,
+   "peak": 0.4,
+   "flats": "k11-52544",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 1866869661,
+   "com_center_px": 269.74811506622905,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     1363,
+     2387
+    ],
+    "stripes": "k11-52557 rows 1085:1093 cols 1187:2211"
+   },
+   "corrected_rms_defect": 0.0209086611866951,
+   "file": "scans/tigre-19.npz",
+   "sha256": "47673d6da61ac8a5e8f77e7b2283f62df65db1fd53c8a89071bfbaa47f35659b"
+  },
+  {
+   "id": "tigre-20",
+   "model": "tigre",
+   "family": "foam",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 1801,
+   "center_px": 210.75,
+   "truncated": true,
+   "radius_px": 232.9033609925524,
+   "eccentricity_px": 30.079625995694418,
+   "eccentric_angle_deg": 5.675528136757775,
+   "photons": 3000.0,
+   "peak": 1.2,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 961083439,
+   "com_center_px": null,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     7,
+     15
+    ],
+    "cols": [
+     61,
+     573
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.032285552471876144,
+   "file": "scans/tigre-20.npz",
+   "sha256": "4a28ee886f77fcb4837cc7bad8e7e382e9ff68e3d4db8ff89a4431ae1ee99292"
+  },
+  {
+   "id": "tigre-21",
+   "model": "tigre",
+   "family": "rock",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 360,
+   "center_px": 272.0,
+   "truncated": false,
+   "radius_px": 125.47617370191449,
+   "eccentricity_px": 34.6568011925645,
+   "eccentric_angle_deg": 78.06283209138009,
+   "photons": 3000.0,
+   "peak": 1.2,
+   "flats": "k11-52605",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 1941688195,
+   "com_center_px": 272.0217401548144,
+   "sources": {
+    "flats": "k11-52605",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     715,
+     1739
+    ],
+    "stripes": "k11-52559 rows 1072:1080 cols 937:1961"
+   },
+   "corrected_rms_defect": 0.02140742912888527,
+   "file": "scans/tigre-21.npz",
+   "sha256": "6944ad44c3788cb958b525959ecbcbf2dfea04e4c7e3ac6cdc82b84b393a40bf"
+  },
+  {
+   "id": "tigre-22",
+   "model": "tigre",
+   "family": "rock",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 360,
+   "center_px": 167.0,
+   "truncated": false,
+   "radius_px": 45.37584499504237,
+   "eccentricity_px": 6.6901375193335575,
+   "eccentric_angle_deg": 107.5995355307172,
+   "photons": 30000.0,
+   "peak": 1.2,
+   "flats": "k11-52567",
+   "band": 2,
+   "column0": null,
+   "stripes": true,
+   "seed": 744194153,
+   "com_center_px": 167.00158518148135,
+   "sources": {
+    "flats": "k11-52567",
+    "rows": [
+     1076,
+     1084
+    ],
+    "cols": [
+     522,
+     1034
+    ],
+    "stripes": "k11-52567 rows 1081:1089 cols 70:582"
+   },
+   "corrected_rms_defect": 0.008008510805666447,
+   "file": "scans/tigre-22.npz",
+   "sha256": "35421fedbb82dfbe409607b28d28508f9384173f24b72e26ee58ff41a0d5b8df"
+  },
+  {
+   "id": "tigre-23",
+   "model": "tigre",
+   "family": "foam",
+   "n": 2048,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 901,
+   "center_px": 747.5,
+   "truncated": false,
+   "radius_px": 185.30730939716778,
+   "eccentricity_px": 1.9066315993850003,
+   "eccentric_angle_deg": 143.70210263718164,
+   "photons": 10000.0,
+   "peak": 0.4,
+   "flats": "k11-52567",
+   "band": 1,
+   "column0": null,
+   "stripes": true,
+   "seed": 2053714249,
+   "com_center_px": 747.4918794179214,
+   "sources": {
+    "flats": "k11-52567",
+    "rows": [
+     700,
+     708
+    ],
+    "cols": [
+     141,
+     2189
+    ],
+    "stripes": "k11-52549 rows 1088:1096 cols 256:2304"
+   },
+   "corrected_rms_defect": 0.011524321511387825,
+   "file": "scans/tigre-23.npz",
+   "sha256": "7da61361b5c582f4e89c3915ec45cc058fc6fbeeb0a263b955a57a8a9b82ad5a"
+  },
+  {
+   "id": "tomojax-00",
+   "model": "tomojax",
+   "family": "fibres",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 1800,
+   "center_px": 144.60995059539238,
+   "truncated": false,
+   "radius_px": 135.8940164604678,
+   "eccentricity_px": 0.1424788654065378,
+   "eccentric_angle_deg": 111.85527208663807,
+   "photons": 3000.0,
+   "peak": 0.4,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": false,
+   "seed": 1013045319,
+   "com_center_px": 144.61000627252935,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     14,
+     22
+    ],
+    "cols": [
+     395,
+     1419
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.028419075533747673,
+   "file": "scans/tomojax-00.npz",
+   "sha256": "ab63f498656ac784cc309762a2968f891d882055be92b4f38b9c945625b2b687"
+  },
+  {
+   "id": "tomojax-01",
+   "model": "tomojax",
+   "family": "fibres",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 900,
+   "center_px": 79.8911766022589,
+   "truncated": false,
+   "radius_px": 239.38125109807257,
+   "eccentricity_px": 66.46248474047763,
+   "eccentric_angle_deg": 47.660552211687815,
+   "photons": 3000.0,
+   "peak": 2.5,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": false,
+   "seed": 1551086927,
+   "com_center_px": 79.8911973144971,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     6,
+     14
+    ],
+    "cols": [
+     111,
+     1135
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.035547059029340744,
+   "file": "scans/tomojax-01.npz",
+   "sha256": "eb383df869bf6af615dc6c9eea363360095cfc1cdbf69636016377cf44505299"
+  },
+  {
+   "id": "tomojax-02",
+   "model": "tomojax",
+   "family": "fibres",
+   "n": 1024,
+   "rows": 8,
+   "turn": "full",
+   "views": 360,
+   "center_px": -325.18188173002517,
+   "truncated": true,
+   "radius_px": 358.9989652685681,
+   "eccentricity_px": 77.822960336418,
+   "eccentric_angle_deg": 307.06815820616464,
+   "photons": 30000.0,
+   "peak": 0.4,
+   "flats": "k11-52619",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 809744092,
+   "com_center_px": null,
+   "sources": {
+    "flats": "k11-52619",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     430,
+     1454
+    ],
+    "stripes": "k11-52619 rows 1074:1082 cols 1149:2173"
+   },
+   "corrected_rms_defect": 0.00806343276053667,
+   "file": "scans/tomojax-02.npz",
+   "sha256": "741f6a0e55306a9d4a5da22eec244ba92ecec7d79b79c91a8405bf3d358fc6b8"
+  },
+  {
+   "id": "tomojax-03",
+   "model": "tomojax",
+   "family": "rock",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 361,
+   "center_px": -42.99684123961225,
+   "truncated": false,
+   "radius_px": 265.5674838121518,
+   "eccentricity_px": 12.208453585243124,
+   "eccentric_angle_deg": 288.8035975523684,
+   "photons": 10000.0,
+   "peak": 0.4,
+   "flats": "k11-52605",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 1001876717,
+   "com_center_px": -42.996835558948874,
+   "sources": {
+    "flats": "k11-52605",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     1417,
+     2441
+    ],
+    "stripes": "k11-52555 rows 1081:1089 cols 848:1872"
+   },
+   "corrected_rms_defect": 0.012241807766258717,
+   "file": "scans/tomojax-03.npz",
+   "sha256": "5548abd042f1761321ccecfbc4ec2237cdf9bb5bd5b3d9daa05257b32701a308"
+  },
+  {
+   "id": "tomojax-04",
+   "model": "tomojax",
+   "family": "fibres",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 181,
+   "center_px": -117.99381613792043,
+   "truncated": false,
+   "radius_px": 98.109476026485,
+   "eccentricity_px": 19.179748677651528,
+   "eccentric_angle_deg": 151.2157441393227,
+   "photons": 3000.0,
+   "peak": 1.2,
+   "flats": "k11-52544",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 337924250,
+   "com_center_px": -117.99382481818509,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     1670,
+     2182
+    ],
+    "stripes": "k11-52559 rows 1081:1089 cols 156:668"
+   },
+   "corrected_rms_defect": 0.021196164190769196,
+   "file": "scans/tomojax-04.npz",
+   "sha256": "39c895b34e8cc374ac5d27a29c869c24dc63d3a67405f586f2fa27e5bffae69e"
+  },
+  {
+   "id": "tomojax-05",
+   "model": "tomojax",
+   "family": "fibres",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 361,
+   "center_px": -216.6897729108384,
+   "truncated": false,
+   "radius_px": 143.22495703661494,
+   "eccentricity_px": 0.45724999829548324,
+   "eccentric_angle_deg": 252.78127980371355,
+   "photons": 3000.0,
+   "peak": 2.5,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": false,
+   "seed": 1948369064,
+   "com_center_px": -216.6897706869663,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     13,
+     21
+    ],
+    "cols": [
+     349,
+     1373
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.03473895788192749,
+   "file": "scans/tomojax-05.npz",
+   "sha256": "867ae0f1fa96ec72144dcfb020a3378e7f46bdae40b1ddfdcb3028fec56fb938"
+  },
+  {
+   "id": "tomojax-06",
+   "model": "tomojax",
+   "family": "rock",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 1801,
+   "center_px": 103.07518578842254,
+   "truncated": false,
+   "radius_px": 95.12081940792432,
+   "eccentricity_px": 13.36715860482724,
+   "eccentric_angle_deg": 353.77909767457334,
+   "photons": 10000.0,
+   "peak": 2.5,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 326351171,
+   "com_center_px": 103.07518769964224,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     3,
+     11
+    ],
+    "cols": [
+     576,
+     1088
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.028315242379903793,
+   "file": "scans/tomojax-06.npz",
+   "sha256": "f5bfaab13a46ac58a33fde5867935f1c92cd03fa2644595da5de1b9032babf7c"
+  },
+  {
+   "id": "tomojax-07",
+   "model": "tomojax",
+   "family": "fibres",
+   "n": 2048,
+   "rows": 8,
+   "turn": "full",
+   "views": 3600,
+   "center_px": 335.037192298542,
+   "truncated": false,
+   "radius_px": 379.55932510804854,
+   "eccentricity_px": 45.55261418407927,
+   "eccentric_angle_deg": 168.79039902214328,
+   "photons": 3000.0,
+   "peak": 0.4,
+   "flats": "k11-52625",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 2016648819,
+   "com_center_px": 335.0371705093469,
+   "sources": {
+    "flats": "k11-52625",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     3,
+     2051
+    ],
+    "stripes": "k11-52563 rows 1081:1089 cols 430:2478"
+   },
+   "corrected_rms_defect": 0.019784588366746902,
+   "file": "scans/tomojax-07.npz",
+   "sha256": "d896c9f2c855eb4e0a835af1c088cfb0a8dd2bcee46523e85887b8b8098cfe41"
+  },
+  {
+   "id": "tomojax-08",
+   "model": "tomojax",
+   "family": "rock",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 181,
+   "center_px": -78.03309759440441,
+   "truncated": false,
+   "radius_px": 74.38726719355961,
+   "eccentricity_px": 14.877749991414744,
+   "eccentric_angle_deg": 65.25993325255894,
+   "photons": 30000.0,
+   "peak": 2.5,
+   "flats": "k11-52567",
+   "band": 4,
+   "column0": null,
+   "stripes": false,
+   "seed": 1249393807,
+   "com_center_px": -78.03311779638756,
+   "sources": {
+    "flats": "k11-52567",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     325,
+     837
+    ],
+    "stripes": "k11-52625 rows 1069:1077 cols 477:989"
+   },
+   "corrected_rms_defect": 0.009404446929693222,
+   "file": "scans/tomojax-08.npz",
+   "sha256": "a47c51e1840de46465a4686de4aa2d748ad8051f99ebb349f402c921435bff0b"
+  },
+  {
+   "id": "tomojax-09",
+   "model": "tomojax",
+   "family": "rock",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 181,
+   "center_px": 148.63147511367848,
+   "truncated": false,
+   "radius_px": 44.31669513577342,
+   "eccentricity_px": 38.290395048907044,
+   "eccentric_angle_deg": 317.1308935794556,
+   "photons": 10000.0,
+   "peak": 2.5,
+   "flats": "k11-52567",
+   "band": 2,
+   "column0": null,
+   "stripes": true,
+   "seed": 361758904,
+   "com_center_px": 148.63141655100884,
+   "sources": {
+    "flats": "k11-52567",
+    "rows": [
+     1076,
+     1084
+    ],
+    "cols": [
+     264,
+     776
+    ],
+    "stripes": "k11-52553 rows 1067:1075 cols 1092:1604"
+   },
+   "corrected_rms_defect": 0.013856442645192146,
+   "file": "scans/tomojax-09.npz",
+   "sha256": "77480013f2f7a21ca8acd175dcbd985c3c913320947929c264784a2e95d06fd7"
+  },
+  {
+   "id": "tomojax-10",
+   "model": "tomojax",
+   "family": "fibres",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 900,
+   "center_px": 370.7684600805978,
+   "truncated": false,
+   "radius_px": 84.23057464104131,
+   "eccentricity_px": 31.49570066796653,
+   "eccentric_angle_deg": 229.5884302726127,
+   "photons": 3000.0,
+   "peak": 1.2,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": false,
+   "seed": 633467656,
+   "com_center_px": 370.7684827596512,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     2,
+     10
+    ],
+    "cols": [
+     243,
+     1267
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.028200939297676086,
+   "file": "scans/tomojax-10.npz",
+   "sha256": "3aa947485b654465fc9d24a1727c3b2151a2f8e7dc7adc89a6e22364d9f79eaa"
+  },
+  {
+   "id": "tomojax-11",
+   "model": "tomojax",
+   "family": "fibres",
+   "n": 2048,
+   "rows": 8,
+   "turn": "full",
+   "views": 720,
+   "center_px": 792.6813079901773,
+   "truncated": false,
+   "radius_px": 107.00187127034607,
+   "eccentricity_px": 33.80628143641751,
+   "eccentric_angle_deg": 248.85837841940688,
+   "photons": 30000.0,
+   "peak": 0.4,
+   "flats": "k11-52544",
+   "band": 2,
+   "column0": null,
+   "stripes": true,
+   "seed": 1547271280,
+   "com_center_px": 792.68127789614,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     1076,
+     1084
+    ],
+    "cols": [
+     79,
+     2127
+    ],
+    "stripes": "k11-52549 rows 1077:1085 cols 22:2070"
+   },
+   "corrected_rms_defect": 0.007754540536552668,
+   "file": "scans/tomojax-11.npz",
+   "sha256": "aea6f5d647ffc8af34b5f46b048336c81836a0b937c4d5dca1f2633fb8f74e0a"
+  },
+  {
+   "id": "tomojax-12",
+   "model": "tomojax",
+   "family": "rock",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 900,
+   "center_px": 11.785488389797933,
+   "truncated": false,
+   "radius_px": 87.1329595898681,
+   "eccentricity_px": 34.61074146411576,
+   "eccentric_angle_deg": 307.37112484759933,
+   "photons": 3000.0,
+   "peak": 0.4,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 610153034,
+   "com_center_px": 11.78550983925166,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     7,
+     15
+    ],
+    "cols": [
+     334,
+     846
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.02825772389769554,
+   "file": "scans/tomojax-12.npz",
+   "sha256": "b46fd50e177faa2c7ec511c3555414d2017dbf259ba0f43843322eefde0fcadb"
+  },
+  {
+   "id": "tomojax-13",
+   "model": "tomojax",
+   "family": "rock",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 900,
+   "center_px": -209.75865448047404,
+   "truncated": false,
+   "radius_px": 12.0,
+   "eccentricity_px": 0.0,
+   "eccentric_angle_deg": 341.16186127467364,
+   "photons": 30000.0,
+   "peak": 1.2,
+   "flats": "k11-52544",
+   "band": 1,
+   "column0": null,
+   "stripes": false,
+   "seed": 2092661218,
+   "com_center_px": -209.7587439346894,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     700,
+     708
+    ],
+    "cols": [
+     1734,
+     2246
+    ],
+    "stripes": "k11-52617 rows 1087:1095 cols 672:1184"
+   },
+   "corrected_rms_defect": 0.007499414496123791,
+   "file": "scans/tomojax-13.npz",
+   "sha256": "1ab99bffc71f4642bb2fe324ab0938c6ebcf4cb63c77165ac1d6af761ce1c062"
+  },
+  {
+   "id": "tomojax-14",
+   "model": "tomojax",
+   "family": "fibres",
+   "n": 2048,
+   "rows": 8,
+   "turn": "full",
+   "views": 360,
+   "center_px": 55.518596411278736,
+   "truncated": true,
+   "radius_px": 1545.0024653201694,
+   "eccentricity_px": 150.55111495614273,
+   "eccentric_angle_deg": 225.4488587606524,
+   "photons": 10000.0,
+   "peak": 2.5,
+   "flats": "k11-52625",
+   "band": 1,
+   "column0": null,
+   "stripes": true,
+   "seed": 1128680204,
+   "com_center_px": null,
+   "sources": {
+    "flats": "k11-52625",
+    "rows": [
+     700,
+     708
+    ],
+    "cols": [
+     480,
+     2528
+    ],
+    "stripes": "k11-52563 rows 1070:1078 cols 461:2509"
+   },
+   "corrected_rms_defect": 0.024389872327446938,
+   "file": "scans/tomojax-14.npz",
+   "sha256": "2c44d1c31cf56fd6880dd8ab6d33c4eb8e970d83911ad7b486cdaa5ed8dcb002"
+  },
+  {
+   "id": "tomojax-15",
+   "model": "tomojax",
+   "family": "fibres",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 361,
+   "center_px": -400.7014244270854,
+   "truncated": false,
+   "radius_px": 65.68608497944473,
+   "eccentricity_px": 17.870369559566708,
+   "eccentric_angle_deg": 319.6688770510937,
+   "photons": 10000.0,
+   "peak": 0.4,
+   "flats": "k11-52557",
+   "band": 2,
+   "column0": null,
+   "stripes": false,
+   "seed": 1776325914,
+   "com_center_px": -400.70142147428385,
+   "sources": {
+    "flats": "k11-52557",
+    "rows": [
+     1076,
+     1084
+    ],
+    "cols": [
+     787,
+     1811
+    ],
+    "stripes": "k11-52544 rows 1084:1092 cols 618:1642"
+   },
+   "corrected_rms_defect": 0.07529591023921967,
+   "file": "scans/tomojax-15.npz",
+   "sha256": "45e3b452222ae69c4c3acee223801420c20d1319c65810deba55c981a35dbe9d"
+  },
+  {
+   "id": "tomojax-16",
+   "model": "tomojax",
+   "family": "fibres",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 901,
+   "center_px": -227.11918304529274,
+   "truncated": false,
+   "radius_px": 13.211976773764302,
+   "eccentricity_px": 8.156324080140557,
+   "eccentric_angle_deg": 44.26159042846252,
+   "photons": 30000.0,
+   "peak": 1.2,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 473059203,
+   "com_center_px": -227.11907641003722,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     4,
+     12
+    ],
+    "cols": [
+     388,
+     900
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.02226168103516102,
+   "file": "scans/tomojax-16.npz",
+   "sha256": "c0b9e49a6aeef4a9d4cd74c157cf8cb5cb33f601f385693e14dea0f00f024fb9"
+  },
+  {
+   "id": "tomojax-17",
+   "model": "tomojax",
+   "family": "rock",
+   "n": 2048,
+   "rows": 8,
+   "turn": "full",
+   "views": 3600,
+   "center_px": -416.51345691535863,
+   "truncated": false,
+   "radius_px": 492.5102836767003,
+   "eccentricity_px": 34.3945363448243,
+   "eccentric_angle_deg": 285.51075333791204,
+   "photons": 30000.0,
+   "peak": 2.5,
+   "flats": "k11-52619",
+   "band": 1,
+   "column0": null,
+   "stripes": true,
+   "seed": 1761113608,
+   "com_center_px": -416.5134249056498,
+   "sources": {
+    "flats": "k11-52619",
+    "rows": [
+     700,
+     708
+    ],
+    "cols": [
+     204,
+     2252
+    ],
+    "stripes": "k11-52555 rows 1082:1090 cols 276:2324"
+   },
+   "corrected_rms_defect": 0.01143711432814598,
+   "file": "scans/tomojax-17.npz",
+   "sha256": "3d6808036fb9b3454a7374d680e385d081dcb4faf8f45ae9de9e117ce06eb237"
+  },
+  {
+   "id": "tomojax-18",
+   "model": "tomojax",
+   "family": "fibres",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 1801,
+   "center_px": -149.78170328941815,
+   "truncated": false,
+   "radius_px": 39.2634553993303,
+   "eccentricity_px": 10.595025774514284,
+   "eccentric_angle_deg": 147.6185454630665,
+   "photons": 10000.0,
+   "peak": 2.5,
+   "flats": "k11-52567",
+   "band": 1,
+   "column0": null,
+   "stripes": true,
+   "seed": 900860017,
+   "com_center_px": -149.78166741484614,
+   "sources": {
+    "flats": "k11-52567",
+    "rows": [
+     700,
+     708
+    ],
+    "cols": [
+     192,
+     704
+    ],
+    "stripes": "k11-52563 rows 1076:1084 cols 1264:1776"
+   },
+   "corrected_rms_defect": 0.012795824557542801,
+   "file": "scans/tomojax-18.npz",
+   "sha256": "ed28af96e1e2c8418c233d598b0035ff962ff94a234d109e15e8556dd6bd54af"
+  },
+  {
+   "id": "tomojax-19",
+   "model": "tomojax",
+   "family": "rock",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 360,
+   "center_px": -178.59304213078485,
+   "truncated": false,
+   "radius_px": 31.144038372196277,
+   "eccentricity_px": 23.26281411139375,
+   "eccentric_angle_deg": 200.9227228633963,
+   "photons": 3000.0,
+   "peak": 0.4,
+   "flats": "k11-52544",
+   "band": 3,
+   "column0": null,
+   "stripes": true,
+   "seed": 1855563719,
+   "com_center_px": -178.59310599271458,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     1500,
+     1508
+    ],
+    "cols": [
+     98,
+     610
+    ],
+    "stripes": "k11-52615 rows 1071:1079 cols 1938:2450"
+   },
+   "corrected_rms_defect": 0.02242465503513813,
+   "file": "scans/tomojax-19.npz",
+   "sha256": "7015c52346e5a13c9c867d53d556a5b68e0052c126772c1a3ae2e80bfd750893"
+  },
+  {
+   "id": "tomojax-20",
+   "model": "tomojax",
+   "family": "rock",
+   "n": 2048,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 181,
+   "center_px": 854.8027850112195,
+   "truncated": false,
+   "radius_px": 85.080139364316,
+   "eccentricity_px": 33.845287102617746,
+   "eccentric_angle_deg": 254.11100087393655,
+   "photons": 3000.0,
+   "peak": 2.5,
+   "flats": "k11-52557",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 1093202274,
+   "com_center_px": 854.8028541129819,
+   "sources": {
+    "flats": "k11-52557",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     436,
+     2484
+    ],
+    "stripes": "k11-52609 rows 1066:1074 cols 6:2054"
+   },
+   "corrected_rms_defect": 0.06683918088674545,
+   "file": "scans/tomojax-20.npz",
+   "sha256": "30ce1aab0da793ab9435b946a16b7438e0f3850ae1a58d02158e099fc2f6263d"
+  },
+  {
+   "id": "tomojax-21",
+   "model": "tomojax",
+   "family": "rock",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 900,
+   "center_px": 342.9541188555706,
+   "truncated": false,
+   "radius_px": 48.67254390592047,
+   "eccentricity_px": 35.00652223516292,
+   "eccentric_angle_deg": 309.2518256067846,
+   "photons": 3000.0,
+   "peak": 1.2,
+   "flats": "k11-52605",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 133753163,
+   "com_center_px": 342.95414664878916,
+   "sources": {
+    "flats": "k11-52605",
+    "rows": [
+     300,
+     308
+    ],
+    "cols": [
+     923,
+     1947
+    ],
+    "stripes": "k11-52621 rows 1068:1076 cols 8:1032"
+   },
+   "corrected_rms_defect": 0.020013803616166115,
+   "file": "scans/tomojax-21.npz",
+   "sha256": "6c33519b926b779248d71c377e70208e31fa17d205926df637eb27e0314a2ac1"
+  },
+  {
+   "id": "tomojax-22",
+   "model": "tomojax",
+   "family": "rock",
+   "n": 2048,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 361,
+   "center_px": 856.4063629890583,
+   "truncated": false,
+   "radius_px": 136.71030894885908,
+   "eccentricity_px": 2.6712147607291263,
+   "eccentric_angle_deg": 184.79450216302916,
+   "photons": 10000.0,
+   "peak": 1.2,
+   "flats": "k11-52557",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 1453036971,
+   "com_center_px": 856.4063615264396,
+   "sources": {
+    "flats": "k11-52557",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     253,
+     2301
+    ],
+    "stripes": "k11-52549 rows 1066:1074 cols 201:2249"
+   },
+   "corrected_rms_defect": 0.06659020483493805,
+   "file": "scans/tomojax-22.npz",
+   "sha256": "58e54fe06c06c0b38d84d3d7e7265615beb477f3caf4060af8d7a06b97e0355d"
+  },
+  {
+   "id": "tomojax-23",
+   "model": "tomojax",
+   "family": "rock",
+   "n": 1024,
+   "rows": 8,
+   "turn": "full",
+   "views": 360,
+   "center_px": 364.62637077369976,
+   "truncated": false,
+   "radius_px": 72.2228184919766,
+   "eccentricity_px": 24.16415904270936,
+   "eccentric_angle_deg": 161.44046382665087,
+   "photons": 30000.0,
+   "peak": 0.4,
+   "flats": "k11-52625",
+   "band": 0,
+   "column0": null,
+   "stripes": false,
+   "seed": 1895657683,
+   "com_center_px": 364.6263090670873,
+   "sources": {
+    "flats": "k11-52625",
+    "rows": [
+     300,
+     308
+    ],
+    "cols": [
+     765,
+     1789
+    ],
+    "stripes": "k11-52621 rows 1088:1096 cols 1381:2405"
+   },
+   "corrected_rms_defect": 0.007658607326447964,
+   "file": "scans/tomojax-23.npz",
+   "sha256": "e2a32a51face6df7f9767ce6c4008a5c2d00de226ab75ab925270c677355b989"
+  },
+  {
+   "id": "gvxr-00",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 180,
+   "center_px": -113.46046482890512,
+   "truncated": true,
+   "radius_px": 737.350056607012,
+   "eccentricity_px": 31.649552834075305,
+   "eccentric_angle_deg": 22.02263838713522,
+   "photons": 10000.0,
+   "peak": 1.2,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 976815910,
+   "com_center_px": null,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     1,
+     9
+    ],
+    "cols": [
+     4,
+     1028
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.027593476697802544,
+   "file": "scans/gvxr-00.npz",
+   "sha256": "50f36bb60a3ee14b481d1a69a957c6d5e3da859794aa8e37e6474caa2a7b7b29"
+  },
+  {
+   "id": "gvxr-01",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 1801,
+   "center_px": -231.44144433597597,
+   "truncated": false,
+   "radius_px": 175.3652027920182,
+   "eccentricity_px": 64.98155125207239,
+   "eccentric_angle_deg": 308.05480865772734,
+   "photons": 10000.0,
+   "peak": 2.5,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 1514269076,
+   "com_center_px": -230.92864534471744,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     6,
+     14
+    ],
+    "cols": [
+     320,
+     1344
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.027773050591349602,
+   "file": "scans/gvxr-01.npz",
+   "sha256": "0df3c431f56ce7db23fe659e70adafae25c772d16b9c49b738baad56244b5a16"
+  },
+  {
+   "id": "gvxr-02",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 900,
+   "center_px": -226.1599507306011,
+   "truncated": false,
+   "radius_px": 173.23291332711125,
+   "eccentricity_px": 41.93049865721717,
+   "eccentric_angle_deg": 86.1304939702724,
+   "photons": 10000.0,
+   "peak": 1.2,
+   "flats": "k11-52544",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 1171993102,
+   "com_center_px": -227.2617570985101,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     300,
+     308
+    ],
+    "cols": [
+     1293,
+     2317
+    ],
+    "stripes": "k11-52615 rows 1069:1077 cols 846:1870"
+   },
+   "corrected_rms_defect": 0.01216861605644226,
+   "file": "scans/gvxr-02.npz",
+   "sha256": "ad7d988573873ad30383b21684229f77b5fe4adc103ac9967d1a0a6ee4ef440a"
+  },
+  {
+   "id": "gvxr-03",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 1024,
+   "rows": 8,
+   "turn": "full",
+   "views": 720,
+   "center_px": 336.2767265187128,
+   "truncated": false,
+   "radius_px": 103.47054684541325,
+   "eccentricity_px": 24.2844545264073,
+   "eccentric_angle_deg": 242.48787631639286,
+   "photons": 10000.0,
+   "peak": 1.2,
+   "flats": "k11-52567",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 1816532768,
+   "com_center_px": 336.2768740882179,
+   "sources": {
+    "flats": "k11-52567",
+    "rows": [
+     300,
+     308
+    ],
+    "cols": [
+     606,
+     1630
+    ],
+    "stripes": "k11-52553 rows 1073:1081 cols 11:1035"
+   },
+   "corrected_rms_defect": 0.011522144079208374,
+   "file": "scans/gvxr-03.npz",
+   "sha256": "2d40ff7d1664a4dceafda8eaf6f590dedcda8c457c011474e648b5a033731863"
+  },
+  {
+   "id": "gvxr-04",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 901,
+   "center_px": -222.89658956132706,
+   "truncated": false,
+   "radius_px": 12.0,
+   "eccentricity_px": 0.0,
+   "eccentric_angle_deg": 126.69883169318257,
+   "photons": 30000.0,
+   "peak": 1.2,
+   "flats": "k11-52567",
+   "band": 4,
+   "column0": null,
+   "stripes": true,
+   "seed": 357707584,
+   "com_center_px": -222.90467907070223,
+   "sources": {
+    "flats": "k11-52567",
+    "rows": [
+     1850,
+     1858
+    ],
+    "cols": [
+     2002,
+     2514
+    ],
+    "stripes": "k11-52617 rows 1065:1073 cols 484:996"
+   },
+   "corrected_rms_defect": 0.008586650714278221,
+   "file": "scans/gvxr-04.npz",
+   "sha256": "2f506df3ef27807dec3a2bda0ee2763296e9f6704a694c0c1d3decf0fb5fe894"
+  },
+  {
+   "id": "gvxr-05",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 360,
+   "center_px": 137.888324474276,
+   "truncated": false,
+   "radius_px": 75.58487916734117,
+   "eccentricity_px": 17.522568949047187,
+   "eccentric_angle_deg": 74.0728584353871,
+   "photons": 10000.0,
+   "peak": 1.2,
+   "flats": "k11-52544",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 672932836,
+   "com_center_px": 137.89300166527707,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     300,
+     308
+    ],
+    "cols": [
+     1953,
+     2465
+    ],
+    "stripes": "k11-52607 rows 1074:1082 cols 1535:2047"
+   },
+   "corrected_rms_defect": 0.011679395101964474,
+   "file": "scans/gvxr-05.npz",
+   "sha256": "536d620a0c42499c3c13159b09a3b30f4088a8c50ef32fc6a85cfda08309e814"
+  },
+  {
+   "id": "gvxr-06",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 1800,
+   "center_px": 69.91095243172839,
+   "truncated": false,
+   "radius_px": 147.4129088600185,
+   "eccentricity_px": 71.55651479681217,
+   "eccentric_angle_deg": 23.553329625845404,
+   "photons": 10000.0,
+   "peak": 2.5,
+   "flats": "k11-52605",
+   "band": 2,
+   "column0": null,
+   "stripes": true,
+   "seed": 292162382,
+   "com_center_px": 69.2924726798102,
+   "sources": {
+    "flats": "k11-52605",
+    "rows": [
+     1076,
+     1084
+    ],
+    "cols": [
+     224,
+     1248
+    ],
+    "stripes": "k11-52595 rows 1076:1084 cols 1364:2388"
+   },
+   "corrected_rms_defect": 0.013313100673258305,
+   "file": "scans/gvxr-06.npz",
+   "sha256": "8fed7a143461c19d0617e4154d41d093cf40468da12ae3620de6eac7bc2ccfb9"
+  },
+  {
+   "id": "gvxr-07",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 901,
+   "center_px": -15.82750387080688,
+   "truncated": false,
+   "radius_px": 187.348657309415,
+   "eccentricity_px": 21.33029633997876,
+   "eccentric_angle_deg": 155.53972791344677,
+   "photons": 3000.0,
+   "peak": 0.4,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": false,
+   "seed": 498697463,
+   "com_center_px": -16.253274780463244,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     12,
+     20
+    ],
+    "cols": [
+     1018,
+     1530
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.03214532509446144,
+   "file": "scans/gvxr-07.npz",
+   "sha256": "a62fa9373e093a28d15fc8a3bf2a98a079ee7537c42af9ba352052c7c02bc82a"
+  },
+  {
+   "id": "gvxr-08",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 180,
+   "center_px": 91.05914734019467,
+   "truncated": true,
+   "radius_px": 520.5534984462375,
+   "eccentricity_px": 50.74109733897891,
+   "eccentric_angle_deg": 181.2052018329004,
+   "photons": 10000.0,
+   "peak": 2.5,
+   "flats": "k11-52557",
+   "band": 3,
+   "column0": null,
+   "stripes": true,
+   "seed": 2070952780,
+   "com_center_px": null,
+   "sources": {
+    "flats": "k11-52557",
+    "rows": [
+     1500,
+     1508
+    ],
+    "cols": [
+     1066,
+     2090
+    ],
+    "stripes": "k11-52563 rows 1087:1095 cols 893:1917"
+   },
+   "corrected_rms_defect": 0.06360281258821487,
+   "file": "scans/gvxr-08.npz",
+   "sha256": "dfd3da49c343da8c31b43da59bf12acba25dbbabb9e556fcd6de1bd9c883fdc1"
+  },
+  {
+   "id": "gvxr-09",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 361,
+   "center_px": -116.8074009448988,
+   "truncated": false,
+   "radius_px": 160.55607367731568,
+   "eccentricity_px": 29.244647450124504,
+   "eccentric_angle_deg": 139.16446213804699,
+   "photons": 30000.0,
+   "peak": 0.4,
+   "flats": "k11-52567",
+   "band": 1,
+   "column0": null,
+   "stripes": false,
+   "seed": 2092789374,
+   "com_center_px": -117.17718421134657,
+   "sources": {
+    "flats": "k11-52567",
+    "rows": [
+     700,
+     708
+    ],
+    "cols": [
+     1041,
+     2065
+    ],
+    "stripes": "k11-52557 rows 1075:1083 cols 102:1126"
+   },
+   "corrected_rms_defect": 0.007398091722279787,
+   "file": "scans/gvxr-09.npz",
+   "sha256": "b0192e94289e931ae1e7c2530f652627c030a4ba4b7d9b834b555032745db792"
+  },
+  {
+   "id": "gvxr-10",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 361,
+   "center_px": -368.6887857515245,
+   "truncated": false,
+   "radius_px": 58.93081368323393,
+   "eccentricity_px": 49.138472915573296,
+   "eccentric_angle_deg": 76.9627976892114,
+   "photons": 3000.0,
+   "peak": 2.5,
+   "flats": "k11-52625",
+   "band": 2,
+   "column0": null,
+   "stripes": true,
+   "seed": 2084357417,
+   "com_center_px": -368.75217839007814,
+   "sources": {
+    "flats": "k11-52625",
+    "rows": [
+     1076,
+     1084
+    ],
+    "cols": [
+     168,
+     1192
+    ],
+    "stripes": "k11-52561 rows 1068:1076 cols 770:1794"
+   },
+   "corrected_rms_defect": 0.020156433805823326,
+   "file": "scans/gvxr-10.npz",
+   "sha256": "ee9b1544da27f4952d70f5a81b3268167607d352fad30f1c378288c0d860de06"
+  },
+  {
+   "id": "gvxr-11",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 512,
+   "rows": 8,
+   "turn": "full",
+   "views": 3600,
+   "center_px": 124.61947174027219,
+   "truncated": false,
+   "radius_px": 38.65085727000035,
+   "eccentricity_px": 33.22646729093239,
+   "eccentric_angle_deg": 319.36624125118516,
+   "photons": 3000.0,
+   "peak": 0.4,
+   "flats": "k11-52625",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 863653643,
+   "com_center_px": 124.61937954270189,
+   "sources": {
+    "flats": "k11-52625",
+    "rows": [
+     300,
+     308
+    ],
+    "cols": [
+     1032,
+     1544
+    ],
+    "stripes": "k11-52549 rows 1074:1082 cols 395:907"
+   },
+   "corrected_rms_defect": 0.019166769459843636,
+   "file": "scans/gvxr-11.npz",
+   "sha256": "9ba0d31ba5bb3cbfe57a22aba64d341ebee598e89c72e03bebb5b32aaf05a8dc"
+  },
+  {
+   "id": "gvxr-12",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 1800,
+   "center_px": 208.04805538497286,
+   "truncated": false,
+   "radius_px": 13.885802649205589,
+   "eccentricity_px": 14.078643678814542,
+   "eccentric_angle_deg": 191.91124395748224,
+   "photons": 30000.0,
+   "peak": 2.5,
+   "flats": "k11-52557",
+   "band": 2,
+   "column0": null,
+   "stripes": false,
+   "seed": 2075286813,
+   "com_center_px": 208.051767729646,
+   "sources": {
+    "flats": "k11-52557",
+    "rows": [
+     1076,
+     1084
+    ],
+    "cols": [
+     617,
+     1129
+    ],
+    "stripes": "k11-52553 rows 1080:1088 cols 1941:2453"
+   },
+   "corrected_rms_defect": 0.08116444945335388,
+   "file": "scans/gvxr-12.npz",
+   "sha256": "02dcf78315e8232fe696c40fd49f3f3995b185bea93db6344e7f2df96d0a1d19"
+  },
+  {
+   "id": "gvxr-13",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 900,
+   "center_px": -94.95192387320563,
+   "truncated": false,
+   "radius_px": 80.96251600701821,
+   "eccentricity_px": 6.512734204053281,
+   "eccentric_angle_deg": 160.84124247012093,
+   "photons": 30000.0,
+   "peak": 0.4,
+   "flats": "k11-52544",
+   "band": 1,
+   "column0": null,
+   "stripes": false,
+   "seed": 1068203619,
+   "com_center_px": -94.84095471466372,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     700,
+     708
+    ],
+    "cols": [
+     973,
+     1485
+    ],
+    "stripes": "k11-52625 rows 1083:1091 cols 1220:1732"
+   },
+   "corrected_rms_defect": 0.007359053008258343,
+   "file": "scans/gvxr-13.npz",
+   "sha256": "a15889dc97a7b128b2f05163513b3c57f15e39d83026706925f0812418bd87a3"
+  },
+  {
+   "id": "gvxr-14",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 1024,
+   "rows": 8,
+   "turn": "full",
+   "views": 360,
+   "center_px": 131.0261902493507,
+   "truncated": true,
+   "radius_px": 469.39032210534384,
+   "eccentricity_px": 26.90033316728316,
+   "eccentric_angle_deg": 11.333771926413533,
+   "photons": 30000.0,
+   "peak": 0.4,
+   "flats": "k11-52625",
+   "band": 2,
+   "column0": null,
+   "stripes": true,
+   "seed": 2030406324,
+   "com_center_px": null,
+   "sources": {
+    "flats": "k11-52625",
+    "rows": [
+     1076,
+     1084
+    ],
+    "cols": [
+     244,
+     1268
+    ],
+    "stripes": "k11-52555 rows 1072:1080 cols 868:1892"
+   },
+   "corrected_rms_defect": 0.008302921429276466,
+   "file": "scans/gvxr-14.npz",
+   "sha256": "5bee42bccef35c374248cba93ff58812bd6316545aebf6d6a0e3af6d369a9a85"
+  },
+  {
+   "id": "gvxr-15",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 512,
+   "rows": 8,
+   "turn": "full",
+   "views": 3600,
+   "center_px": -159.93731594168224,
+   "truncated": false,
+   "radius_px": 33.87674754781179,
+   "eccentricity_px": 21.328046543639562,
+   "eccentric_angle_deg": 312.2147577171509,
+   "photons": 30000.0,
+   "peak": 1.2,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": false,
+   "seed": 1078006922,
+   "com_center_px": -159.9370828847393,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     13,
+     21
+    ],
+    "cols": [
+     436,
+     948
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.018902765586972237,
+   "file": "scans/gvxr-15.npz",
+   "sha256": "b2db44fbd8ae43c419854e85c3d1b1f4f5bd453382bce885477d57217ac5dafd"
+  },
+  {
+   "id": "gvxr-16",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 181,
+   "center_px": 306.33373436622725,
+   "truncated": false,
+   "radius_px": 95.12541570743394,
+   "eccentricity_px": 79.67133231441117,
+   "eccentric_angle_deg": 108.89538272342355,
+   "photons": 10000.0,
+   "peak": 0.4,
+   "flats": "k11-52567",
+   "band": 1,
+   "column0": null,
+   "stripes": true,
+   "seed": 1683557470,
+   "com_center_px": 305.59538773369815,
+   "sources": {
+    "flats": "k11-52567",
+    "rows": [
+     700,
+     708
+    ],
+    "cols": [
+     684,
+     1708
+    ],
+    "stripes": "k11-52595 rows 1072:1080 cols 899:1923"
+   },
+   "corrected_rms_defect": 0.011372129432857037,
+   "file": "scans/gvxr-16.npz",
+   "sha256": "be1089b62145406774c338044be0025cda870aad7599d48d81b9bdb1bff91758"
+  },
+  {
+   "id": "gvxr-17",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 901,
+   "center_px": -383.0423644184915,
+   "truncated": true,
+   "radius_px": 318.78785343053653,
+   "eccentricity_px": 63.26719876419842,
+   "eccentric_angle_deg": 165.81096613317467,
+   "photons": 10000.0,
+   "peak": 1.2,
+   "flats": "k11-52605",
+   "band": 1,
+   "column0": null,
+   "stripes": false,
+   "seed": 2124526953,
+   "com_center_px": null,
+   "sources": {
+    "flats": "k11-52605",
+    "rows": [
+     700,
+     708
+    ],
+    "cols": [
+     1407,
+     2431
+    ],
+    "stripes": "k11-52613 rows 1083:1091 cols 635:1659"
+   },
+   "corrected_rms_defect": 0.012756804935634136,
+   "file": "scans/gvxr-17.npz",
+   "sha256": "628bddbba675c8b81d8a6e2dac5a84a3eb0a59451b56346917d60dedbbf940e0"
+  },
+  {
+   "id": "gvxr-18",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 1024,
+   "rows": 8,
+   "turn": "full",
+   "views": 1800,
+   "center_px": -420.3330203502952,
+   "truncated": false,
+   "radius_px": 58.89040352422176,
+   "eccentricity_px": 3.3725690999729525,
+   "eccentric_angle_deg": 114.99786105272297,
+   "photons": 3000.0,
+   "peak": 0.4,
+   "flats": "k11-52544",
+   "band": 2,
+   "column0": null,
+   "stripes": true,
+   "seed": 617455716,
+   "com_center_px": -420.3330196966946,
+   "sources": {
+    "flats": "k11-52544",
+    "rows": [
+     1076,
+     1084
+    ],
+    "cols": [
+     857,
+     1881
+    ],
+    "stripes": "k11-52551 rows 1075:1083 cols 1459:2483"
+   },
+   "corrected_rms_defect": 0.018993359059095383,
+   "file": "scans/gvxr-18.npz",
+   "sha256": "2dfcf4c6634012b301847b0a1702e9fee643fd3edfbd6e86d43f08576fb6cd16"
+  },
+  {
+   "id": "gvxr-19",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 901,
+   "center_px": 84.1965264983044,
+   "truncated": false,
+   "radius_px": 106.37302128571454,
+   "eccentricity_px": 13.051421278341119,
+   "eccentric_angle_deg": 332.0981898991587,
+   "photons": 3000.0,
+   "peak": 2.5,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 856267699,
+   "com_center_px": 84.22825091527574,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     3,
+     11
+    ],
+    "cols": [
+     501,
+     1013
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.032390810549259186,
+   "file": "scans/gvxr-19.npz",
+   "sha256": "f9c9c646113bed19f72f8c0c1abddb497dafee17a52e7c8d07a8667453d6bd87"
+  },
+  {
+   "id": "gvxr-20",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 1024,
+   "rows": 8,
+   "turn": "full",
+   "views": 720,
+   "center_px": -237.7346488722451,
+   "truncated": false,
+   "radius_px": 185.70940176917642,
+   "eccentricity_px": 55.50520734227324,
+   "eccentric_angle_deg": 27.101991420155098,
+   "photons": 10000.0,
+   "peak": 1.2,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 1617413893,
+   "com_center_px": -237.73465928513792,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     5,
+     13
+    ],
+    "cols": [
+     474,
+     1498
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.027926452457904816,
+   "file": "scans/gvxr-20.npz",
+   "sha256": "164e894096768db637f8ac0bc5af146bbd6b3f08cb8fcf7895ac8a63e173bf8c"
+  },
+  {
+   "id": "gvxr-21",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 1024,
+   "rows": 8,
+   "turn": "half-inclusive",
+   "views": 1801,
+   "center_px": 354.7389178600941,
+   "truncated": false,
+   "radius_px": 41.36125144920689,
+   "eccentricity_px": 75.25432139920578,
+   "eccentric_angle_deg": 223.046183856575,
+   "photons": 3000.0,
+   "peak": 1.2,
+   "flats": "k11-52557",
+   "band": 3,
+   "column0": null,
+   "stripes": true,
+   "seed": 260922576,
+   "com_center_px": 354.7514785590916,
+   "sources": {
+    "flats": "k11-52557",
+    "rows": [
+     1500,
+     1508
+    ],
+    "cols": [
+     108,
+     1132
+    ],
+    "stripes": "k11-52544 rows 1080:1088 cols 812:1836"
+   },
+   "corrected_rms_defect": 0.07683589309453964,
+   "file": "scans/gvxr-21.npz",
+   "sha256": "97f96e273cd4634547a0823ea0e20530fe48c9488f824c61aa1905426255b96c"
+  },
+  {
+   "id": "gvxr-22",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 512,
+   "rows": 8,
+   "turn": "half-exclusive",
+   "views": 900,
+   "center_px": -34.195440851402964,
+   "truncated": false,
+   "radius_px": 133.65226079609042,
+   "eccentricity_px": 12.822491388128833,
+   "eccentric_angle_deg": 191.7957650636328,
+   "photons": 3000.0,
+   "peak": 1.2,
+   "flats": "k11-52567",
+   "band": 2,
+   "column0": null,
+   "stripes": true,
+   "seed": 19370062,
+   "com_center_px": -34.8373784595849,
+   "sources": {
+    "flats": "k11-52567",
+    "rows": [
+     1076,
+     1084
+    ],
+    "cols": [
+     47,
+     559
+    ],
+    "stripes": "k11-52559 rows 1067:1075 cols 169:681"
+   },
+   "corrected_rms_defect": 0.020772170275449753,
+   "file": "scans/gvxr-22.npz",
+   "sha256": "5d5e7f76b63706af24a22021b9fca5f8473d6bf0779d483eb206252ff00d66cf"
+  },
+  {
+   "id": "gvxr-23",
+   "model": "gvxr",
+   "family": "meshes",
+   "n": 1024,
+   "rows": 8,
+   "turn": "full",
+   "views": 360,
+   "center_px": -270.36078865527094,
+   "truncated": false,
+   "radius_px": 151.8040193649866,
+   "eccentricity_px": 12.600605969974259,
+   "eccentric_angle_deg": 306.84660389809704,
+   "photons": 10000.0,
+   "peak": 0.4,
+   "flats": "aps",
+   "band": 0,
+   "column0": null,
+   "stripes": true,
+   "seed": 851248639,
+   "com_center_px": -270.3607395145335,
+   "sources": {
+    "flats": "aps",
+    "rows": [
+     3,
+     11
+    ],
+    "cols": [
+     334,
+     1358
+    ],
+    "stripes": "aps"
+   },
+   "corrected_rms_defect": 0.02623368240892887,
+   "file": "scans/gvxr-23.npz",
+   "sha256": "bbbdca123caf6d4b9c40dc978cffdbfd6f7ea6c0d81acc0186f025bb4ec7b349"
+  }
+ ],
+ "real": [
+  {
+   "id": "k11-52544",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52544.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     404
+    ],
+    [
+     304,
+     553
+    ],
+    [
+     153,
+     0
+    ],
+    [
+     569,
+     0
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    -202.0,
+    -124.5,
+    76.5,
+    284.5
+   ],
+   "sha256": "24a729a71268ebf2b8da183dc57c7d18919b66582ae4e5fac8eb26afb2520aca"
+  },
+  {
+   "id": "k11-52548",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52548.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     362,
+     352
+    ],
+    [
+     0,
+     494
+    ],
+    [
+     477,
+     0
+    ],
+    [
+     184,
+     564
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    5.0,
+    -247.0,
+    238.5,
+    -190.0
+   ],
+   "sha256": "7b10700c5c97ca26ce72d0a53f084f13b8c57fc9782d80cd29876efc94b67d8f"
+  },
+  {
+   "id": "k11-52549",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52549.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     260,
+     0
+    ],
+    [
+     0,
+     691
+    ],
+    [
+     678,
+     313
+    ],
+    [
+     0,
+     255
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    130.0,
+    -345.5,
+    182.5,
+    -127.5
+   ],
+   "sha256": "a445a58ffad96efc32597a562cffb589b7d749e91cf087349c0866155b32fbd4"
+  },
+  {
+   "id": "k11-52551",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52551.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     579
+    ],
+    [
+     0,
+     520
+    ],
+    [
+     235,
+     0
+    ],
+    [
+     308,
+     0
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    -289.5,
+    -260.0,
+    117.5,
+    154.0
+   ],
+   "sha256": "78b4e728e344072e044f9f3bc45c2a8141d4d8dfa290f22f522f1493e316c3b8"
+  },
+  {
+   "id": "k11-52553",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52553.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     241,
+     446
+    ],
+    [
+     626,
+     258
+    ],
+    [
+     356,
+     0
+    ],
+    [
+     0,
+     704
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    -102.5,
+    184.0,
+    178.0,
+    -352.0
+   ],
+   "sha256": "5629979c1c00e13b3be5b855c6d70bf4f77d55c7ea26563da88d057c01677a30"
+  },
+  {
+   "id": "k11-52555",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52555.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     613,
+     701
+    ],
+    [
+     0,
+     452
+    ],
+    [
+     686,
+     0
+    ],
+    [
+     424,
+     715
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    -44.0,
+    -226.0,
+    343.0,
+    -145.5
+   ],
+   "sha256": "b4413319991f41cae6c02c388894c87eea5d992d539a9e7c65b51408792cca28"
+  },
+  {
+   "id": "k11-52557",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52557.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     620,
+     0
+    ],
+    [
+     0,
+     405
+    ],
+    [
+     742,
+     0
+    ],
+    [
+     546,
+     265
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    310.0,
+    -202.5,
+    371.0,
+    140.5
+   ],
+   "sha256": "f82911bd70df1a050eb3bae1a609d1024e97a3f29018779593a0a00098700e8e"
+  },
+  {
+   "id": "k11-52559",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52559.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     185,
+     0
+    ],
+    [
+     222,
+     0
+    ],
+    [
+     766,
+     0
+    ],
+    [
+     453,
+     0
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    92.5,
+    111.0,
+    383.0,
+    226.5
+   ],
+   "sha256": "8b99eb334139bb3d4883b8b8fb6eb840c8ae5f9f90634b98a1957de85dcb42e3"
+  },
+  {
+   "id": "k11-52561",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52561.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     215,
+     0
+    ],
+    [
+     398,
+     626
+    ],
+    [
+     763,
+     0
+    ],
+    [
+     327,
+     0
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    107.5,
+    -114.0,
+    381.5,
+    163.5
+   ],
+   "sha256": "ea1a13f84ebbca9341be37b57a45d4b9938f8f66f2284a330c581611abce8ee7"
+  },
+  {
+   "id": "k11-52563",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52563.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     372
+    ],
+    [
+     0,
+     645
+    ],
+    [
+     389,
+     293
+    ],
+    [
+     0,
+     121
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    -186.0,
+    -322.5,
+    48.0,
+    -60.5
+   ],
+   "sha256": "6e393d4e06c7a79365ddba4153474f1fa5e1de0f080ea4fa4791c1a05a3d2416"
+  },
+  {
+   "id": "k11-52567",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52567.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     212,
+     0
+    ],
+    [
+     352,
+     340
+    ],
+    [
+     229,
+     0
+    ],
+    [
+     315,
+     709
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    106.0,
+    6.0,
+    114.5,
+    -197.0
+   ],
+   "sha256": "fb45cc0d8c2e55ea00c8c26195d1c90f36c5f33d31b9b956dafcf1f4e4e6be5c"
+  },
+  {
+   "id": "k11-52595",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52595.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     399,
+     689
+    ],
+    [
+     0,
+     165
+    ],
+    [
+     0,
+     608
+    ],
+    [
+     0,
+     206
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    -145.0,
+    -82.5,
+    -304.0,
+    -103.0
+   ],
+   "sha256": "763585fb3e314508767d75d055f7baef76fd11b15f4f4f15047b9d6d28eddf74"
+  },
+  {
+   "id": "k11-52605",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52605.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     606
+    ],
+    [
+     563,
+     722
+    ],
+    [
+     758,
+     0
+    ],
+    [
+     411,
+     0
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    -303.0,
+    -79.5,
+    379.0,
+    205.5
+   ],
+   "sha256": "fc10dfd7bc00eb14dfe67c90382c79ea3aab44af2ded8fb5e67b88c4f2d98037"
+  },
+  {
+   "id": "k11-52607",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52607.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     131,
+     0
+    ],
+    [
+     0,
+     560
+    ],
+    [
+     110,
+     0
+    ],
+    [
+     459,
+     0
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    65.5,
+    -280.0,
+    55.0,
+    229.5
+   ],
+   "sha256": "79410d6abf6eb77abe2da4d1f0a92f162c81a38b526d5356ef270a57db30bf64"
+  },
+  {
+   "id": "k11-52609",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52609.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     152,
+     0
+    ],
+    [
+     141,
+     0
+    ],
+    [
+     578,
+     0
+    ],
+    [
+     0,
+     360
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    76.0,
+    70.5,
+    289.0,
+    -180.0
+   ],
+   "sha256": "6e44aeca8d5cdbf09c98c4c797c51b0e499f41d6b2ecadcb6db7fee31ba8f86d"
+  },
+  {
+   "id": "k11-52611",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52611.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     218
+    ],
+    [
+     485,
+     214
+    ],
+    [
+     433,
+     0
+    ],
+    [
+     560,
+     0
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    -109.0,
+    135.5,
+    216.5,
+    280.0
+   ],
+   "sha256": "e3db3262a46d555aa15f494d289711e2c7cf3974528b7f2c732d00737a2576e9"
+  },
+  {
+   "id": "k11-52613",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52613.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     559,
+     487
+    ],
+    [
+     438,
+     0
+    ],
+    [
+     427,
+     0
+    ],
+    [
+     113,
+     760
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    36.0,
+    219.0,
+    213.5,
+    -323.5
+   ],
+   "sha256": "5e10f5031e4cbbf051c38a6e4a6343224a9a09a0aee620349978db2f16da412a"
+  },
+  {
+   "id": "k11-52615",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52615.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     292,
+     262
+    ],
+    [
+     735,
+     0
+    ],
+    [
+     405,
+     0
+    ],
+    [
+     0,
+     510
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    15.0,
+    367.5,
+    202.5,
+    -255.0
+   ],
+   "sha256": "25334481259c16972c152d86a5e50a687b144eec09e2342bfce45afe8c512692"
+  },
+  {
+   "id": "k11-52617",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52617.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     242,
+     0
+    ],
+    [
+     666,
+     119
+    ],
+    [
+     357,
+     691
+    ],
+    [
+     0,
+     748
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    121.0,
+    273.5,
+    -167.0,
+    -374.0
+   ],
+   "sha256": "deacb3eb01ea456187f92647cdeb6e7f169692a0f43ba07a929c12d3ec9970ef"
+  },
+  {
+   "id": "k11-52619",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52619.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     219
+    ],
+    [
+     419,
+     325
+    ],
+    [
+     0,
+     205
+    ],
+    [
+     457,
+     363
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    -109.5,
+    47.0,
+    -102.5,
+    47.0
+   ],
+   "sha256": "dd8fd10a0106f5fc8b2bce256c10892d5c485df4251a1a68663e7baf8d279872"
+  },
+  {
+   "id": "k11-52621",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52621.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     309,
+     522
+    ],
+    [
+     0,
+     598
+    ],
+    [
+     154,
+     0
+    ],
+    [
+     569,
+     396
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    -106.5,
+    -299.0,
+    77.0,
+    86.5
+   ],
+   "sha256": "0524d33ebc567ce861981b154768426fa1a28b28a71025830bb4c9f389d00b76"
+  },
+  {
+   "id": "k11-52625",
+   "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+   "reference_px": null,
+   "file": "real/k11-52625.npz",
+   "n": 2560,
+   "views": 8000,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     689,
+     0
+    ],
+    [
+     284,
+     103
+    ],
+    [
+     629,
+     704
+    ],
+    [
+     391,
+     0
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    344.5,
+    90.5,
+    -37.5,
+    195.5
+   ],
+   "sha256": "f52560be0b834578cb8c4a9cb8f74be8bd2bead54a079878bf80f467b61e78d3"
+  },
+  {
+   "id": "i13-159815",
+   "source": "Diamond I13 159815 raw TIFFs, rows 1076:1084, mean flats/darks",
+   "reference_px": 120.0,
+   "reference_note": "Savu record: centre_of_rotation 718.5 in columns 441:-688",
+   "file": "real/i13-159815.npz",
+   "n": 2560,
+   "views": 3001,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     613,
+     0
+    ],
+    [
+     299,
+     0
+    ],
+    [
+     0,
+     344
+    ],
+    [
+     347,
+     542
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    306.5,
+    149.5,
+    -172.0,
+    -97.5
+   ],
+   "sha256": "33b218f9109ef9082ee92b4acbe71ddb62bafdc96fbe06e02c3c9c58a0d7bf77"
+  },
+  {
+   "id": "aps-2bm",
+   "source": "APS 2-BM tomocupy test data, rows 7:15, mean flats/darks",
+   "reference_px": null,
+   "file": "real/aps-2bm.npz",
+   "n": 1536,
+   "views": 720,
+   "crops": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     86
+    ],
+    [
+     0,
+     274
+    ],
+    [
+     0,
+     77
+    ],
+    [
+     169,
+     159
+    ]
+   ],
+   "shifts_px": [
+    0.0,
+    -43.0,
+    -137.0,
+    -38.5,
+    5.0
+   ],
+   "sha256": "3fca48350cf332eaa20686e5986f543c839c45dbb956817d7d1eb5c66238baeb"
+  }
+ ]
+}

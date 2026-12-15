@@ -1,0 +1,17 @@
+{
+ "library": "tigre",
+ "version": "3.3.1",
+ "case": "cone128",
+ "task": "check",
+ "host": "node-002",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-006",
+ "cpus": "10",
+ "load_seconds": 0.015899833291769028,
+ "init_seconds": 10.675537808798254,
+ "baseline_gib": 0.2674560546875,
+ "rows": [],
+ "relax": null,
+ "fp_vs_exact": 0.007426922680457132,
+ "fp_corr": 0.9999491847468371
+}

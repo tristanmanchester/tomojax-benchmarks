@@ -1,0 +1,48 @@
+{
+  "case": "i13-fbp-v1-shepp-logan-gpu",
+  "commit": "f7ca19542e5504d0e73b249a53881286045864a0",
+  "devices": [
+    "NVIDIA GeForce RTX 4070 Laptop GPU"
+  ],
+  "seconds": 36.467346410267055,
+  "method": "fbp",
+  "arguments": {
+    "case": "i13",
+    "method": "fbp",
+    "stride": 1,
+    "plane": null,
+    "height": 0,
+    "sign": 1,
+    "calibrated": false,
+    "size": 251,
+    "align": false,
+    "plain": false,
+    "filter": "shepp-logan",
+    "iterations": null
+  },
+  "options": {
+    "filter": "shepp-logan"
+  },
+  "views": 3001,
+  "tilt_deg": null,
+  "detector_center": [
+    -3.5,
+    0.5
+  ],
+  "shape_zyx": [
+    1,
+    1431,
+    1431
+  ],
+  "pitch_xyz": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "center_xyz": [
+    0.0,
+    0.0,
+    0.5
+  ],
+  "info": {}
+}

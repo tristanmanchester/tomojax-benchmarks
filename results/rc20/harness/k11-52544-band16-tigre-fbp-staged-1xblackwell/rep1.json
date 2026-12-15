@@ -1,0 +1,187 @@
+{
+ "case": {
+  "library": "tigre",
+  "method": "fbp",
+  "mode": "staged",
+  "scan": "k11-52544",
+  "region": "band16",
+  "gpus": 1,
+  "gpu_model": "blackwell",
+  "params": [],
+  "id": "k11-52544-band16-tigre-fbp-staged-1xblackwell"
+ },
+ "rep": 1,
+ "order_in_job": 23,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796747901.7793722,
+ "worker_exit_s": 8.74,
+ "node": "node-004",
+ "slurm_job": "job-034",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-001",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:38:30",
+ "gpu_use": [
+  {
+   "uuid": "device-001",
+   "peak_mib": 975,
+   "time_util_mib": [
+    [
+     1796747901.876,
+     0,
+     0
+    ],
+    [
+     1796747902.467,
+     0,
+     0
+    ],
+    [
+     1796747902.967,
+     0,
+     0
+    ],
+    [
+     1796747903.468,
+     0,
+     0
+    ],
+    [
+     1796747903.968,
+     0,
+     0
+    ],
+    [
+     1796747904.468,
+     0,
+     0
+    ],
+    [
+     1796747904.968,
+     0,
+     0
+    ],
+    [
+     1796747905.469,
+     0,
+     0
+    ],
+    [
+     1796747905.969,
+     0,
+     0
+    ],
+    [
+     1796747906.469,
+     0,
+     0
+    ],
+    [
+     1796747906.972,
+     0,
+     1
+    ],
+    [
+     1796747907.474,
+     0,
+     3
+    ],
+    [
+     1796747907.974,
+     0,
+     3
+    ],
+    [
+     1796747908.474,
+     0,
+     3
+    ],
+    [
+     1796747908.975,
+     0,
+     3
+    ],
+    [
+     1796747909.475,
+     100,
+     975
+    ],
+    [
+     1796747909.975,
+     0,
+     563
+    ]
+   ],
+   "mean_util_pct": 5.9
+  }
+ ],
+ "input": "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 12.24,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-52544-band16-tigre-fbp-staged-1xblackwell/rep1/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 4.861,
+    "read": 1.662,
+    "correct": 0.056,
+    "recon": 0.985,
+    "write": 0.407
+   },
+   "versions": {
+    "tigre": "3.3.1"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: shared NumPy",
+    "TIGRE gpuids: 1 device(s)"
+   ],
+   "started_at": 1796747906.6406147,
+   "durable_at": 1796747910.1208389,
+   "band_times": {
+    "read": [
+     1.662
+    ],
+    "correct": [
+     0.056
+    ],
+    "recon": [
+     0.985
+    ],
+    "write": [
+     0.4,
+     0.007
+    ]
+   },
+   "host_peak_gib": 3.59,
+   "finished_at": 1796747910.1416955
+  }
+ ],
+ "split": "none",
+ "total_s": 8.34,
+ "stages": {
+  "startup": 4.861,
+  "read": 1.662,
+  "correct": 0.056,
+  "recon": 0.985,
+  "write": 0.407
+ },
+ "versions": {
+  "tigre": "3.3.1"
+ },
+ "host_peak_gib": 3.59
+}

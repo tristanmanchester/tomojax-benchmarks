@@ -1,0 +1,11 @@
+{
+ "read_s": 16.2,
+ "write_s": 79.8,
+ "bytes": 92897762432,
+ "scan": "k11-52544",
+ "kind": "rowbands",
+ "path": "$W/harness/inputs/k11-52544_rowbands.h5",
+ "node": "node-003",
+ "slurm_job": "job-041",
+ "date": "2026-11-26 18:58"
+}

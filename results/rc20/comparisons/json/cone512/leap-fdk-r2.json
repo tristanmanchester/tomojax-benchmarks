@@ -1,0 +1,48 @@
+{
+ "library": "leap",
+ "version": "git 63c9544",
+ "case": "cone512",
+ "task": "fdk",
+ "host": "node-002",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-007",
+ "cpus": "10",
+ "load_seconds": 0.23167286720126867,
+ "init_seconds": 0.7439194601029158,
+ "baseline_gib": 0.2674560546875,
+ "rows": [
+  {
+   "call": 0,
+   "cold": true,
+   "seconds": 1.692032276187092,
+   "gpu_peak_gib": 1.9217529296875,
+   "error": 0.13157565036779942,
+   "error_fov": 0.12306368414872512
+  },
+  {
+   "call": 1,
+   "cold": false,
+   "seconds": 1.597866915166378,
+   "gpu_peak_gib": 1.9217529296875,
+   "error": 0.13157565036779942,
+   "error_fov": 0.12306368414872512
+  },
+  {
+   "call": 2,
+   "cold": false,
+   "seconds": 1.5890976609662175,
+   "gpu_peak_gib": 1.9217529296875,
+   "error": 0.13157565036779942,
+   "error_fov": 0.12306368414872512
+  },
+  {
+   "call": 3,
+   "cold": false,
+   "seconds": 1.6101855258457363,
+   "gpu_peak_gib": 1.9217529296875,
+   "error": 0.13157565036779942,
+   "error_fov": 0.12306368414872512
+  }
+ ],
+ "relax": null
+}

@@ -1,0 +1,5 @@
+tomojax lamino1024 cgls --budgets 5,10,15,20 --repeats 1 --tag curve
+astra lamino1024 cgls --budgets 5,10,15,20 --repeats 1 --tag curve
+tomojax lamino1024 sirt --budgets 10,25,40,50 --repeats 1 --tag curve
+astra lamino1024 sirt --budgets 10,25,40,50 --repeats 1 --tag curve
+astra lamino1024 sirt --budgets 10,25,40,50 --repeats 1 --relax 1.75 --tag curve

@@ -1,0 +1,12 @@
+py align_compare.py tomojax 720 256 256
+tomopy align_compare.py tomopy 720 256 256
+py align_compare.py score 720 256 256
+py align_compare.py tomojax 720 256 256 1
+tomopy align_compare.py tomopy 720 256 256 1
+py align_compare.py score 720 256 256 1
+py align_compare.py tomojax 720 256 256 2
+tomopy align_compare.py tomopy 720 256 256 2
+py align_compare.py score 720 256 256 2
+py align_compare.py tomojax 720 256 256 3
+tomopy align_compare.py tomopy 720 256 256 3
+py align_compare.py score 720 256 256 3

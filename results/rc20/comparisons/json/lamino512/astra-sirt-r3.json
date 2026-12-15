@@ -1,0 +1,27 @@
+{
+ "library": "astra",
+ "version": "2.5.0",
+ "case": "lamino512",
+ "task": "sirt",
+ "host": "node-002",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-029",
+ "cpus": "10",
+ "load_seconds": 0.26435909094288945,
+ "init_seconds": 0.4574557486921549,
+ "baseline_gib": 0.2674560546875,
+ "rows": [
+  {
+   "iterations": 50,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 36.12295951414853,
+   "gpu_peak_gib": 3.7596435546875,
+   "error": 0.4045065048969584,
+   "error_fov": 0.3897982634732724
+  }
+ ],
+ "relax": null,
+ "warmup_seconds": 2.5156485810875893
+}

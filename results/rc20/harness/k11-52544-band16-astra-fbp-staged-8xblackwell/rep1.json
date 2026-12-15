@@ -1,0 +1,924 @@
+{
+ "case": {
+  "library": "astra",
+  "method": "fbp",
+  "mode": "staged",
+  "scan": "k11-52544",
+  "region": "band16",
+  "gpus": 8,
+  "gpu_model": "blackwell",
+  "params": [],
+  "id": "k11-52544-band16-astra-fbp-staged-8xblackwell"
+ },
+ "rep": 1,
+ "order_in_job": 22,
+ "status": "ok",
+ "exit_codes": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "launch_at": 1796747882.6567023,
+ "worker_exit_s": 6.85,
+ "node": "node-004",
+ "slurm_job": "job-034",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-001",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "1",
+   "uuid": "device-006",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "2",
+   "uuid": "device-007",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "3",
+   "uuid": "device-008",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "4",
+   "uuid": "device-009",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "5",
+   "uuid": "device-010",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "6",
+   "uuid": "device-011",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "7",
+   "uuid": "device-012",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:38:09",
+ "gpu_use": [
+  {
+   "uuid": "device-001",
+   "peak_mib": 561,
+   "time_util_mib": [
+    [
+     1796747882.816,
+     0,
+     0
+    ],
+    [
+     1796747883.418,
+     0,
+     0
+    ],
+    [
+     1796747883.924,
+     0,
+     1
+    ],
+    [
+     1796747884.461,
+     0,
+     1
+    ],
+    [
+     1796747885.032,
+     0,
+     1
+    ],
+    [
+     1796747885.577,
+     0,
+     1
+    ],
+    [
+     1796747886.15,
+     0,
+     1
+    ],
+    [
+     1796747886.778,
+     0,
+     1
+    ],
+    [
+     1796747887.323,
+     0,
+     1
+    ],
+    [
+     1796747887.94,
+     0,
+     1
+    ],
+    [
+     1796747888.443,
+     0,
+     117
+    ],
+    [
+     1796747888.948,
+     37,
+     561
+    ]
+   ],
+   "mean_util_pct": 3.1
+  },
+  {
+   "uuid": "device-006",
+   "peak_mib": 561,
+   "time_util_mib": [
+    [
+     1796747882.828,
+     0,
+     0
+    ],
+    [
+     1796747883.418,
+     0,
+     0
+    ],
+    [
+     1796747883.927,
+     0,
+     1
+    ],
+    [
+     1796747884.491,
+     0,
+     1
+    ],
+    [
+     1796747885.035,
+     0,
+     1
+    ],
+    [
+     1796747885.596,
+     0,
+     1
+    ],
+    [
+     1796747886.179,
+     0,
+     1
+    ],
+    [
+     1796747886.778,
+     0,
+     1
+    ],
+    [
+     1796747887.338,
+     0,
+     3
+    ],
+    [
+     1796747887.941,
+     0,
+     3
+    ],
+    [
+     1796747888.444,
+     0,
+     559
+    ],
+    [
+     1796747888.948,
+     40,
+     561
+    ]
+   ],
+   "mean_util_pct": 3.3
+  },
+  {
+   "uuid": "device-007",
+   "peak_mib": 561,
+   "time_util_mib": [
+    [
+     1796747882.843,
+     0,
+     0
+    ],
+    [
+     1796747883.418,
+     0,
+     0
+    ],
+    [
+     1796747883.927,
+     0,
+     0
+    ],
+    [
+     1796747884.512,
+     0,
+     1
+    ],
+    [
+     1796747885.035,
+     0,
+     1
+    ],
+    [
+     1796747885.6,
+     0,
+     1
+    ],
+    [
+     1796747886.193,
+     0,
+     1
+    ],
+    [
+     1796747886.778,
+     0,
+     1
+    ],
+    [
+     1796747887.338,
+     0,
+     3
+    ],
+    [
+     1796747887.941,
+     0,
+     3
+    ],
+    [
+     1796747888.446,
+     0,
+     561
+    ],
+    [
+     1796747888.949,
+     2,
+     561
+    ]
+   ],
+   "mean_util_pct": 0.2
+  },
+  {
+   "uuid": "device-008",
+   "peak_mib": 117,
+   "time_util_mib": [
+    [
+     1796747882.858,
+     0,
+     0
+    ],
+    [
+     1796747883.418,
+     0,
+     0
+    ],
+    [
+     1796747883.932,
+     0,
+     0
+    ],
+    [
+     1796747884.514,
+     0,
+     1
+    ],
+    [
+     1796747885.035,
+     0,
+     1
+    ],
+    [
+     1796747885.6,
+     0,
+     1
+    ],
+    [
+     1796747886.224,
+     0,
+     1
+    ],
+    [
+     1796747886.779,
+     0,
+     3
+    ],
+    [
+     1796747887.339,
+     0,
+     3
+    ],
+    [
+     1796747887.941,
+     0,
+     3
+    ],
+    [
+     1796747888.446,
+     0,
+     117
+    ],
+    [
+     1796747888.949,
+     18,
+     0
+    ]
+   ],
+   "mean_util_pct": 1.5
+  },
+  {
+   "uuid": "device-009",
+   "peak_mib": 561,
+   "time_util_mib": [
+    [
+     1796747882.873,
+     0,
+     0
+    ],
+    [
+     1796747883.418,
+     0,
+     0
+    ],
+    [
+     1796747883.933,
+     0,
+     0
+    ],
+    [
+     1796747884.514,
+     0,
+     1
+    ],
+    [
+     1796747885.039,
+     0,
+     1
+    ],
+    [
+     1796747885.607,
+     0,
+     1
+    ],
+    [
+     1796747886.234,
+     0,
+     1
+    ],
+    [
+     1796747886.782,
+     0,
+     1
+    ],
+    [
+     1796747887.34,
+     0,
+     1
+    ],
+    [
+     1796747887.941,
+     0,
+     3
+    ],
+    [
+     1796747888.447,
+     0,
+     561
+    ],
+    [
+     1796747888.95,
+     36,
+     561
+    ]
+   ],
+   "mean_util_pct": 3.0
+  },
+  {
+   "uuid": "device-010",
+   "peak_mib": 1169,
+   "time_util_mib": [
+    [
+     1796747882.891,
+     0,
+     0
+    ],
+    [
+     1796747883.418,
+     0,
+     0
+    ],
+    [
+     1796747883.942,
+     0,
+     0
+    ],
+    [
+     1796747884.527,
+     0,
+     0
+    ],
+    [
+     1796747885.046,
+     0,
+     1
+    ],
+    [
+     1796747885.614,
+     0,
+     1
+    ],
+    [
+     1796747886.258,
+     0,
+     1
+    ],
+    [
+     1796747886.783,
+     0,
+     1
+    ],
+    [
+     1796747887.34,
+     0,
+     1
+    ],
+    [
+     1796747887.941,
+     0,
+     22
+    ],
+    [
+     1796747888.447,
+     1,
+     1169
+    ],
+    [
+     1796747888.95,
+     0,
+     558
+    ]
+   ],
+   "mean_util_pct": 0.1
+  },
+  {
+   "uuid": "device-011",
+   "peak_mib": 1169,
+   "time_util_mib": [
+    [
+     1796747882.906,
+     0,
+     0
+    ],
+    [
+     1796747883.418,
+     0,
+     0
+    ],
+    [
+     1796747883.946,
+     0,
+     0
+    ],
+    [
+     1796747884.527,
+     0,
+     0
+    ],
+    [
+     1796747885.055,
+     0,
+     0
+    ],
+    [
+     1796747885.624,
+     0,
+     1
+    ],
+    [
+     1796747886.276,
+     0,
+     1
+    ],
+    [
+     1796747886.783,
+     0,
+     1
+    ],
+    [
+     1796747887.34,
+     0,
+     22
+    ],
+    [
+     1796747887.941,
+     0,
+     22
+    ],
+    [
+     1796747888.447,
+     0,
+     1169
+    ],
+    [
+     1796747888.951,
+     1,
+     0
+    ]
+   ],
+   "mean_util_pct": 0.1
+  },
+  {
+   "uuid": "device-012",
+   "peak_mib": 561,
+   "time_util_mib": [
+    [
+     1796747882.918,
+     0,
+     0
+    ],
+    [
+     1796747883.418,
+     0,
+     0
+    ],
+    [
+     1796747883.955,
+     0,
+     0
+    ],
+    [
+     1796747884.529,
+     0,
+     0
+    ],
+    [
+     1796747885.068,
+     0,
+     0
+    ],
+    [
+     1796747885.636,
+     0,
+     1
+    ],
+    [
+     1796747886.277,
+     0,
+     1
+    ],
+    [
+     1796747886.783,
+     0,
+     1
+    ],
+    [
+     1796747887.346,
+     0,
+     1
+    ],
+    [
+     1796747887.941,
+     0,
+     3
+    ],
+    [
+     1796747888.447,
+     0,
+     561
+    ],
+    [
+     1796747888.994,
+     0,
+     561
+    ]
+   ],
+   "mean_util_pct": 0.0
+  }
+ ],
+ "input": "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 12.89,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-52544-band16-astra-fbp-staged-8xblackwell/rep1/w4/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 0.309,
+    "read": 0.259,
+    "correct": 0.017,
+    "recon": 5.425,
+    "write": 0.131
+   },
+   "versions": {
+    "astra": "2.5.0"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: shared NumPy"
+   ],
+   "started_at": 1796747882.9660227,
+   "durable_at": 1796747888.8066947,
+   "band_times": {
+    "read": [
+     0.259
+    ],
+    "correct": [
+     0.017
+    ],
+    "recon": [
+     5.425
+    ],
+    "write": [
+     0.044,
+     0.087
+    ]
+   },
+   "host_peak_gib": 0.66,
+   "finished_at": 1796747888.8067725
+  },
+  {
+   "stages": {
+    "startup": 0.31,
+    "read": 0.259,
+    "correct": 0.017,
+    "recon": 5.42,
+    "write": 0.134
+   },
+   "versions": {
+    "astra": "2.5.0"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: shared NumPy"
+   ],
+   "started_at": 1796747882.967905,
+   "durable_at": 1796747888.8071172,
+   "band_times": {
+    "read": [
+     0.259
+    ],
+    "correct": [
+     0.017
+    ],
+    "recon": [
+     5.42
+    ],
+    "write": [
+     0.004,
+     0.13
+    ]
+   },
+   "host_peak_gib": 0.66,
+   "finished_at": 1796747888.8071895
+  },
+  {
+   "stages": {
+    "startup": 0.302,
+    "read": 0.259,
+    "correct": 0.018,
+    "recon": 5.433,
+    "write": 0.122
+   },
+   "versions": {
+    "astra": "2.5.0"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: shared NumPy"
+   ],
+   "started_at": 1796747882.9663346,
+   "durable_at": 1796747888.8071055,
+   "band_times": {
+    "read": [
+     0.259
+    ],
+    "correct": [
+     0.018
+    ],
+    "recon": [
+     5.433
+    ],
+    "write": [
+     0.04,
+     0.082
+    ]
+   },
+   "host_peak_gib": 0.66,
+   "finished_at": 1796747888.8072195
+  },
+  {
+   "stages": {
+    "startup": 0.3,
+    "read": 0.259,
+    "correct": 0.017,
+    "recon": 5.415,
+    "write": 0.082
+   },
+   "versions": {
+    "astra": "2.5.0"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: shared NumPy"
+   ],
+   "started_at": 1796747882.9663424,
+   "durable_at": 1796747888.748754,
+   "band_times": {
+    "read": [
+     0.259
+    ],
+    "correct": [
+     0.017
+    ],
+    "recon": [
+     5.415
+    ],
+    "write": [
+     0.004,
+     0.078
+    ]
+   },
+   "host_peak_gib": 0.66,
+   "finished_at": 1796747888.7488344
+  },
+  {
+   "stages": {
+    "startup": 0.299,
+    "read": 0.265,
+    "correct": 0.017,
+    "recon": 5.42,
+    "write": 0.129
+   },
+   "versions": {
+    "astra": "2.5.0"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: shared NumPy"
+   ],
+   "started_at": 1796747882.9660153,
+   "durable_at": 1796747888.807105,
+   "band_times": {
+    "read": [
+     0.265
+    ],
+    "correct": [
+     0.017
+    ],
+    "recon": [
+     5.42
+    ],
+    "write": [
+     0.025,
+     0.104
+    ]
+   },
+   "host_peak_gib": 0.66,
+   "finished_at": 1796747888.8313844
+  },
+  {
+   "stages": {
+    "startup": 0.299,
+    "read": 0.265,
+    "correct": 0.018,
+    "recon": 5.397,
+    "write": 0.094
+   },
+   "versions": {
+    "astra": "2.5.0"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: shared NumPy"
+   ],
+   "started_at": 1796747882.9682627,
+   "durable_at": 1796747888.748298,
+   "band_times": {
+    "read": [
+     0.265
+    ],
+    "correct": [
+     0.018
+    ],
+    "recon": [
+     5.397
+    ],
+    "write": [
+     0.004,
+     0.09
+    ]
+   },
+   "host_peak_gib": 0.66,
+   "finished_at": 1796747888.748388
+  },
+  {
+   "stages": {
+    "startup": 0.298,
+    "read": 0.265,
+    "correct": 0.019,
+    "recon": 5.361,
+    "write": 0.035
+   },
+   "versions": {
+    "astra": "2.5.0"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: shared NumPy"
+   ],
+   "started_at": 1796747882.9679048,
+   "durable_at": 1796747888.656258,
+   "band_times": {
+    "read": [
+     0.265
+    ],
+    "correct": [
+     0.019
+    ],
+    "recon": [
+     5.361
+    ],
+    "write": [
+     0.007,
+     0.028
+    ]
+   },
+   "host_peak_gib": 0.66,
+   "finished_at": 1796747888.656336
+  },
+  {
+   "stages": {
+    "startup": 0.296,
+    "read": 0.265,
+    "correct": 0.019,
+    "recon": 5.421,
+    "write": 0.126
+   },
+   "versions": {
+    "astra": "2.5.0"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: shared NumPy"
+   ],
+   "started_at": 1796747882.9679337,
+   "durable_at": 1796747888.8071043,
+   "band_times": {
+    "read": [
+     0.265
+    ],
+    "correct": [
+     0.019
+    ],
+    "recon": [
+     5.421
+    ],
+    "write": [
+     0.025,
+     0.101
+    ]
+   },
+   "host_peak_gib": 0.66,
+   "finished_at": 1796747888.8071887
+  }
+ ],
+ "split": "rows",
+ "total_s": 6.15,
+ "stages": {
+  "startup": 0.31,
+  "read": 0.259,
+  "correct": 0.017,
+  "recon": 5.42,
+  "write": 0.134
+ },
+ "versions": {
+  "astra": "2.5.0"
+ },
+ "host_peak_gib": 5.28
+}

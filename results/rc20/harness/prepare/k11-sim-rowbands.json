@@ -1,0 +1,11 @@
+{
+ "read_s": 0.1,
+ "write_s": 0.4,
+ "bytes": 1376327616,
+ "scan": "k11-sim",
+ "kind": "rowbands",
+ "path": "$W/agents/remeasure/harness/inputs/k11-sim_rowbands.h5",
+ "node": "node-004",
+ "slurm_job": "job-034",
+ "date": "2026-12-08 16:45"
+}

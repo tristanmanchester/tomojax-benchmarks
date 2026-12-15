@@ -1,0 +1,46 @@
+{
+ "case": {
+  "library": "tomopy",
+  "method": "gridrec",
+  "mode": "staged",
+  "scan": "k11-52544",
+  "region": "band16",
+  "gpus": 0,
+  "gpu_model": "v100s",
+  "params": [
+   [
+    "shift",
+    -0.5
+   ]
+  ],
+  "id": "k11-52544-band16-tomopy-gridrec-staged-shift-0.5-cpu-v100s"
+ },
+ "rep": 1,
+ "order_in_job": 13,
+ "status": "failed",
+ "exit_codes": [
+  1
+ ],
+ "launch_at": 1796747646.2018604,
+ "worker_exit_s": 0.17,
+ "node": "node-001",
+ "slurm_job": "job-035",
+ "cpus": 40,
+ "gpus": [],
+ "date": "2026-12-08 16:34:06",
+ "gpu_use": [],
+ "input": "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 16.23,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": null,
+ "workers": [
+  null
+ ],
+ "split": "none",
+ "failure_reason": "Worker exit 1"
+}

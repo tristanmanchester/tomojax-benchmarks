@@ -1,0 +1,72 @@
+{
+ "library": "tomojax",
+ "version": "1.0.0rc20",
+ "case": "lamino512",
+ "task": "default",
+ "host": "node-002",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-029",
+ "cpus": "10",
+ "load_seconds": 0.39717696979641914,
+ "init_seconds": 0.4315987848676741,
+ "baseline_gib": 0.2674560546875,
+ "rows": [
+  {
+   "method": "cgls",
+   "call": 0,
+   "cold": true,
+   "seconds": 18.6938264509663,
+   "gpu_peak_gib": 2.5330810546875,
+   "effective_iterations": 50.0,
+   "termination": "held_out_prediction",
+   "early_stop": true,
+   "residual_recomputations": 0.0,
+   "placement": "{'devices': ('gpu:0',), 'strategy': 'resident', 'retries': {}}",
+   "error": 0.34128161873860147,
+   "error_fov": 0.31755937472916207
+  },
+  {
+   "method": "sirt",
+   "call": 0,
+   "cold": true,
+   "seconds": 21.540743611752987,
+   "gpu_peak_gib": 3.3631591796875,
+   "effective_iterations": 42.0,
+   "termination": "projection_discrepancy",
+   "early_stop": true,
+   "acceleration": true,
+   "placement": "{'devices': ('gpu:0',), 'strategy': 'resident', 'retries': {}}",
+   "error": 0.25279284899797,
+   "error_fov": 0.25256541490660284
+  },
+  {
+   "method": "cgls",
+   "call": 1,
+   "cold": false,
+   "seconds": 16.142196413129568,
+   "gpu_peak_gib": 5.5408935546875,
+   "effective_iterations": 50.0,
+   "termination": "held_out_prediction",
+   "early_stop": true,
+   "residual_recomputations": 0.0,
+   "placement": "{'devices': ('gpu:0',), 'strategy': 'resident', 'retries': {}}",
+   "error": 0.34128161873860147,
+   "error_fov": 0.31755937472916207
+  },
+  {
+   "method": "sirt",
+   "call": 1,
+   "cold": false,
+   "seconds": 20.187065643724054,
+   "gpu_peak_gib": 3.3631591796875,
+   "effective_iterations": 42.0,
+   "termination": "projection_discrepancy",
+   "early_stop": true,
+   "acceleration": true,
+   "placement": "{'devices': ('gpu:0',), 'strategy': 'resident', 'retries': {}}",
+   "error": 0.25279284899797,
+   "error_fov": 0.25256541490660284
+  }
+ ],
+ "relax": null
+}

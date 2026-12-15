@@ -1,0 +1,62 @@
+{
+ "case": {
+  "library": "cil",
+  "method": "fbp",
+  "mode": "staged",
+  "scan": "k11-52544",
+  "region": "band16",
+  "gpus": 1,
+  "gpu_model": "blackwell",
+  "params": [],
+  "id": "k11-52544-band16-cil-fbp-staged-1xblackwell"
+ },
+ "rep": 1,
+ "order_in_job": 29,
+ "status": "failed",
+ "exit_codes": [
+  1
+ ],
+ "launch_at": 1796748007.7029576,
+ "worker_exit_s": 0.19,
+ "node": "node-004",
+ "slurm_job": "job-034",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-001",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:40:07",
+ "gpu_use": [
+  {
+   "uuid": "device-001",
+   "peak_mib": 0,
+   "time_util_mib": [
+    [
+     1796748007.815,
+     0,
+     0
+    ]
+   ],
+   "mean_util_pct": 0.0
+  }
+ ],
+ "input": "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 8.6,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": null,
+ "workers": [
+  null
+ ],
+ "split": "none",
+ "failure_reason": "Worker exit 1"
+}

@@ -1,0 +1,12 @@
+tomojax par512 fista --budgets 100 --weights x0.1,x0.2,x0.5,x1,x2,x5,x10 --repeats 1 --tag sweep
+tomojax lamino512 fista --budgets 100 --weights x0.1,x0.2,x0.5,x1,x2,x5,x10 --repeats 1 --tag sweep
+tomojax cone512 fista --budgets 100 --weights x0.1,x0.2,x0.5,x1,x2,x5,x10 --repeats 1 --tag sweep
+tomojax walnut-sparse20 fista --budgets 100 --weights x0.1,x0.2,x0.5,x1,x2,x5,x10 --repeats 1 --tag sweep
+tomojax par512 default --repeats 0 --methods fista --tag fista
+tomojax lamino512 default --repeats 0 --methods fista --tag fista
+tomojax cone512 default --repeats 0 --methods fista --tag fista
+tomojax walnut-sparse20 default --repeats 0 --methods fista --tag fista
+tigre cone512 fista --budgets 100 --weights 0.01 --repeats 1 --tag best
+cil cone512 fista --budgets 50 --weights 1.0 --repeats 1 --tag best
+tigre cone512 fista --budgets 100 --weights 0.03,0.1,0.3,1 --repeats 1 --tag sweep
+cil cone512 fista --budgets 50 --weights 0.01,0.03,0.1,0.3,3,10 --repeats 1 --tag sweep

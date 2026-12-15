@@ -1,0 +1,72 @@
+{
+ "library": "tigre",
+ "version": "3.3.1",
+ "case": "cone512",
+ "task": "cgls",
+ "host": "node-002",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-008",
+ "cpus": "10",
+ "load_seconds": 0.22738769417628646,
+ "init_seconds": 1.8975427113473415,
+ "baseline_gib": 0.2674560546875,
+ "rows": [
+  {
+   "iterations": 5,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 15.956609510816634,
+   "gpu_peak_gib": 0.8846435546875,
+   "stdout": "CGLS algorithm in progress.\nEstimated time until completion : 00:00:12\nAlgorithm will finish at        : 19:30:10\nAverage time taken for each iteration for CGLS:1.0512042777612804(s)",
+   "error": 0.18328762825315334,
+   "error_fov": 0.17589555407245108
+  },
+  {
+   "iterations": 10,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 30.34753307281062,
+   "gpu_peak_gib": 0.8846435546875,
+   "stdout": "CGLS algorithm in progress.\nEstimated time until completion : 00:00:27\nAlgorithm will finish at        : 19:30:42\nAverage time taken for each iteration for CGLS:1.0323261566460133(s)",
+   "error": 0.1103771427368726,
+   "error_fov": 0.10154423832776154
+  },
+  {
+   "iterations": 20,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 59.344136483967304,
+   "gpu_peak_gib": 0.8846435546875,
+   "stdout": "CGLS algorithm in progress.\nEstimated time until completion : 00:00:57\nAlgorithm will finish at        : 19:31:44\nAverage time taken for each iteration for CGLS:1.0201824590796604(s)",
+   "error": 0.08712500008093373,
+   "error_fov": 0.07082932899490173
+  },
+  {
+   "iterations": 40,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 116.41205042600632,
+   "gpu_peak_gib": 0.8846435546875,
+   "stdout": "CGLS algorithm in progress.\nEstimated time until completion : 00:01:58\nAlgorithm will finish at        : 19:33:45\nAverage time taken for each iteration for CGLS:1.0086786369793117(s)",
+   "error": 0.17529205355720115,
+   "error_fov": 0.1421095752632448
+  },
+  {
+   "iterations": 80,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 231.15306510822847,
+   "gpu_peak_gib": 0.8846435546875,
+   "stdout": "CGLS algorithm in progress.\nEstimated time until completion : 00:04:00\nAlgorithm will finish at        : 19:37:45\nAverage time taken for each iteration for CGLS:1.0071944821800571(s)",
+   "error": 0.3172304162912515,
+   "error_fov": 0.2545630434092868
+  }
+ ],
+ "relax": null,
+ "warmup_seconds": 4.595059801824391
+}

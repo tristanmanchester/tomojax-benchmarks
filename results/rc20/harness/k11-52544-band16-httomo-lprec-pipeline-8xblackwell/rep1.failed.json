@@ -1,0 +1,147 @@
+{
+ "case": {
+  "library": "httomo",
+  "method": "lprec",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "band16",
+  "gpus": 8,
+  "gpu_model": "blackwell",
+  "params": [],
+  "id": "k11-52544-band16-httomo-lprec-pipeline-8xblackwell"
+ },
+ "rep": 1,
+ "order_in_job": 20,
+ "status": "failed",
+ "exit_codes": [
+  1
+ ],
+ "launch_at": 1796747849.715265,
+ "worker_exit_s": 0.09,
+ "node": "node-004",
+ "slurm_job": "job-034",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-001",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "1",
+   "uuid": "device-006",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "2",
+   "uuid": "device-007",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "3",
+   "uuid": "device-008",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "4",
+   "uuid": "device-009",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "5",
+   "uuid": "device-010",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "6",
+   "uuid": "device-011",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "7",
+   "uuid": "device-012",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:37:29",
+ "gpu_use": [
+  {
+   "uuid": "device-001",
+   "peak_mib": 0,
+   "time_util_mib": [],
+   "mean_util_pct": null
+  },
+  {
+   "uuid": "device-006",
+   "peak_mib": 0,
+   "time_util_mib": [],
+   "mean_util_pct": null
+  },
+  {
+   "uuid": "device-007",
+   "peak_mib": 0,
+   "time_util_mib": [],
+   "mean_util_pct": null
+  },
+  {
+   "uuid": "device-008",
+   "peak_mib": 0,
+   "time_util_mib": [],
+   "mean_util_pct": null
+  },
+  {
+   "uuid": "device-009",
+   "peak_mib": 0,
+   "time_util_mib": [],
+   "mean_util_pct": null
+  },
+  {
+   "uuid": "device-010",
+   "peak_mib": 0,
+   "time_util_mib": [],
+   "mean_util_pct": null
+  },
+  {
+   "uuid": "device-011",
+   "peak_mib": 0,
+   "time_util_mib": [],
+   "mean_util_pct": null
+  },
+  {
+   "uuid": "device-012",
+   "peak_mib": 0,
+   "time_util_mib": [],
+   "mean_util_pct": null
+  }
+ ],
+ "input": "$NEXUS/k11-52544.nxs",
+ "input_warmup": {
+  "seconds": 14.47,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$NEXUS/k11-52544/k11-52544-imaging.h5"
+  ]
+ },
+ "check_slice": null,
+ "workers": [
+  null
+ ],
+ "split": "mpi",
+ "failure_reason": "Worker exit 1"
+}

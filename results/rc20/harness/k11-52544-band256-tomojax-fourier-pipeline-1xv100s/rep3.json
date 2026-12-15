@@ -1,0 +1,266 @@
+{
+ "case": {
+  "library": "tomojax",
+  "method": "fourier",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "band256",
+  "gpus": 1,
+  "gpu_model": "v100s",
+  "params": [],
+  "id": "k11-52544-band256-tomojax-fourier-pipeline-1xv100s"
+ },
+ "rep": 3,
+ "order_in_job": 125,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796783777.943739,
+ "worker_exit_s": 14.09,
+ "node": "node-002",
+ "slurm_job": "job-037",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-017",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-09 02:36:32",
+ "gpu_use": [
+  {
+   "uuid": "device-017",
+   "peak_mib": 6384,
+   "time_util_mib": [
+    [
+     1796783777.997,
+     0,
+     0
+    ],
+    [
+     1796783778.499,
+     0,
+     0
+    ],
+    [
+     1796783779.0,
+     0,
+     0
+    ],
+    [
+     1796783779.501,
+     0,
+     0
+    ],
+    [
+     1796783780.002,
+     0,
+     0
+    ],
+    [
+     1796783780.503,
+     0,
+     0
+    ],
+    [
+     1796783781.004,
+     2,
+     312
+    ],
+    [
+     1796783781.505,
+     0,
+     312
+    ],
+    [
+     1796783782.006,
+     0,
+     312
+    ],
+    [
+     1796783782.507,
+     0,
+     314
+    ],
+    [
+     1796783783.008,
+     0,
+     680
+    ],
+    [
+     1796783783.509,
+     1,
+     1102
+    ],
+    [
+     1796783784.01,
+     0,
+     2342
+    ],
+    [
+     1796783784.511,
+     5,
+     2856
+    ],
+    [
+     1796783785.012,
+     30,
+     5758
+    ],
+    [
+     1796783785.514,
+     5,
+     5758
+    ],
+    [
+     1796783786.015,
+     0,
+     5758
+    ],
+    [
+     1796783786.516,
+     71,
+     6384
+    ],
+    [
+     1796783787.017,
+     58,
+     6384
+    ],
+    [
+     1796783787.52,
+     54,
+     6384
+    ],
+    [
+     1796783788.021,
+     68,
+     6384
+    ],
+    [
+     1796783788.522,
+     70,
+     6384
+    ],
+    [
+     1796783789.024,
+     70,
+     6384
+    ],
+    [
+     1796783789.525,
+     59,
+     6384
+    ],
+    [
+     1796783790.027,
+     70,
+     6384
+    ],
+    [
+     1796783790.528,
+     46,
+     6384
+    ],
+    [
+     1796783791.029,
+     3,
+     6384
+    ],
+    [
+     1796783791.53,
+     0,
+     6384
+    ]
+   ],
+   "mean_util_pct": 21.9
+  }
+ ],
+ "input": "$NEXUS/k11-52544.nxs",
+ "input_warmup": {
+  "seconds": 15.53,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$NEXUS/k11-52544/k11-52544-imaging.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-52544-band256-tomojax-fourier-pipeline-1xv100s/rep3/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 2.243,
+    "open_scan": 1.455,
+    "flush": 0.015,
+    "pipeline": 10.935
+   },
+   "versions": {
+    "tomojax": "1.0.0rc20",
+    "commit": "",
+    "jax": "0.12.1"
+   },
+   "notes": [
+    "The pipeline includes the scan open, slab writes and final flush."
+   ],
+   "started_at": 1796783780.1860616,
+   "durable_at": 1796783791.1815743,
+   "output_shape": [
+    256,
+    2560,
+    2560
+   ],
+   "backend": "cupy",
+   "placement": {
+    "devices": [
+     "gpu:0"
+    ],
+    "strategy": "slabbed",
+    "retries": {}
+   },
+   "config": {
+    "exterior": "cylinder"
+   },
+   "truncation": {
+    "edge_ratio": 0.550693894095518,
+    "outside_fraction": 0.4455835474656336,
+    "interior_shift": -0.00010100267010461754,
+    "radius": 2074.6166123589715,
+    "field_of_view_radius": 689.6433876410287
+   },
+   "corrections": [
+    "flat_dark",
+    "log"
+   ],
+   "band_times": {
+    "open_scan": [
+     1.455
+    ],
+    "flush": [
+     0.015
+    ],
+    "pipeline": [
+     10.935
+    ]
+   },
+   "host_peak_gib": 11.43,
+   "finished_at": 1796783791.589895
+  }
+ ],
+ "split": "none",
+ "total_s": 13.24,
+ "stages": {
+  "startup": 2.243,
+  "open_scan": 1.455,
+  "flush": 0.015,
+  "pipeline": 10.935
+ },
+ "versions": {
+  "tomojax": "1.0.0rc20",
+  "commit": "",
+  "jax": "0.12.1"
+ },
+ "host_peak_gib": 11.43
+}

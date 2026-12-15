@@ -1,0 +1,28 @@
+{
+ "library": "cil",
+ "version": "26.0.0",
+ "case": "cone1024",
+ "task": "cgls",
+ "host": "node-001",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-002",
+ "cpus": "10",
+ "load_seconds": 1.628718766849488,
+ "init_seconds": 2.016349406912923,
+ "baseline_gib": 0.2674560546875,
+ "rows": [
+  {
+   "iterations": 20,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 1007.8630602848716,
+   "gpu_peak_gib": 4.5916748046875,
+   "error": 0.08258714358175916,
+   "error_fov": 0.06805553742460092
+  }
+ ],
+ "relax": null,
+ "backend": "tigre",
+ "warmup_seconds": 101.18843844905496
+}

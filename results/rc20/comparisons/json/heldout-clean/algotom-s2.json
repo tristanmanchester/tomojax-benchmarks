@@ -1,0 +1,242 @@
+[
+ {
+  "id": "analytic-02",
+  "truth": 188.12537760562148,
+  "n": 512,
+  "truncated": false,
+  "node": "node-003",
+  "job": "job-013",
+  "default": {
+   "estimate": -37.0,
+   "seconds": 0.3460027053952217
+  },
+  "wide": {
+   "estimate": -58.5,
+   "seconds": 1.4259684127755463
+  }
+ },
+ {
+  "id": "analytic-10",
+  "truth": -224.0824528035694,
+  "n": 1024,
+  "truncated": true,
+  "node": "node-003",
+  "job": "job-013",
+  "default": {
+   "estimate": -53.5,
+   "seconds": 6.58929874189198
+  },
+  "wide": {
+   "estimate": -224.0,
+   "seconds": 25.41326673515141
+  }
+ },
+ {
+  "id": "analytic-18",
+  "truth": -83.60983397609948,
+  "n": 1024,
+  "truncated": false,
+  "node": "node-003",
+  "job": "job-013",
+  "default": {
+   "estimate": -61.25,
+   "seconds": 5.840385796036571
+  },
+  "wide": {
+   "estimate": -83.5,
+   "seconds": 24.744251693598926
+  }
+ },
+ {
+  "id": "astra-02",
+  "truth": 120.66725465114433,
+  "n": 1024,
+  "truncated": false,
+  "node": "node-003",
+  "job": "job-013",
+  "default": {
+   "estimate": -50.0,
+   "seconds": 6.608965174295008
+  },
+  "wide": {
+   "estimate": 120.75,
+   "seconds": 25.389710910152644
+  }
+ },
+ {
+  "id": "astra-10",
+  "truth": -79.5517842365812,
+  "n": 512,
+  "truncated": false,
+  "node": "node-003",
+  "job": "job-013",
+  "default": {
+   "estimate": -3.0,
+   "seconds": 0.24895690195262432
+  },
+  "wide": {
+   "estimate": 240.0,
+   "seconds": 0.813164584338665
+  }
+ },
+ {
+  "id": "astra-18",
+  "truth": -670.9823832073973,
+  "n": 2048,
+  "truncated": false,
+  "node": "node-003",
+  "job": "job-013",
+  "default": {
+   "estimate": 11.5,
+   "seconds": 5.001536378171295
+  },
+  "wide": {
+   "estimate": 945.0,
+   "seconds": 14.518497081007808
+  }
+ },
+ {
+  "id": "gvxr-02",
+  "truth": -226.1599507306011,
+  "n": 1024,
+  "truncated": false,
+  "node": "node-003",
+  "job": "job-013",
+  "default": {
+   "estimate": 30.0,
+   "seconds": 4.424513161182404
+  },
+  "wide": {
+   "estimate": 233.75,
+   "seconds": 22.72238458925858
+  }
+ },
+ {
+  "id": "gvxr-10",
+  "truth": -368.6887857515245,
+  "n": 1024,
+  "truncated": false,
+  "node": "node-003",
+  "job": "job-013",
+  "default": {
+   "estimate": -26.75,
+   "seconds": 1.6089246799238026
+  },
+  "wide": {
+   "estimate": 114.5,
+   "seconds": 8.325297259259969
+  }
+ },
+ {
+  "id": "gvxr-18",
+  "truth": -420.3330203502952,
+  "n": 1024,
+  "truncated": false,
+  "node": "node-003",
+  "job": "job-013",
+  "default": {
+   "estimate": 67.0,
+   "seconds": 5.319507637061179
+  },
+  "wide": {
+   "estimate": 475.0,
+   "seconds": 28.20438617700711
+  }
+ },
+ {
+  "id": "tigre-02",
+  "truth": 206.0,
+  "n": 2048,
+  "truncated": true,
+  "node": "node-003",
+  "job": "job-013",
+  "default": {
+   "estimate": 118.75,
+   "seconds": 4.5079658683389425
+  },
+  "wide": {
+   "estimate": 206.0,
+   "seconds": 13.535182800143957
+  }
+ },
+ {
+  "id": "tigre-10",
+  "truth": -3.5,
+  "n": 512,
+  "truncated": false,
+  "node": "node-003",
+  "job": "job-013",
+  "default": {
+   "estimate": -3.5,
+   "seconds": 1.4585876180790365
+  },
+  "wide": {
+   "estimate": -3.5,
+   "seconds": 6.060914488043636
+  }
+ },
+ {
+  "id": "tigre-18",
+  "truth": 51.75,
+  "n": 512,
+  "truncated": true,
+  "node": "node-003",
+  "job": "job-013",
+  "default": {
+   "estimate": 35.0,
+   "seconds": 0.29698914382606745
+  },
+  "wide": {
+   "estimate": 239.25,
+   "seconds": 1.1217802087776363
+  }
+ },
+ {
+  "id": "tomojax-02",
+  "truth": -325.18188173002517,
+  "n": 1024,
+  "truncated": true,
+  "node": "node-003",
+  "job": "job-013",
+  "default": {
+   "estimate": -65.0,
+   "seconds": 1.1986438147723675
+  },
+  "wide": {
+   "estimate": 475.0,
+   "seconds": 6.507709254045039
+  }
+ },
+ {
+  "id": "tomojax-10",
+  "truth": 370.7684600805978,
+  "n": 1024,
+  "truncated": false,
+  "node": "node-003",
+  "job": "job-013",
+  "default": {
+   "estimate": 29.25,
+   "seconds": 5.362494986969978
+  },
+  "wide": {
+   "estimate": -128.0,
+   "seconds": 29.205485784914345
+  }
+ },
+ {
+  "id": "tomojax-18",
+  "truth": -149.78170328941815,
+  "n": 512,
+  "truncated": false,
+  "node": "node-003",
+  "job": "job-013",
+  "default": {
+   "estimate": -21.75,
+   "seconds": 2.662635264918208
+  },
+  "wide": {
+   "estimate": 240.0,
+   "seconds": 6.629287492018193
+  }
+ }
+]

@@ -1,0 +1,275 @@
+{
+ "case": {
+  "library": "tomocupy",
+  "method": "linerec",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "band16",
+  "gpus": 1,
+  "gpu_model": "v100s",
+  "params": [],
+  "id": "k11-52544-band16-tomocupy-linerec-pipeline-1xv100s"
+ },
+ "rep": 1,
+ "order_in_job": 29,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796748056.347274,
+ "worker_exit_s": 18.2,
+ "node": "node-001",
+ "slurm_job": "job-035",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-013",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:41:14",
+ "gpu_use": [
+  {
+   "uuid": "device-013",
+   "peak_mib": 14596,
+   "time_util_mib": [
+    [
+     1796748056.416,
+     0,
+     0
+    ],
+    [
+     1796748056.917,
+     0,
+     0
+    ],
+    [
+     1796748057.419,
+     0,
+     0
+    ],
+    [
+     1796748057.92,
+     2,
+     314
+    ],
+    [
+     1796748058.421,
+     0,
+     2818
+    ],
+    [
+     1796748058.922,
+     0,
+     7826
+    ],
+    [
+     1796748059.423,
+     0,
+     7826
+    ],
+    [
+     1796748059.924,
+     0,
+     7862
+    ],
+    [
+     1796748060.426,
+     0,
+     7870
+    ],
+    [
+     1796748060.928,
+     9,
+     7870
+    ],
+    [
+     1796748061.428,
+     18,
+     7870
+    ],
+    [
+     1796748061.93,
+     18,
+     7870
+    ],
+    [
+     1796748062.431,
+     18,
+     7870
+    ],
+    [
+     1796748062.931,
+     18,
+     7870
+    ],
+    [
+     1796748063.432,
+     16,
+     7870
+    ],
+    [
+     1796748063.935,
+     0,
+     7870
+    ],
+    [
+     1796748064.436,
+     1,
+     10372
+    ],
+    [
+     1796748064.938,
+     0,
+     11030
+    ],
+    [
+     1796748065.439,
+     3,
+     11034
+    ],
+    [
+     1796748065.94,
+     0,
+     13312
+    ],
+    [
+     1796748066.441,
+     0,
+     13344
+    ],
+    [
+     1796748066.942,
+     3,
+     14596
+    ],
+    [
+     1796748067.443,
+     3,
+     14596
+    ],
+    [
+     1796748067.944,
+     0,
+     14596
+    ],
+    [
+     1796748068.447,
+     79,
+     14596
+    ],
+    [
+     1796748068.948,
+     100,
+     14596
+    ],
+    [
+     1796748069.449,
+     100,
+     14596
+    ],
+    [
+     1796748069.95,
+     100,
+     14596
+    ],
+    [
+     1796748070.451,
+     100,
+     14596
+    ],
+    [
+     1796748070.953,
+     100,
+     14596
+    ],
+    [
+     1796748071.454,
+     100,
+     14596
+    ],
+    [
+     1796748071.955,
+     100,
+     14596
+    ],
+    [
+     1796748072.456,
+     100,
+     14596
+    ],
+    [
+     1796748072.957,
+     100,
+     14596
+    ],
+    [
+     1796748073.458,
+     26,
+     7042
+    ],
+    [
+     1796748074.037,
+     47,
+     0
+    ]
+   ],
+   "mean_util_pct": 32.2
+  }
+ ],
+ "input": "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 15.46,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-52544-band16-tomocupy-linerec-pipeline-1xv100s/rep1/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 0.315,
+    "pipeline": 17.37,
+    "sync": 0.029
+   },
+   "versions": {
+    "tomocupy": "1.1.0"
+   },
+   "notes": [],
+   "started_at": 1796748056.6620429,
+   "nsino_per_chunk": 8,
+   "command": "$W/agents/remeasure/envs/tomocupy/bin/tomocupy recon --file-name $W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5 --reconstruction-type full --reconstruction-algorithm linerec --rotation-axis 1277.1174 --fbp-filter ramp --start-row 1072 --end-row 1088 --save-format h5 --out-path-name $W/agents/remeasure/harness/volumes/k11-52544-band16-tomocupy-linerec-pipeline-1xv100s/w0/rec --logs-home $W/agents/remeasure/harness/runs/k11-52544-band16-tomocupy-linerec-pipeline-1xv100s/rep1/w0",
+   "durable_at": 1796748074.064776,
+   "output_shape": [
+    16,
+    2560,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     17.37
+    ],
+    "sync": [
+     0.029
+    ]
+   },
+   "host_peak_gib": 4.25,
+   "finished_at": 1796748074.1217055
+  }
+ ],
+ "split": "none",
+ "total_s": 17.72,
+ "stages": {
+  "startup": 0.315,
+  "pipeline": 17.37,
+  "sync": 0.029
+ },
+ "versions": {
+  "tomocupy": "1.1.0"
+ },
+ "host_peak_gib": 4.25
+}

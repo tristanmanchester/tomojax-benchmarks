@@ -1,0 +1,28 @@
+{
+ "library": "tigre",
+ "version": "3.3.1",
+ "case": "cone512",
+ "task": "cgls",
+ "host": "node-002",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-007",
+ "cpus": "10",
+ "load_seconds": 0.22997928597033024,
+ "init_seconds": 1.7756284750066698,
+ "baseline_gib": 0.2674560546875,
+ "rows": [
+  {
+   "iterations": 20,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 58.91284220479429,
+   "gpu_peak_gib": 0.8846435546875,
+   "stdout": "CGLS algorithm in progress.\nEstimated time until completion : 00:00:57\nAlgorithm will finish at        : 16:43:26\nAverage time taken for each iteration for CGLS:1.0215903213480488(s)",
+   "error": 0.08712500008093373,
+   "error_fov": 0.07082932899490173
+  }
+ ],
+ "relax": null,
+ "warmup_seconds": 4.622369085904211
+}

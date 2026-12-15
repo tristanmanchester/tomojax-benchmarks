@@ -1,0 +1,22 @@
+[
+ {
+  "block": 2,
+  "job": "job-001",
+  "rep": 0,
+  "cold": true,
+  "seconds": 39.15921741304919,
+  "landmark_rms_px": 0.024579355236840773,
+  "worst_view_px": 0.08175270072643862,
+  "image_relative_l2": 0.030549179289020508
+ },
+ {
+  "block": 2,
+  "job": "job-001",
+  "rep": 1,
+  "cold": false,
+  "seconds": 36.38566270330921,
+  "landmark_rms_px": 0.024579355236840773,
+  "worst_view_px": 0.08175270072643862,
+  "image_relative_l2": 0.030549179289020508
+ }
+]

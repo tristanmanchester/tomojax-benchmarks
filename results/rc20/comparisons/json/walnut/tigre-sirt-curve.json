@@ -1,0 +1,69 @@
+{
+ "library": "tigre",
+ "version": "3.3.1",
+ "case": "walnut",
+ "task": "sirt",
+ "host": "node-002",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-031",
+ "cpus": "10",
+ "load_seconds": 0.5217529460787773,
+ "init_seconds": 1.2894365740939975,
+ "baseline_gib": 0.2674560546875,
+ "rows": [
+  {
+   "iterations": 25,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 62.98326576501131,
+   "gpu_peak_gib": 0.8221435546875,
+   "stdout": "SIRT algorithm in progress.\nEstimated time until completion : 00:01:01\nAlgorithm will finish at        : 06:36:35",
+   "error": 0.5677467529556269,
+   "error_walnut": 0.48893781172105766,
+   "fit_residual": 0.18631006187476584,
+   "held_residual": 0.18630864797346589
+  },
+  {
+   "iterations": 50,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 121.74018737766892,
+   "gpu_peak_gib": 0.8221435546875,
+   "stdout": "SIRT algorithm in progress.\nEstimated time until completion : 00:02:02\nAlgorithm will finish at        : 06:39:00",
+   "error": 0.45258768225022505,
+   "error_walnut": 0.38138975491777877,
+   "fit_residual": 0.12946845560747283,
+   "held_residual": 0.12947453886263197
+  },
+  {
+   "iterations": 100,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 241.4442734559998,
+   "gpu_peak_gib": 0.8221435546875,
+   "stdout": "SIRT algorithm in progress.\nEstimated time until completion : 00:04:09\nAlgorithm will finish at        : 06:43:29",
+   "error": 0.3270561603297393,
+   "error_walnut": 0.2708423162718038,
+   "fit_residual": 0.07998051381539444,
+   "held_residual": 0.08000169901562515
+  },
+  {
+   "iterations": 200,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 480.9299760577269,
+   "gpu_peak_gib": 0.8221435546875,
+   "stdout": "SIRT algorithm in progress.\nEstimated time until completion : 00:08:21\nAlgorithm will finish at        : 06:52:02",
+   "error": 0.21701470522144467,
+   "error_walnut": 0.178060749310271,
+   "fit_residual": 0.04577627829022609,
+   "held_residual": 0.04583145600124585
+  }
+ ],
+ "relax": null,
+ "warmup_seconds": 5.1947717340663075
+}

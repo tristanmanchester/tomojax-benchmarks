@@ -1,0 +1,22 @@
+{
+ "scan": "k11-52561",
+ "tomopy": "1.15.3",
+ "full": {
+  "tomopy_default": -26.0,
+  "tomopy_default_seconds": 46.353421402629465,
+  "tomopy_wide": -26.0,
+  "tomopy_wide_seconds": 108.04424335574731
+ },
+ "left240": {
+  "tomopy_default": 43.0,
+  "tomopy_default_seconds": 41.81160224508494,
+  "tomopy_wide": 93.5,
+  "tomopy_wide_seconds": 92.21748128999025
+ },
+ "right240": {
+  "tomopy_default": -46.5,
+  "tomopy_default_seconds": 41.488190778996795,
+  "tomopy_wide": -146.5,
+  "tomopy_wide_seconds": 91.8343250178732
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "case": {
+  "library": "leap",
+  "method": "fbp",
+  "mode": "staged",
+  "scan": "k11-52544",
+  "region": "band16",
+  "gpus": 1,
+  "gpu_model": "v100s",
+  "params": [
+   [
+    "shift",
+    0.0
+   ]
+  ],
+  "id": "k11-52544-band16-leap-fbp-staged-shift0.0-1xv100s"
+ },
+ "rep": 1,
+ "order_in_job": 10,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796747581.4174387,
+ "worker_exit_s": 9.59,
+ "node": "node-001",
+ "slurm_job": "job-035",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-013",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:33:11",
+ "gpu_use": [
+  {
+   "uuid": "device-013",
+   "peak_mib": 3224,
+   "time_util_mib": [
+    [
+     1796747581.475,
+     0,
+     0
+    ],
+    [
+     1796747581.977,
+     0,
+     0
+    ],
+    [
+     1796747582.478,
+     0,
+     0
+    ],
+    [
+     1796747582.979,
+     0,
+     4
+    ],
+    [
+     1796747583.48,
+     0,
+     4
+    ],
+    [
+     1796747583.981,
+     0,
+     4
+    ],
+    [
+     1796747584.483,
+     0,
+     4
+    ],
+    [
+     1796747584.984,
+     0,
+     4
+    ],
+    [
+     1796747585.485,
+     0,
+     4
+    ],
+    [
+     1796747585.986,
+     0,
+     4
+    ],
+    [
+     1796747586.487,
+     0,
+     16
+    ],
+    [
+     1796747586.989,
+     12,
+     2042
+    ],
+    [
+     1796747587.49,
+     100,
+     3224
+    ],
+    [
+     1796747587.991,
+     100,
+     3224
+    ],
+    [
+     1796747588.492,
+     100,
+     3224
+    ],
+    [
+     1796747588.993,
+     100,
+     3224
+    ],
+    [
+     1796747589.494,
+     100,
+     3224
+    ],
+    [
+     1796747589.995,
+     100,
+     3224
+    ],
+    [
+     1796747590.496,
+     75,
+     322
+    ]
+   ],
+   "mean_util_pct": 36.2
+  }
+ ],
+ "input": "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 16.16,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-52544-band16-leap-fbp-staged-shift0.0-1xv100s/rep1/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 1.291,
+    "read": 2.993,
+    "correct": 0.496,
+    "recon": 4.211,
+    "write": 0.116
+   },
+   "versions": {
+    "leapct": "0+git63c9544"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: LEAP makeAttenuationRadiographs",
+    "LEAP set_gpus: 1 device(s)"
+   ],
+   "started_at": 1796747582.707561,
+   "durable_at": 1796747590.564621,
+   "band_times": {
+    "read": [
+     2.993
+    ],
+    "correct": [
+     0.496
+    ],
+    "recon": [
+     4.211
+    ],
+    "write": [
+     0.095,
+     0.021
+    ]
+   },
+   "host_peak_gib": 2.29,
+   "finished_at": 1796747590.6076088
+  }
+ ],
+ "split": "none",
+ "total_s": 9.15,
+ "stages": {
+  "startup": 1.291,
+  "read": 2.993,
+  "correct": 0.496,
+  "recon": 4.211,
+  "write": 0.116
+ },
+ "versions": {
+  "leapct": "0+git63c9544"
+ },
+ "host_peak_gib": 2.29
+}

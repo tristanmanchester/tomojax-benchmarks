@@ -1,0 +1,166 @@
+{
+ "case": {
+  "library": "astra",
+  "method": "fbp",
+  "mode": "staged",
+  "scan": "k11-52544",
+  "region": "band16",
+  "gpus": 1,
+  "gpu_model": "blackwell",
+  "params": [],
+  "id": "k11-52544-band16-astra-fbp-staged-1xblackwell"
+ },
+ "rep": 1,
+ "order_in_job": 21,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796747863.0023758,
+ "worker_exit_s": 6.7,
+ "node": "node-004",
+ "slurm_job": "job-034",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-001",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:37:49",
+ "gpu_use": [
+  {
+   "uuid": "device-001",
+   "peak_mib": 1169,
+   "time_util_mib": [
+    [
+     1796747863.102,
+     0,
+     0
+    ],
+    [
+     1796747863.637,
+     0,
+     0
+    ],
+    [
+     1796747864.136,
+     0,
+     0
+    ],
+    [
+     1796747864.636,
+     0,
+     0
+    ],
+    [
+     1796747865.136,
+     0,
+     0
+    ],
+    [
+     1796747865.637,
+     0,
+     0
+    ],
+    [
+     1796747866.137,
+     0,
+     0
+    ],
+    [
+     1796747866.637,
+     0,
+     0
+    ],
+    [
+     1796747867.138,
+     0,
+     1
+    ],
+    [
+     1796747867.644,
+     3,
+     1169
+    ],
+    [
+     1796747868.144,
+     73,
+     677
+    ],
+    [
+     1796747868.644,
+     69,
+     571
+    ],
+    [
+     1796747869.146,
+     0,
+     561
+    ]
+   ],
+   "mean_util_pct": 11.2
+  }
+ ],
+ "input": "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 13.14,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-52544-band16-astra-fbp-staged-1xblackwell/rep1/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 3.307,
+    "read": 0.535,
+    "correct": 0.056,
+    "recon": 1.74,
+    "write": 0.439
+   },
+   "versions": {
+    "astra": "2.5.0"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: shared NumPy"
+   ],
+   "started_at": 1796747866.3092601,
+   "durable_at": 1796747869.0891871,
+   "band_times": {
+    "read": [
+     0.535
+    ],
+    "correct": [
+     0.056
+    ],
+    "recon": [
+     1.74
+    ],
+    "write": [
+     0.425,
+     0.014
+    ]
+   },
+   "host_peak_gib": 2.52,
+   "finished_at": 1796747869.112701
+  }
+ ],
+ "split": "none",
+ "total_s": 6.09,
+ "stages": {
+  "startup": 3.307,
+  "read": 0.535,
+  "correct": 0.056,
+  "recon": 1.74,
+  "write": 0.439
+ },
+ "versions": {
+  "astra": "2.5.0"
+ },
+ "host_peak_gib": 2.52
+}

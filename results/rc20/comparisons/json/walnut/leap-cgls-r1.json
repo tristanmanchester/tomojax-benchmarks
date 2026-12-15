@@ -1,0 +1,29 @@
+{
+ "library": "leap",
+ "version": "git 63c9544",
+ "case": "walnut",
+ "task": "cgls",
+ "host": "node-002",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-030",
+ "cpus": "10",
+ "load_seconds": 0.5622306130826473,
+ "init_seconds": 0.8006545761600137,
+ "baseline_gib": 0.2674560546875,
+ "rows": [
+  {
+   "iterations": 20,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 161.19758784305304,
+   "gpu_peak_gib": 2.0526123046875,
+   "error": 0.0752772174745892,
+   "error_walnut": 0.041376843113518594,
+   "fit_residual": 0.02909674921173652,
+   "held_residual": 0.02930489683416765
+  }
+ ],
+ "relax": null,
+ "warmup_seconds": 8.273985060863197
+}

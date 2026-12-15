@@ -1,0 +1,17 @@
+{
+ "library": "leap",
+ "version": "git 63c9544",
+ "case": "cone128",
+ "task": "check",
+ "host": "node-002",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-006",
+ "cpus": "10",
+ "load_seconds": 0.016021798830479383,
+ "init_seconds": 4.1754577569663525,
+ "baseline_gib": 0.2674560546875,
+ "rows": [],
+ "relax": null,
+ "fp_vs_exact": 0.006556503307009897,
+ "fp_corr": 0.9999613934433664
+}

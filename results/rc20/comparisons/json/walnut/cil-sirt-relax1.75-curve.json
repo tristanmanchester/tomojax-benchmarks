@@ -1,0 +1,66 @@
+{
+ "library": "cil",
+ "version": "26.0.0",
+ "case": "walnut",
+ "task": "sirt",
+ "host": "node-002",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-031",
+ "cpus": "10",
+ "load_seconds": 0.5472763990983367,
+ "init_seconds": 0.777968822978437,
+ "baseline_gib": 0.2674560546875,
+ "rows": [
+  {
+   "iterations": 25,
+   "weight": null,
+   "relax": 1.75,
+   "rep": 0,
+   "seconds": 109.4383884826675,
+   "gpu_peak_gib": 3.3162841796875,
+   "error": 0.29296292184710004,
+   "error_walnut": 0.23899093222166992,
+   "fit_residual": 0.06706887481917354,
+   "held_residual": 0.0671222836419218
+  },
+  {
+   "iterations": 50,
+   "weight": null,
+   "relax": 1.75,
+   "rep": 0,
+   "seconds": 204.12033531814814,
+   "gpu_peak_gib": 3.3162841796875,
+   "error": 0.19100351777424637,
+   "error_walnut": 0.15554957147509607,
+   "fit_residual": 0.038891293131706445,
+   "held_residual": 0.03901153434681958
+  },
+  {
+   "iterations": 100,
+   "weight": null,
+   "relax": 1.75,
+   "rep": 0,
+   "seconds": 391.22919938806444,
+   "gpu_peak_gib": 3.3162841796875,
+   "error": 0.11833260147382425,
+   "error_walnut": 0.0972987220637483,
+   "fit_residual": 0.02763033802681901,
+   "held_residual": 0.027853103958768416
+  },
+  {
+   "iterations": 200,
+   "weight": null,
+   "relax": 1.75,
+   "rep": 0,
+   "seconds": 768.8819825430401,
+   "gpu_peak_gib": 3.3162841796875,
+   "error": 0.07147300429144358,
+   "error_walnut": 0.0540558141114521,
+   "fit_residual": 0.02425666964259475,
+   "held_residual": 0.024585757370251763
+  }
+ ],
+ "relax": 1.75,
+ "backend": "astra",
+ "warmup_seconds": 19.953484465833753
+}

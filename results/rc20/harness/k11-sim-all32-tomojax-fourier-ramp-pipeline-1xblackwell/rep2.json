@@ -1,0 +1,271 @@
+{
+ "case": {
+  "library": "tomojax",
+  "method": "fourier-ramp",
+  "mode": "pipeline",
+  "scan": "k11-sim",
+  "region": "all32",
+  "gpus": 1,
+  "gpu_model": "blackwell",
+  "params": [],
+  "id": "k11-sim-all32-tomojax-fourier-ramp-pipeline-1xblackwell"
+ },
+ "rep": 2,
+ "order_in_job": 71,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796761237.640578,
+ "worker_exit_s": 14.72,
+ "node": "node-006",
+ "slurm_job": "job-038",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-021",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-08 20:20:52",
+ "gpu_use": [
+  {
+   "uuid": "device-021",
+   "peak_mib": 6005,
+   "time_util_mib": [
+    [
+     1796761237.73,
+     0,
+     0
+    ],
+    [
+     1796761238.288,
+     0,
+     0
+    ],
+    [
+     1796761238.788,
+     0,
+     0
+    ],
+    [
+     1796761239.288,
+     0,
+     0
+    ],
+    [
+     1796761239.789,
+     0,
+     0
+    ],
+    [
+     1796761240.289,
+     0,
+     0
+    ],
+    [
+     1796761240.79,
+     0,
+     0
+    ],
+    [
+     1796761241.29,
+     0,
+     0
+    ],
+    [
+     1796761241.79,
+     0,
+     0
+    ],
+    [
+     1796761242.291,
+     0,
+     0
+    ],
+    [
+     1796761242.791,
+     0,
+     0
+    ],
+    [
+     1796761243.292,
+     0,
+     0
+    ],
+    [
+     1796761243.792,
+     0,
+     0
+    ],
+    [
+     1796761244.292,
+     0,
+     0
+    ],
+    [
+     1796761244.793,
+     0,
+     0
+    ],
+    [
+     1796761245.293,
+     0,
+     559
+    ],
+    [
+     1796761245.794,
+     0,
+     559
+    ],
+    [
+     1796761246.294,
+     0,
+     559
+    ],
+    [
+     1796761246.794,
+     0,
+     569
+    ],
+    [
+     1796761247.295,
+     0,
+     569
+    ],
+    [
+     1796761247.796,
+     0,
+     569
+    ],
+    [
+     1796761248.296,
+     0,
+     569
+    ],
+    [
+     1796761248.796,
+     0,
+     573
+    ],
+    [
+     1796761249.297,
+     0,
+     1003
+    ],
+    [
+     1796761249.797,
+     1,
+     2985
+    ],
+    [
+     1796761250.298,
+     8,
+     4125
+    ],
+    [
+     1796761250.798,
+     10,
+     5377
+    ],
+    [
+     1796761251.298,
+     17,
+     6005
+    ],
+    [
+     1796761251.799,
+     1,
+     6005
+    ]
+   ],
+   "mean_util_pct": 1.3
+  }
+ ],
+ "input": "$W/agents/remeasure/sim/k11-sim.nxs",
+ "input_warmup": {
+  "seconds": 0.45,
+  "files": [
+   "$W/agents/remeasure/sim/k11-sim.nxs",
+   "$W/agents/remeasure/sim/k11-sim/k11-sim-imaging.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-sim-all32-tomojax-fourier-ramp-pipeline-1xblackwell/rep2/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 6.251,
+    "open_scan": 1.543,
+    "flush": 0.043,
+    "pipeline": 7.691
+   },
+   "versions": {
+    "tomojax": "1.0.0rc20",
+    "commit": "",
+    "jax": "0.12.1"
+   },
+   "notes": [
+    "The pipeline includes the scan open, slab writes and final flush."
+   ],
+   "started_at": 1796761243.891495,
+   "durable_at": 1796761251.721523,
+   "output_shape": [
+    32,
+    2560,
+    2560
+   ],
+   "backend": "cupy",
+   "placement": {
+    "devices": [
+     "gpu:0"
+    ],
+    "strategy": "slabbed",
+    "retries": {}
+   },
+   "config": {
+    "exterior": "cylinder"
+   },
+   "truncation": {
+    "edge_ratio": 6.0174267137535095e-06,
+    "outside_fraction": 7.47960985231873e-06,
+    "interior_shift": -1.3817236149479155e-09,
+    "radius": 2074.6166123589715,
+    "field_of_view_radius": 689.6433876410287
+   },
+   "corrections": [
+    "flat_dark",
+    "log"
+   ],
+   "band_times": {
+    "open_scan": [
+     1.543
+    ],
+    "flush": [
+     0.043
+    ],
+    "pipeline": [
+     7.691
+    ]
+   },
+   "host_peak_gib": 2.91,
+   "finished_at": 1796761251.8773181
+  }
+ ],
+ "split": "none",
+ "total_s": 14.08,
+ "stages": {
+  "startup": 6.251,
+  "open_scan": 1.543,
+  "flush": 0.043,
+  "pipeline": 7.691
+ },
+ "versions": {
+  "tomojax": "1.0.0rc20",
+  "commit": "",
+  "jax": "0.12.1"
+ },
+ "host_peak_gib": 2.91
+}

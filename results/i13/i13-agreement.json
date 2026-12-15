@@ -1,0 +1,24 @@
+{
+  "window": [
+    0.0005281239282339811,
+    0.0038559408858418465
+  ],
+  "mask_pixels": 877893,
+  "results": {
+    "Savu \u00b7 ASTRA FBP": {
+      "relative_l2": 0.0,
+      "rmse": 0.0,
+      "correlation": 1.0
+    },
+    "TomoJAX \u00b7 FBP": {
+      "relative_l2": 0.04261963229218658,
+      "rmse": 9.84681590608892e-05,
+      "correlation": 0.9862685428649345
+    },
+    "TomoJAX \u00b7 Fourier": {
+      "relative_l2": 0.07596368515209796,
+      "rmse": 0.00017550607150075743,
+      "correlation": 0.9564926023898641
+    }
+  }
+}

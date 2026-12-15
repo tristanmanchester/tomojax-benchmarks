@@ -1,0 +1,77 @@
+[
+ {
+  "block": 1,
+  "job": "job-001",
+  "run": "joint-default",
+  "rep": 0,
+  "seconds": 302.6310088536702,
+  "tomopy": "1.15.3",
+  "ncore": "20",
+  "settings": {}
+ },
+ {
+  "block": 1,
+  "job": "job-001",
+  "run": "joint-demo",
+  "rep": 0,
+  "seconds": 3169.3492061500438,
+  "tomopy": "1.15.3",
+  "ncore": "20",
+  "settings": {
+   "iters": 100,
+   "upsample_factor": 100,
+   "rin": 0.8,
+   "rout": 0.95
+  }
+ },
+ {
+  "block": 1,
+  "job": "job-001",
+  "run": "seq-default",
+  "rep": 0,
+  "seconds": 305.04986731288955,
+  "tomopy": "1.15.3",
+  "ncore": "20",
+  "settings": {}
+ },
+ {
+  "block": 2,
+  "job": "job-001",
+  "run": "joint-default",
+  "rep": 0,
+  "seconds": 302.2779044760391,
+  "tomopy": "1.15.3",
+  "ncore": "20",
+  "settings": {}
+ },
+ {
+  "block": 2,
+  "job": "job-001",
+  "run": "seq-default",
+  "rep": 0,
+  "seconds": 304.82116249622777,
+  "tomopy": "1.15.3",
+  "ncore": "20",
+  "settings": {}
+ },
+ {
+  "block": 3,
+  "job": "job-001",
+  "run": "joint-default",
+  "rep": 0,
+  "seconds": 301.42219220194966,
+  "tomopy": "1.15.3",
+  "ncore": "20",
+  "settings": {}
+ },
+ {
+  "block": 3,
+  "job": "job-001",
+  "run": "seq-default",
+  "rep": 0,
+  "seconds": 304.4083382706158,
+  "tomopy": "1.15.3",
+  "ncore": "20",
+  "settings": {}
+ }
+]

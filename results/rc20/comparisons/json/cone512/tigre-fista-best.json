@@ -1,0 +1,28 @@
+{
+ "library": "tigre",
+ "version": "3.3.1",
+ "case": "cone512",
+ "task": "fista",
+ "host": "node-001",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-009",
+ "cpus": "10",
+ "load_seconds": 0.20272393710911274,
+ "init_seconds": 1.2624833909794688,
+ "baseline_gib": 0.2674560546875,
+ "rows": [
+  {
+   "iterations": 100,
+   "weight": 0.01,
+   "relax": null,
+   "rep": 0,
+   "seconds": 765.6369999819435,
+   "gpu_peak_gib": 2.8162841796875,
+   "stdout": "to calculate Lipschitz const\nerror for val is:inf\nerror for val is:15.034476\nerror for val is:8.256721\nerror for val is:7.0272293\nerror for val is:6.359654\nerror for val is:5.7527776\nerror for val is:5.11178\nerror for val is:4.458817\nerror for val is:3.8415778\nerror for val is:3.2957706\nFISTA: estimated hyper (Lipschitz constant) = 5.457e+05 (2 x sigma_max(A)^2 via svd_power_method)\nFISTA algorithm in progress.\nEstimated time until completion : 00:08:01\nAlgorithm will finish at        : 05:22:27",
+   "error": 0.17892482306840088,
+   "error_fov": 0.17835641643871175
+  }
+ ],
+ "relax": null,
+ "warmup_seconds": 284.92930730525404
+}

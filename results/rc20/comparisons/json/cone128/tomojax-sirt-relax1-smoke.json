@@ -1,0 +1,47 @@
+{
+ "library": "tomojax",
+ "version": "1.0.0rc20",
+ "case": "cone128",
+ "task": "sirt",
+ "host": "node-002",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-006",
+ "cpus": "10",
+ "load_seconds": 0.015023334883153439,
+ "init_seconds": 0.6425235671922565,
+ "baseline_gib": 0.2674560546875,
+ "rows": [
+  {
+   "iterations": 2,
+   "weight": null,
+   "relax": 1.0,
+   "rep": 0,
+   "seconds": 0.10022692801430821,
+   "gpu_peak_gib": 0.3963623046875,
+   "effective_iterations": 2.0,
+   "termination": "iteration_limit",
+   "early_stop": false,
+   "acceleration": false,
+   "placement": "{'devices': ('gpu:0',), 'strategy': 'resident', 'retries': {}}",
+   "error": 0.5021801395599794,
+   "error_fov": 0.44977797316725204
+  },
+  {
+   "iterations": 20,
+   "weight": null,
+   "relax": 1.0,
+   "rep": 0,
+   "seconds": 0.1784237278625369,
+   "gpu_peak_gib": 0.3963623046875,
+   "effective_iterations": 20.0,
+   "termination": "iteration_limit",
+   "early_stop": false,
+   "acceleration": false,
+   "placement": "{'devices': ('gpu:0',), 'strategy': 'resident', 'retries': {}}",
+   "error": 0.145604265484289,
+   "error_fov": 0.14264510193723692
+  }
+ ],
+ "relax": 1.0,
+ "warmup_seconds": 2.7686773659661412
+}

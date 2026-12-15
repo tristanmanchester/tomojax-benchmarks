@@ -1,0 +1,41 @@
+tomojax lamino512 check
+astra lamino512 check
+tomojax lamino512 adjoint
+astra lamino512 adjoint
+tomojax lamino512 fdk --repeats 3 --tag r1
+tomojax lamino512 fdk --repeats 3 --tag r2
+tomojax lamino512 fdk --repeats 3 --tag r3
+tomojax lamino512 cgls --budgets 20 --repeats 1 --tag r1
+astra lamino512 cgls --budgets 20 --repeats 1 --tag r1
+tomojax lamino512 cgls --budgets 20 --repeats 1 --tag r2
+astra lamino512 cgls --budgets 20 --repeats 1 --tag r2
+tomojax lamino512 cgls --budgets 20 --repeats 1 --tag r3
+astra lamino512 cgls --budgets 20 --repeats 1 --tag r3
+tomojax lamino512 sirt --budgets 50 --repeats 1 --tag r1
+astra lamino512 sirt --budgets 50 --repeats 1 --relax 1.75 --tag r1
+astra lamino512 sirt --budgets 50 --repeats 1 --tag r1
+tomojax lamino512 sirt --budgets 50 --repeats 1 --tag r2
+astra lamino512 sirt --budgets 50 --repeats 1 --relax 1.75 --tag r2
+astra lamino512 sirt --budgets 50 --repeats 1 --tag r2
+tomojax lamino512 sirt --budgets 50 --repeats 1 --tag r3
+astra lamino512 sirt --budgets 50 --repeats 1 --relax 1.75 --tag r3
+astra lamino512 sirt --budgets 50 --repeats 1 --tag r3
+tomojax lamino512 cgls --budgets 5,10,20,40,80,160 --repeats 1 --tag curve
+astra lamino512 cgls --budgets 5,10,20,40,80,160 --repeats 1 --tag curve
+tomojax lamino512 sirt --budgets 25,50,100,200,400 --repeats 1 --tag curve
+astra lamino512 sirt --budgets 25,50,100,200,400 --repeats 1 --relax 1.75 --tag curve
+astra lamino512 sirt --budgets 25,50,100,200,400 --repeats 1 --tag curve
+tomojax lamino512 default --repeats 1 --methods cgls,sirt
+tomojax lamino1024 check
+astra lamino1024 check
+tomojax lamino1024 fdk --repeats 3 --tag r1
+tomojax lamino1024 fdk --repeats 3 --tag r2
+tomojax lamino1024 fdk --repeats 3 --tag r3
+tomojax lamino1024 cgls --budgets 20 --repeats 1 --tag r1
+astra lamino1024 cgls --budgets 20 --repeats 1 --tag r1
+tomojax lamino1024 cgls --budgets 20 --repeats 1 --tag r2
+astra lamino1024 cgls --budgets 20 --repeats 1 --tag r2
+tomojax lamino1024 cgls --budgets 20 --repeats 1 --tag r3
+astra lamino1024 cgls --budgets 20 --repeats 1 --tag r3
+tomojax lamino1024 sirt --budgets 50 --repeats 1 --tag r1
+astra lamino1024 sirt --budgets 50 --repeats 1 --relax 1.75 --tag r1

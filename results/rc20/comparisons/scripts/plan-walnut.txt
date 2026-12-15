@@ -1,0 +1,59 @@
+tomojax walnut check
+astra walnut check
+tigre walnut check
+leap walnut check
+cil walnut check
+tomojax walnut adjoint
+astra walnut adjoint
+tigre walnut adjoint
+leap walnut adjoint
+cil walnut adjoint
+tomojax walnut fdk --repeats 3 --tag r1
+astra walnut fdk --repeats 3 --tag r1
+leap walnut fdk --repeats 3 --tag r1
+tomojax walnut fdk --repeats 3 --tag r2
+astra walnut fdk --repeats 3 --tag r2
+leap walnut fdk --repeats 3 --tag r2
+tomojax walnut fdk --repeats 3 --tag r3
+astra walnut fdk --repeats 3 --tag r3
+leap walnut fdk --repeats 3 --tag r3
+tomojax walnut cgls --budgets 20 --repeats 1 --tag r1
+astra walnut cgls --budgets 20 --repeats 1 --tag r1
+tigre walnut cgls --budgets 20 --repeats 1 --tag r1
+leap walnut cgls --budgets 20 --repeats 1 --tag r1
+cil walnut cgls --budgets 20 --repeats 1 --tag r1
+tomojax walnut cgls --budgets 20 --repeats 1 --tag r2
+astra walnut cgls --budgets 20 --repeats 1 --tag r2
+tigre walnut cgls --budgets 20 --repeats 1 --tag r2
+leap walnut cgls --budgets 20 --repeats 1 --tag r2
+cil walnut cgls --budgets 20 --repeats 1 --tag r2
+tomojax walnut cgls --budgets 20 --repeats 1 --tag r3
+astra walnut cgls --budgets 20 --repeats 1 --tag r3
+tigre walnut cgls --budgets 20 --repeats 1 --tag r3
+leap walnut cgls --budgets 20 --repeats 1 --tag r3
+cil walnut cgls --budgets 20 --repeats 1 --tag r3
+tomojax walnut sirt --budgets 50 --repeats 1 --tag r1
+astra walnut sirt --budgets 50 --repeats 1 --relax 1.75 --tag r1
+astra walnut sirt --budgets 50 --repeats 1 --tag r1
+tigre walnut sirt --budgets 50 --repeats 1 --relax 1.75 --tag r1
+tigre walnut sirt --budgets 50 --repeats 1 --tag r1
+leap walnut sirt --budgets 50 --repeats 1 --tag r1
+cil walnut sirt --budgets 50 --repeats 1 --relax 1.75 --tag r1
+cil walnut sirt --budgets 50 --repeats 1 --tag r1
+tomojax walnut sirt --budgets 50 --repeats 1 --tag r2
+astra walnut sirt --budgets 50 --repeats 1 --relax 1.75 --tag r2
+astra walnut sirt --budgets 50 --repeats 1 --tag r2
+tigre walnut sirt --budgets 50 --repeats 1 --relax 1.75 --tag r2
+tigre walnut sirt --budgets 50 --repeats 1 --tag r2
+leap walnut sirt --budgets 50 --repeats 1 --tag r2
+cil walnut sirt --budgets 50 --repeats 1 --relax 1.75 --tag r2
+cil walnut sirt --budgets 50 --repeats 1 --tag r2
+tomojax walnut sirt --budgets 50 --repeats 1 --tag r3
+astra walnut sirt --budgets 50 --repeats 1 --relax 1.75 --tag r3
+astra walnut sirt --budgets 50 --repeats 1 --tag r3
+tigre walnut sirt --budgets 50 --repeats 1 --relax 1.75 --tag r3
+tigre walnut sirt --budgets 50 --repeats 1 --tag r3
+leap walnut sirt --budgets 50 --repeats 1 --tag r3
+cil walnut sirt --budgets 50 --repeats 1 --relax 1.75 --tag r3
+cil walnut sirt --budgets 50 --repeats 1 --tag r3
+tomojax walnut default --repeats 1 --methods cgls,sirt

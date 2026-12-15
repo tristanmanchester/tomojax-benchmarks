@@ -1,0 +1,312 @@
+{
+ "job": "job-042",
+ "node": "node-003",
+ "steps": [
+  {
+   "start": "07:51:31",
+   "command": "py i13_centre_full.py $W/agents/comparisons/i13-full $W/agents/remeasure/comparisons/results/centre/i13-full-height.json",
+   "end": "07:59:10",
+   "exit": 0
+  },
+  {
+   "start": "07:59:10",
+   "command": "py centre.py stress-tomojax",
+   "end": "07:59:27",
+   "exit": 0
+  },
+  {
+   "start": "07:59:27",
+   "command": "py centre.py stress-algotom",
+   "end": "08:00:22",
+   "exit": 0
+  },
+  {
+   "start": "08:00:22",
+   "command": "tomopy centre.py stress-tomopy",
+   "end": "08:03:30",
+   "exit": 0
+  },
+  {
+   "start": "08:03:30",
+   "command": "py centre.py stress-tomojax --variant=clean",
+   "end": "08:03:43",
+   "exit": 0
+  },
+  {
+   "start": "08:03:43",
+   "command": "py centre.py stress-algotom --variant=clean",
+   "end": "08:04:38",
+   "exit": 0
+  },
+  {
+   "start": "08:04:38",
+   "command": "tomopy centre.py stress-tomopy --variant=clean",
+   "end": "08:07:39",
+   "exit": 0
+  },
+  {
+   "start": "08:07:39",
+   "command": "py centre.py diad-run k11-52544",
+   "end": "08:10:00",
+   "exit": 0
+  },
+  {
+   "start": "08:10:00",
+   "command": "tomopy centre.py diad-tomopy k11-52544",
+   "end": "08:17:18",
+   "exit": 0
+  },
+  {
+   "start": "08:17:18",
+   "command": "py centre.py diad-run k11-52548",
+   "end": "08:19:38",
+   "exit": 0
+  },
+  {
+   "start": "08:19:38",
+   "command": "tomopy centre.py diad-tomopy k11-52548",
+   "end": "08:26:55",
+   "exit": 0
+  },
+  {
+   "start": "08:26:55",
+   "command": "py centre.py diad-run k11-52549",
+   "end": "08:29:16",
+   "exit": 0
+  },
+  {
+   "start": "08:29:16",
+   "command": "tomopy centre.py diad-tomopy k11-52549",
+   "end": "08:36:32",
+   "exit": 0
+  },
+  {
+   "start": "08:36:32",
+   "command": "py centre.py diad-run k11-52551",
+   "end": "08:38:52",
+   "exit": 0
+  },
+  {
+   "start": "08:38:52",
+   "command": "tomopy centre.py diad-tomopy k11-52551",
+   "end": "08:46:14",
+   "exit": 0
+  },
+  {
+   "start": "08:46:14",
+   "command": "py centre.py diad-run k11-52553",
+   "end": "08:48:34",
+   "exit": 0
+  },
+  {
+   "start": "08:48:34",
+   "command": "tomopy centre.py diad-tomopy k11-52553",
+   "end": "08:55:56",
+   "exit": 0
+  },
+  {
+   "start": "08:55:56",
+   "command": "py centre.py diad-run k11-52555",
+   "end": "08:57:46",
+   "exit": 0
+  },
+  {
+   "start": "08:57:46",
+   "command": "tomopy centre.py diad-tomopy k11-52555",
+   "end": "09:03:57",
+   "exit": 0
+  },
+  {
+   "start": "09:03:57",
+   "command": "py centre.py diad-run k11-52557",
+   "end": "09:06:18",
+   "exit": 0
+  },
+  {
+   "start": "09:06:18",
+   "command": "tomopy centre.py diad-tomopy k11-52557",
+   "end": "09:13:43",
+   "exit": 0
+  },
+  {
+   "start": "09:13:43",
+   "command": "py centre.py diad-run k11-52559",
+   "end": "09:16:03",
+   "exit": 0
+  },
+  {
+   "start": "09:16:03",
+   "command": "tomopy centre.py diad-tomopy k11-52559",
+   "end": "09:23:34",
+   "exit": 0
+  },
+  {
+   "start": "09:23:34",
+   "command": "py centre.py diad-run k11-52561",
+   "end": "09:25:55",
+   "exit": 0
+  },
+  {
+   "start": "09:25:55",
+   "command": "tomopy centre.py diad-tomopy k11-52561",
+   "end": "09:33:21",
+   "exit": 0
+  },
+  {
+   "start": "09:33:21",
+   "command": "py centre.py diad-run k11-52563",
+   "end": "09:35:41",
+   "exit": 0
+  },
+  {
+   "start": "09:35:41",
+   "command": "tomopy centre.py diad-tomopy k11-52563",
+   "end": "09:43:06",
+   "exit": 0
+  },
+  {
+   "start": "09:43:06",
+   "command": "py centre.py diad-run k11-52567",
+   "end": "09:45:26",
+   "exit": 0
+  },
+  {
+   "start": "09:45:26",
+   "command": "tomopy centre.py diad-tomopy k11-52567",
+   "end": "09:52:56",
+   "exit": 0
+  },
+  {
+   "start": "09:52:56",
+   "command": "py centre.py diad-run k11-52595",
+   "end": "09:55:16",
+   "exit": 0
+  },
+  {
+   "start": "09:55:16",
+   "command": "tomopy centre.py diad-tomopy k11-52595",
+   "end": "10:02:44",
+   "exit": 0
+  },
+  {
+   "start": "10:02:44",
+   "command": "py centre.py diad-run k11-52605",
+   "end": "10:05:05",
+   "exit": 0
+  },
+  {
+   "start": "10:05:05",
+   "command": "tomopy centre.py diad-tomopy k11-52605",
+   "end": "10:12:20",
+   "exit": 0
+  },
+  {
+   "start": "10:12:20",
+   "command": "py centre.py diad-run k11-52607",
+   "end": "10:14:41",
+   "exit": 0
+  },
+  {
+   "start": "10:14:41",
+   "command": "tomopy centre.py diad-tomopy k11-52607",
+   "end": "10:21:58",
+   "exit": 0
+  },
+  {
+   "start": "10:21:58",
+   "command": "py centre.py diad-run k11-52609",
+   "end": "10:24:18",
+   "exit": 0
+  },
+  {
+   "start": "10:24:18",
+   "command": "tomopy centre.py diad-tomopy k11-52609",
+   "end": "10:31:37",
+   "exit": 0
+  },
+  {
+   "start": "10:31:37",
+   "command": "py centre.py diad-run k11-52611",
+   "end": "10:33:57",
+   "exit": 0
+  },
+  {
+   "start": "10:33:57",
+   "command": "tomopy centre.py diad-tomopy k11-52611",
+   "end": "10:41:11",
+   "exit": 0
+  },
+  {
+   "start": "10:41:11",
+   "command": "py centre.py diad-run k11-52613",
+   "end": "10:43:32",
+   "exit": 0
+  },
+  {
+   "start": "10:43:32",
+   "command": "tomopy centre.py diad-tomopy k11-52613",
+   "end": "10:50:46",
+   "exit": 0
+  },
+  {
+   "start": "10:50:46",
+   "command": "py centre.py diad-run k11-52615",
+   "end": "10:53:06",
+   "exit": 0
+  },
+  {
+   "start": "10:53:06",
+   "command": "tomopy centre.py diad-tomopy k11-52615",
+   "end": "11:00:25",
+   "exit": 0
+  },
+  {
+   "start": "11:00:25",
+   "command": "py centre.py diad-run k11-52617",
+   "end": "11:02:45",
+   "exit": 0
+  },
+  {
+   "start": "11:02:45",
+   "command": "tomopy centre.py diad-tomopy k11-52617",
+   "end": "11:10:08",
+   "exit": 0
+  },
+  {
+   "start": "11:10:08",
+   "command": "py centre.py diad-run k11-52619",
+   "end": "11:12:31",
+   "exit": 0
+  },
+  {
+   "start": "11:12:31",
+   "command": "tomopy centre.py diad-tomopy k11-52619",
+   "end": "11:20:52",
+   "exit": 0
+  },
+  {
+   "start": "11:20:52",
+   "command": "py centre.py diad-run k11-52621",
+   "end": "11:23:34",
+   "exit": 0
+  },
+  {
+   "start": "11:23:34",
+   "command": "tomopy centre.py diad-tomopy k11-52621",
+   "end": "11:32:00",
+   "exit": 0
+  },
+  {
+   "start": "11:32:00",
+   "command": "py centre.py diad-run k11-52625",
+   "end": "11:34:40",
+   "exit": 0
+  },
+  {
+   "start": "11:34:40",
+   "command": "tomopy centre.py diad-tomopy k11-52625",
+   "end": "11:43:05",
+   "exit": 0
+  }
+ ]
+}

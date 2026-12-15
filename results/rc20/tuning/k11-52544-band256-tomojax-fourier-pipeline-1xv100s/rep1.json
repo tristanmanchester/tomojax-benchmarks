@@ -1,0 +1,271 @@
+{
+ "case": {
+  "library": "tomojax",
+  "method": "fourier",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "band256",
+  "gpus": 1,
+  "gpu_model": "v100s",
+  "params": [],
+  "id": "k11-52544-band256-tomojax-fourier-pipeline-1xv100s"
+ },
+ "rep": 1,
+ "order_in_job": 13,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796800334.2979376,
+ "worker_exit_s": 14.61,
+ "node": "node-005",
+ "slurm_job": "job-043",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-002",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-09 07:12:28",
+ "gpu_use": [
+  {
+   "uuid": "device-002",
+   "peak_mib": 5872,
+   "time_util_mib": [
+    [
+     1796800334.354,
+     0,
+     0
+    ],
+    [
+     1796800334.855,
+     0,
+     0
+    ],
+    [
+     1796800335.358,
+     0,
+     0
+    ],
+    [
+     1796800335.863,
+     0,
+     0
+    ],
+    [
+     1796800336.367,
+     0,
+     0
+    ],
+    [
+     1796800336.875,
+     0,
+     16
+    ],
+    [
+     1796800337.376,
+     0,
+     312
+    ],
+    [
+     1796800337.877,
+     0,
+     312
+    ],
+    [
+     1796800338.378,
+     0,
+     314
+    ],
+    [
+     1796800338.879,
+     0,
+     316
+    ],
+    [
+     1796800339.38,
+     1,
+     1094
+    ],
+    [
+     1796800339.881,
+     0,
+     2342
+    ],
+    [
+     1796800340.383,
+     2,
+     2344
+    ],
+    [
+     1796800340.886,
+     7,
+     5246
+    ],
+    [
+     1796800341.388,
+     5,
+     5246
+    ],
+    [
+     1796800341.891,
+     6,
+     5246
+    ],
+    [
+     1796800342.392,
+     65,
+     5872
+    ],
+    [
+     1796800342.893,
+     57,
+     5872
+    ],
+    [
+     1796800343.394,
+     51,
+     5872
+    ],
+    [
+     1796800343.895,
+     49,
+     5872
+    ],
+    [
+     1796800344.396,
+     64,
+     5872
+    ],
+    [
+     1796800344.897,
+     69,
+     5872
+    ],
+    [
+     1796800345.398,
+     58,
+     5872
+    ],
+    [
+     1796800345.899,
+     66,
+     5872
+    ],
+    [
+     1796800346.4,
+     68,
+     5872
+    ],
+    [
+     1796800346.901,
+     0,
+     5872
+    ],
+    [
+     1796800347.402,
+     1,
+     5872
+    ],
+    [
+     1796800347.903,
+     0,
+     5872
+    ],
+    [
+     1796800348.404,
+     0,
+     5872
+    ]
+   ],
+   "mean_util_pct": 19.6
+  }
+ ],
+ "input": "$NEXUS/k11-52544.nxs",
+ "input_warmup": {
+  "seconds": 16.44,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$NEXUS/k11-52544/k11-52544-imaging.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/tuning/runs/k11-52544-band256-tomojax-fourier-pipeline-1xv100s/rep1/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 2.011,
+    "open_scan": 1.423,
+    "flush": 0.053,
+    "pipeline": 11.33
+   },
+   "versions": {
+    "tomojax": "1.0.0rc20",
+    "commit": "",
+    "jax": "0.12.1"
+   },
+   "notes": [
+    "The pipeline includes the scan open, slab writes and final flush."
+   ],
+   "started_at": 1796800336.3087857,
+   "durable_at": 1796800347.6791325,
+   "output_shape": [
+    256,
+    2560,
+    2560
+   ],
+   "backend": "cupy",
+   "placement": {
+    "devices": [
+     "gpu:0"
+    ],
+    "strategy": "slabbed",
+    "retries": {}
+   },
+   "config": {
+    "exterior": "cylinder"
+   },
+   "truncation": {
+    "edge_ratio": 0.550693894095518,
+    "outside_fraction": 0.4455835474656336,
+    "interior_shift": -0.00010100267010461754,
+    "radius": 2074.6166123589715,
+    "field_of_view_radius": 689.6433876410287
+   },
+   "corrections": [
+    "flat_dark",
+    "log"
+   ],
+   "band_times": {
+    "open_scan": [
+     1.423
+    ],
+    "flush": [
+     0.053
+    ],
+    "pipeline": [
+     11.33
+    ]
+   },
+   "host_peak_gib": 11.45,
+   "finished_at": 1796800348.4350693
+  }
+ ],
+ "split": "none",
+ "total_s": 13.38,
+ "stages": {
+  "startup": 2.011,
+  "open_scan": 1.423,
+  "flush": 0.053,
+  "pipeline": 11.33
+ },
+ "versions": {
+  "tomojax": "1.0.0rc20",
+  "commit": "",
+  "jax": "0.12.1"
+ },
+ "host_peak_gib": 11.45
+}

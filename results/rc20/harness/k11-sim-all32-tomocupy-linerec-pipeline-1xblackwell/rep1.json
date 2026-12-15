@@ -1,0 +1,225 @@
+{
+ "case": {
+  "library": "tomocupy",
+  "method": "linerec",
+  "mode": "pipeline",
+  "scan": "k11-sim",
+  "region": "all32",
+  "gpus": 1,
+  "gpu_model": "blackwell",
+  "params": [],
+  "id": "k11-sim-all32-tomocupy-linerec-pipeline-1xblackwell"
+ },
+ "rep": 1,
+ "order_in_job": 43,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796748330.6291032,
+ "worker_exit_s": 13.3,
+ "node": "node-004",
+ "slurm_job": "job-034",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-001",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:45:43",
+ "gpu_use": [
+  {
+   "uuid": "device-001",
+   "peak_mib": 14875,
+   "time_util_mib": [
+    [
+     1796748330.754,
+     0,
+     0
+    ],
+    [
+     1796748331.361,
+     0,
+     1
+    ],
+    [
+     1796748331.875,
+     0,
+     561
+    ],
+    [
+     1796748332.375,
+     0,
+     8073
+    ],
+    [
+     1796748332.876,
+     0,
+     8073
+    ],
+    [
+     1796748333.376,
+     0,
+     8139
+    ],
+    [
+     1796748333.876,
+     0,
+     8139
+    ],
+    [
+     1796748334.376,
+     0,
+     8147
+    ],
+    [
+     1796748334.877,
+     0,
+     8147
+    ],
+    [
+     1796748335.377,
+     0,
+     8147
+    ],
+    [
+     1796748335.877,
+     0,
+     8147
+    ],
+    [
+     1796748336.377,
+     0,
+     8147
+    ],
+    [
+     1796748336.878,
+     0,
+     8147
+    ],
+    [
+     1796748337.378,
+     37,
+     8147
+    ],
+    [
+     1796748337.878,
+     37,
+     8147
+    ],
+    [
+     1796748338.378,
+     0,
+     10649
+    ],
+    [
+     1796748338.879,
+     0,
+     13591
+    ],
+    [
+     1796748339.379,
+     2,
+     14875
+    ],
+    [
+     1796748339.879,
+     2,
+     14875
+    ],
+    [
+     1796748340.379,
+     0,
+     14875
+    ],
+    [
+     1796748340.879,
+     100,
+     14875
+    ],
+    [
+     1796748341.38,
+     100,
+     14875
+    ],
+    [
+     1796748341.88,
+     100,
+     14875
+    ],
+    [
+     1796748342.38,
+     100,
+     14875
+    ],
+    [
+     1796748342.88,
+     100,
+     7373
+    ],
+    [
+     1796748343.381,
+     15,
+     0
+    ]
+   ],
+   "mean_util_pct": 22.8
+  }
+ ],
+ "input": "$W/agents/remeasure/harness/inputs/k11-sim_rowbands.h5",
+ "input_warmup": {
+  "seconds": 0.08,
+  "files": [
+   "$W/agents/remeasure/sim/k11-sim.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-sim_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-sim-all32-tomocupy-linerec-pipeline-1xblackwell/rep1/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 0.155,
+    "pipeline": 12.511,
+    "sync": 0.075
+   },
+   "versions": {
+    "tomocupy": "1.1.0"
+   },
+   "notes": [],
+   "started_at": 1796748330.7835646,
+   "nsino_per_chunk": 8,
+   "command": "$W/agents/remeasure/envs/tomocupy/bin/tomocupy recon --file-name $W/agents/remeasure/harness/inputs/k11-sim_rowbands.h5 --reconstruction-type full --reconstruction-algorithm linerec --rotation-axis 1277.1174 --fbp-filter ramp --start-row 0 --end-row 32 --save-format h5 --out-path-name $W/agents/remeasure/harness/volumes/k11-sim-all32-tomocupy-linerec-pipeline-1xblackwell/w0/rec --logs-home $W/agents/remeasure/harness/runs/k11-sim-all32-tomocupy-linerec-pipeline-1xblackwell/rep1/w0",
+   "durable_at": 1796748343.3708477,
+   "output_shape": [
+    32,
+    2560,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     12.511
+    ],
+    "sync": [
+     0.075
+    ]
+   },
+   "host_peak_gib": 5.07,
+   "finished_at": 1796748343.4111986
+  }
+ ],
+ "split": "none",
+ "total_s": 12.74,
+ "stages": {
+  "startup": 0.155,
+  "pipeline": 12.511,
+  "sync": 0.075
+ },
+ "versions": {
+  "tomocupy": "1.1.0"
+ },
+ "host_peak_gib": 5.07
+}

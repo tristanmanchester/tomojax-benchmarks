@@ -1,0 +1,52 @@
+{
+ "library": "tomojax",
+ "version": "1.0.0rc20",
+ "case": "cone512",
+ "task": "fdk",
+ "host": "node-002",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-007",
+ "cpus": "10",
+ "load_seconds": 0.23181654792279005,
+ "init_seconds": 0.6510676112957299,
+ "baseline_gib": 0.2674560546875,
+ "rows": [
+  {
+   "call": 0,
+   "cold": true,
+   "seconds": 5.054176136851311,
+   "gpu_peak_gib": 1.5526123046875,
+   "placement": "{'devices': ('gpu:0',), 'strategy': 'resident', 'retries': {}}",
+   "error": 0.16861231879663505,
+   "error_fov": 0.1426372118455909
+  },
+  {
+   "call": 1,
+   "cold": false,
+   "seconds": 0.6342795006930828,
+   "gpu_peak_gib": 1.5526123046875,
+   "placement": "{'devices': ('gpu:0',), 'strategy': 'resident', 'retries': {}}",
+   "error": 0.16861231879663505,
+   "error_fov": 0.1426372118455909
+  },
+  {
+   "call": 2,
+   "cold": false,
+   "seconds": 0.636890459805727,
+   "gpu_peak_gib": 1.5526123046875,
+   "placement": "{'devices': ('gpu:0',), 'strategy': 'resident', 'retries': {}}",
+   "error": 0.16861231879663505,
+   "error_fov": 0.1426372118455909
+  },
+  {
+   "call": 3,
+   "cold": false,
+   "seconds": 0.654543889220804,
+   "gpu_peak_gib": 1.5526123046875,
+   "placement": "{'devices': ('gpu:0',), 'strategy': 'resident', 'retries': {}}",
+   "error": 0.16861231879663505,
+   "error_fov": 0.1426372118455909
+  }
+ ],
+ "relax": null
+}

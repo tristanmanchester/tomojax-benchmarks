@@ -1,0 +1,412 @@
+{
+ "case": {
+  "library": "leap",
+  "method": "fbp",
+  "mode": "staged",
+  "scan": "k11-52544",
+  "region": "band16",
+  "gpus": 4,
+  "gpu_model": "v100s",
+  "params": [],
+  "id": "k11-52544-band16-leap-fbp-staged-4xv100s"
+ },
+ "rep": 1,
+ "order_in_job": 45,
+ "status": "ok",
+ "exit_codes": [
+  0,
+  0,
+  0,
+  0
+ ],
+ "launch_at": 1796748600.522291,
+ "worker_exit_s": 4.09,
+ "node": "node-001",
+ "slurm_job": "job-035",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-013",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  },
+  {
+   "index": "1",
+   "uuid": "device-014",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  },
+  {
+   "index": "2",
+   "uuid": "device-015",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  },
+  {
+   "index": "3",
+   "uuid": "device-016",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:50:04",
+ "gpu_use": [
+  {
+   "uuid": "device-013",
+   "peak_mib": 1364,
+   "time_util_mib": [
+    [
+     1796748600.592,
+     0,
+     0
+    ],
+    [
+     1796748601.093,
+     0,
+     0
+    ],
+    [
+     1796748601.593,
+     0,
+     4
+    ],
+    [
+     1796748602.099,
+     0,
+     4
+    ],
+    [
+     1796748602.6,
+     1,
+     626
+    ],
+    [
+     1796748603.103,
+     44,
+     1364
+    ],
+    [
+     1796748603.606,
+     100,
+     1364
+    ],
+    [
+     1796748604.107,
+     0,
+     322
+    ]
+   ],
+   "mean_util_pct": 18.1
+  },
+  {
+   "uuid": "device-014",
+   "peak_mib": 1364,
+   "time_util_mib": [
+    [
+     1796748600.592,
+     0,
+     0
+    ],
+    [
+     1796748601.093,
+     0,
+     0
+    ],
+    [
+     1796748601.593,
+     0,
+     4
+    ],
+    [
+     1796748602.099,
+     0,
+     4
+    ],
+    [
+     1796748602.602,
+     7,
+     626
+    ],
+    [
+     1796748603.103,
+     60,
+     1364
+    ],
+    [
+     1796748603.606,
+     100,
+     1364
+    ],
+    [
+     1796748604.107,
+     0,
+     322
+    ]
+   ],
+   "mean_util_pct": 20.9
+  },
+  {
+   "uuid": "device-015",
+   "peak_mib": 1364,
+   "time_util_mib": [
+    [
+     1796748600.592,
+     0,
+     0
+    ],
+    [
+     1796748601.093,
+     0,
+     0
+    ],
+    [
+     1796748601.594,
+     0,
+     4
+    ],
+    [
+     1796748602.099,
+     0,
+     4
+    ],
+    [
+     1796748602.602,
+     0,
+     626
+    ],
+    [
+     1796748603.106,
+     8,
+     1364
+    ],
+    [
+     1796748603.606,
+     100,
+     1364
+    ],
+    [
+     1796748604.107,
+     10,
+     322
+    ]
+   ],
+   "mean_util_pct": 14.8
+  },
+  {
+   "uuid": "device-016",
+   "peak_mib": 1364,
+   "time_util_mib": [
+    [
+     1796748600.592,
+     0,
+     0
+    ],
+    [
+     1796748601.093,
+     0,
+     0
+    ],
+    [
+     1796748601.594,
+     0,
+     4
+    ],
+    [
+     1796748602.099,
+     0,
+     4
+    ],
+    [
+     1796748602.602,
+     1,
+     626
+    ],
+    [
+     1796748603.106,
+     47,
+     1364
+    ],
+    [
+     1796748603.607,
+     100,
+     1364
+    ],
+    [
+     1796748604.108,
+     0,
+     322
+    ]
+   ],
+   "mean_util_pct": 18.5
+  }
+ ],
+ "input": "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 15.01,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-52544-band16-leap-fbp-staged-4xv100s/rep1/w2/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 1.063,
+    "read": 0.303,
+    "correct": 0.284,
+    "recon": 1.578,
+    "write": 0.226
+   },
+   "versions": {
+    "leapct": "0+git63c9544"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: LEAP makeAttenuationRadiographs",
+    "LEAP set_gpus: 1 device(s)"
+   ],
+   "started_at": 1796748601.5851479,
+   "durable_at": 1796748603.9864159,
+   "band_times": {
+    "read": [
+     0.303
+    ],
+    "correct": [
+     0.284
+    ],
+    "recon": [
+     1.578
+    ],
+    "write": [
+     0.197,
+     0.029
+    ]
+   },
+   "host_peak_gib": 0.87,
+   "finished_at": 1796748603.9868698
+  },
+  {
+   "stages": {
+    "startup": 1.02,
+    "read": 0.342,
+    "correct": 0.279,
+    "recon": 1.619,
+    "write": 0.285
+   },
+   "versions": {
+    "leapct": "0+git63c9544"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: LEAP makeAttenuationRadiographs",
+    "LEAP set_gpus: 1 device(s)"
+   ],
+   "started_at": 1796748601.546178,
+   "durable_at": 1796748604.0820925,
+   "band_times": {
+    "read": [
+     0.342
+    ],
+    "correct": [
+     0.279
+    ],
+    "recon": [
+     1.619
+    ],
+    "write": [
+     0.211,
+     0.074
+    ]
+   },
+   "host_peak_gib": 0.87,
+   "finished_at": 1796748604.082326
+  },
+  {
+   "stages": {
+    "startup": 1.025,
+    "read": 0.342,
+    "correct": 0.282,
+    "recon": 1.618,
+    "write": 0.264
+   },
+   "versions": {
+    "leapct": "0+git63c9544"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: LEAP makeAttenuationRadiographs",
+    "LEAP set_gpus: 1 device(s)"
+   ],
+   "started_at": 1796748601.5540543,
+   "durable_at": 1796748604.0826228,
+   "band_times": {
+    "read": [
+     0.342
+    ],
+    "correct": [
+     0.282
+    ],
+    "recon": [
+     1.618
+    ],
+    "write": [
+     0.208,
+     0.056
+    ]
+   },
+   "host_peak_gib": 0.87,
+   "finished_at": 1796748604.1358056
+  },
+  {
+   "stages": {
+    "startup": 1.018,
+    "read": 0.348,
+    "correct": 0.284,
+    "recon": 1.564,
+    "write": 0.326
+   },
+   "versions": {
+    "leapct": "0+git63c9544"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: LEAP makeAttenuationRadiographs",
+    "LEAP set_gpus: 1 device(s)"
+   ],
+   "started_at": 1796748601.5501578,
+   "durable_at": 1796748604.082699,
+   "band_times": {
+    "read": [
+     0.348
+    ],
+    "correct": [
+     0.284
+    ],
+    "recon": [
+     1.564
+    ],
+    "write": [
+     0.255,
+     0.071
+    ]
+   },
+   "host_peak_gib": 0.87,
+   "finished_at": 1796748604.083071
+  }
+ ],
+ "split": "rows",
+ "total_s": 3.56,
+ "stages": {
+  "startup": 1.018,
+  "read": 0.348,
+  "correct": 0.284,
+  "recon": 1.564,
+  "write": 0.326
+ },
+ "versions": {
+  "leapct": "0+git63c9544"
+ },
+ "host_peak_gib": 3.48
+}

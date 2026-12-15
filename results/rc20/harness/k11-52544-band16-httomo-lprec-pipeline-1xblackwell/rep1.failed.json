@@ -1,0 +1,56 @@
+{
+ "case": {
+  "library": "httomo",
+  "method": "lprec",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "band16",
+  "gpus": 1,
+  "gpu_model": "blackwell",
+  "params": [],
+  "id": "k11-52544-band16-httomo-lprec-pipeline-1xblackwell"
+ },
+ "rep": 1,
+ "order_in_job": 19,
+ "status": "failed",
+ "exit_codes": [
+  1
+ ],
+ "launch_at": 1796747835.1258159,
+ "worker_exit_s": 0.11,
+ "node": "node-004",
+ "slurm_job": "job-034",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-001",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:37:15",
+ "gpu_use": [
+  {
+   "uuid": "device-001",
+   "peak_mib": 0,
+   "time_util_mib": [],
+   "mean_util_pct": null
+  }
+ ],
+ "input": "$NEXUS/k11-52544.nxs",
+ "input_warmup": {
+  "seconds": 9.49,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$NEXUS/k11-52544/k11-52544-imaging.h5"
+  ]
+ },
+ "check_slice": null,
+ "workers": [
+  null
+ ],
+ "split": "none",
+ "failure_reason": "Worker exit 1"
+}

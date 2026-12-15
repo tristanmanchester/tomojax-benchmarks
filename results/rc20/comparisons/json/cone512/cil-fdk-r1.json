@@ -1,0 +1,49 @@
+{
+ "library": "cil",
+ "version": "26.0.0",
+ "case": "cone512",
+ "task": "fdk",
+ "host": "node-002",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-007",
+ "cpus": "10",
+ "load_seconds": 0.22755172522738576,
+ "init_seconds": 1.1887039709836245,
+ "baseline_gib": 0.2674560546875,
+ "rows": [
+  {
+   "call": 0,
+   "cold": true,
+   "seconds": 1.3092753770761192,
+   "gpu_peak_gib": 0.8768310546875,
+   "error": 0.20123793904225604,
+   "error_fov": 0.16514586778408535
+  },
+  {
+   "call": 1,
+   "cold": false,
+   "seconds": 0.8040853827260435,
+   "gpu_peak_gib": 0.8768310546875,
+   "error": 0.20123793904225604,
+   "error_fov": 0.16514586778408535
+  },
+  {
+   "call": 2,
+   "cold": false,
+   "seconds": 0.8212062628008425,
+   "gpu_peak_gib": 0.8768310546875,
+   "error": 0.20123793904225604,
+   "error_fov": 0.16514586778408535
+  },
+  {
+   "call": 3,
+   "cold": false,
+   "seconds": 0.807015324011445,
+   "gpu_peak_gib": 0.8768310546875,
+   "error": 0.20123793904225604,
+   "error_fov": 0.16514586778408535
+  }
+ ],
+ "relax": null,
+ "backend": "tigre"
+}

@@ -1,0 +1,233 @@
+{
+ "case": {
+  "library": "tomocupy",
+  "method": "lprec",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "full",
+  "gpus": 4,
+  "gpu_model": "v100s",
+  "params": [
+   [
+    "nsino",
+    16
+   ]
+  ],
+  "id": "k11-52544-full-tomocupy-lprec-pipeline-nsino16-4xv100s"
+ },
+ "rep": 1,
+ "order_in_job": 30,
+ "status": "failed",
+ "exit_codes": [
+  1,
+  1,
+  1,
+  1
+ ],
+ "launch_at": 1796811605.6754737,
+ "worker_exit_s": 3.08,
+ "node": "node-005",
+ "slurm_job": "job-033",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-002",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  },
+  {
+   "index": "1",
+   "uuid": "device-003",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  },
+  {
+   "index": "2",
+   "uuid": "device-004",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  },
+  {
+   "index": "3",
+   "uuid": "device-005",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-09 10:20:08",
+ "gpu_use": [
+  {
+   "uuid": "device-002",
+   "peak_mib": 316,
+   "time_util_mib": [
+    [
+     1796811605.731,
+     0,
+     0
+    ],
+    [
+     1796811606.234,
+     0,
+     0
+    ],
+    [
+     1796811606.735,
+     0,
+     0
+    ],
+    [
+     1796811607.239,
+     0,
+     16
+    ],
+    [
+     1796811607.743,
+     0,
+     316
+    ],
+    [
+     1796811608.244,
+     2,
+     0
+    ]
+   ],
+   "mean_util_pct": 0.3
+  },
+  {
+   "uuid": "device-003",
+   "peak_mib": 316,
+   "time_util_mib": [
+    [
+     1796811605.731,
+     0,
+     0
+    ],
+    [
+     1796811606.234,
+     0,
+     0
+    ],
+    [
+     1796811606.736,
+     0,
+     0
+    ],
+    [
+     1796811607.24,
+     0,
+     16
+    ],
+    [
+     1796811607.743,
+     0,
+     316
+    ],
+    [
+     1796811608.245,
+     0,
+     316
+    ]
+   ],
+   "mean_util_pct": 0.0
+  },
+  {
+   "uuid": "device-004",
+   "peak_mib": 316,
+   "time_util_mib": [
+    [
+     1796811605.731,
+     0,
+     0
+    ],
+    [
+     1796811606.234,
+     0,
+     0
+    ],
+    [
+     1796811606.736,
+     0,
+     0
+    ],
+    [
+     1796811607.242,
+     0,
+     16
+    ],
+    [
+     1796811607.744,
+     0,
+     316
+    ],
+    [
+     1796811608.245,
+     6,
+     0
+    ]
+   ],
+   "mean_util_pct": 1.0
+  },
+  {
+   "uuid": "device-005",
+   "peak_mib": 316,
+   "time_util_mib": [
+    [
+     1796811605.733,
+     0,
+     0
+    ],
+    [
+     1796811606.234,
+     0,
+     0
+    ],
+    [
+     1796811606.736,
+     0,
+     0
+    ],
+    [
+     1796811607.243,
+     0,
+     16
+    ],
+    [
+     1796811607.744,
+     0,
+     316
+    ],
+    [
+     1796811608.245,
+     0,
+     0
+    ]
+   ],
+   "mean_util_pct": 0.0
+  }
+ ],
+ "input": "$W/agents/remeasure/filters/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 16.43,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/filters/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": null,
+ "workers": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "split": "rows",
+ "failure_reason": "LPRec requires uniformly sampled [0°, 180°) views",
+ "log_tails": [
+  "lprec method works only with equally spaced angles in the interval [0,180) deg."
+ ]
+}

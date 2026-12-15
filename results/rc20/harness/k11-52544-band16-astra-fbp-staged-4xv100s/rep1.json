@@ -1,0 +1,408 @@
+{
+ "case": {
+  "library": "astra",
+  "method": "fbp",
+  "mode": "staged",
+  "scan": "k11-52544",
+  "region": "band16",
+  "gpus": 4,
+  "gpu_model": "v100s",
+  "params": [],
+  "id": "k11-52544-band16-astra-fbp-staged-4xv100s"
+ },
+ "rep": 1,
+ "order_in_job": 40,
+ "status": "ok",
+ "exit_codes": [
+  0,
+  0,
+  0,
+  0
+ ],
+ "launch_at": 1796748491.0680864,
+ "worker_exit_s": 4.17,
+ "node": "node-001",
+ "slurm_job": "job-035",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-013",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  },
+  {
+   "index": "1",
+   "uuid": "device-014",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  },
+  {
+   "index": "2",
+   "uuid": "device-015",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  },
+  {
+   "index": "3",
+   "uuid": "device-016",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:48:15",
+ "gpu_use": [
+  {
+   "uuid": "device-013",
+   "peak_mib": 930,
+   "time_util_mib": [
+    [
+     1796748491.136,
+     0,
+     0
+    ],
+    [
+     1796748491.637,
+     0,
+     0
+    ],
+    [
+     1796748492.138,
+     0,
+     0
+    ],
+    [
+     1796748492.694,
+     0,
+     16
+    ],
+    [
+     1796748493.196,
+     6,
+     930
+    ],
+    [
+     1796748493.697,
+     76,
+     430
+    ],
+    [
+     1796748494.198,
+     62,
+     430
+    ],
+    [
+     1796748494.726,
+     0,
+     314
+    ]
+   ],
+   "mean_util_pct": 18.0
+  },
+  {
+   "uuid": "device-014",
+   "peak_mib": 930,
+   "time_util_mib": [
+    [
+     1796748491.136,
+     0,
+     0
+    ],
+    [
+     1796748491.637,
+     0,
+     0
+    ],
+    [
+     1796748492.138,
+     0,
+     0
+    ],
+    [
+     1796748492.694,
+     0,
+     14
+    ],
+    [
+     1796748493.196,
+     6,
+     930
+    ],
+    [
+     1796748493.697,
+     63,
+     430
+    ],
+    [
+     1796748494.198,
+     59,
+     430
+    ],
+    [
+     1796748494.727,
+     0,
+     0
+    ]
+   ],
+   "mean_util_pct": 16.0
+  },
+  {
+   "uuid": "device-015",
+   "peak_mib": 930,
+   "time_util_mib": [
+    [
+     1796748491.136,
+     0,
+     0
+    ],
+    [
+     1796748491.637,
+     0,
+     0
+    ],
+    [
+     1796748492.139,
+     0,
+     0
+    ],
+    [
+     1796748492.695,
+     0,
+     16
+    ],
+    [
+     1796748493.196,
+     6,
+     930
+    ],
+    [
+     1796748493.697,
+     56,
+     430
+    ],
+    [
+     1796748494.203,
+     52,
+     430
+    ],
+    [
+     1796748494.727,
+     0,
+     0
+    ]
+   ],
+   "mean_util_pct": 14.2
+  },
+  {
+   "uuid": "device-016",
+   "peak_mib": 930,
+   "time_util_mib": [
+    [
+     1796748491.136,
+     0,
+     0
+    ],
+    [
+     1796748491.638,
+     0,
+     0
+    ],
+    [
+     1796748492.139,
+     0,
+     0
+    ],
+    [
+     1796748492.695,
+     0,
+     16
+    ],
+    [
+     1796748493.196,
+     6,
+     930
+    ],
+    [
+     1796748493.697,
+     61,
+     430
+    ],
+    [
+     1796748494.203,
+     64,
+     430
+    ],
+    [
+     1796748494.727,
+     0,
+     314
+    ]
+   ],
+   "mean_util_pct": 16.4
+  }
+ ],
+ "input": "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 15.7,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-52544-band16-astra-fbp-staged-4xv100s/rep1/w2/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 0.466,
+    "read": 0.349,
+    "correct": 0.099,
+    "recon": 2.265,
+    "write": 0.277
+   },
+   "versions": {
+    "astra": "2.5.0"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: shared NumPy"
+   ],
+   "started_at": 1796748491.534054,
+   "durable_at": 1796748494.5378065,
+   "band_times": {
+    "read": [
+     0.349
+    ],
+    "correct": [
+     0.099
+    ],
+    "recon": [
+     2.265
+    ],
+    "write": [
+     0.244,
+     0.033
+    ]
+   },
+   "host_peak_gib": 0.85,
+   "finished_at": 1796748494.5392926
+  },
+  {
+   "stages": {
+    "startup": 0.463,
+    "read": 0.349,
+    "correct": 0.101,
+    "recon": 2.266,
+    "write": 0.274
+   },
+   "versions": {
+    "astra": "2.5.0"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: shared NumPy"
+   ],
+   "started_at": 1796748491.534123,
+   "durable_at": 1796748494.537867,
+   "band_times": {
+    "read": [
+     0.349
+    ],
+    "correct": [
+     0.101
+    ],
+    "recon": [
+     2.266
+    ],
+    "write": [
+     0.242,
+     0.032
+    ]
+   },
+   "host_peak_gib": 0.85,
+   "finished_at": 1796748494.5394585
+  },
+  {
+   "stages": {
+    "startup": 0.459,
+    "read": 0.35,
+    "correct": 0.095,
+    "recon": 2.284,
+    "write": 0.216
+   },
+   "versions": {
+    "astra": "2.5.0"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: shared NumPy"
+   ],
+   "started_at": 1796748491.5342784,
+   "durable_at": 1796748494.5017076,
+   "band_times": {
+    "read": [
+     0.35
+    ],
+    "correct": [
+     0.095
+    ],
+    "recon": [
+     2.284
+    ],
+    "write": [
+     0.173,
+     0.043
+    ]
+   },
+   "host_peak_gib": 0.85,
+   "finished_at": 1796748494.532028
+  },
+  {
+   "stages": {
+    "startup": 0.456,
+    "read": 0.354,
+    "correct": 0.082,
+    "recon": 2.276,
+    "write": 0.277
+   },
+   "versions": {
+    "astra": "2.5.0"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: shared NumPy"
+   ],
+   "started_at": 1796748491.5340436,
+   "durable_at": 1796748494.5369968,
+   "band_times": {
+    "read": [
+     0.354
+    ],
+    "correct": [
+     0.082
+    ],
+    "recon": [
+     2.276
+    ],
+    "write": [
+     0.239,
+     0.038
+    ]
+   },
+   "host_peak_gib": 0.85,
+   "finished_at": 1796748494.5379162
+  }
+ ],
+ "split": "rows",
+ "total_s": 3.47,
+ "stages": {
+  "startup": 0.463,
+  "read": 0.349,
+  "correct": 0.101,
+  "recon": 2.266,
+  "write": 0.274
+ },
+ "versions": {
+  "astra": "2.5.0"
+ },
+ "host_peak_gib": 3.4
+}

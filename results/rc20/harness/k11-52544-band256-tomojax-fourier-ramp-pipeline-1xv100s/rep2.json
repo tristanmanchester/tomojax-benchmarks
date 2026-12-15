@@ -1,0 +1,266 @@
+{
+ "case": {
+  "library": "tomojax",
+  "method": "fourier-ramp",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "band256",
+  "gpus": 1,
+  "gpu_model": "v100s",
+  "params": [],
+  "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xv100s"
+ },
+ "rep": 2,
+ "order_in_job": 80,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796778161.6047926,
+ "worker_exit_s": 14.12,
+ "node": "node-002",
+ "slurm_job": "job-037",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-017",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-09 01:02:55",
+ "gpu_use": [
+  {
+   "uuid": "device-017",
+   "peak_mib": 6384,
+   "time_util_mib": [
+    [
+     1796778161.675,
+     0,
+     0
+    ],
+    [
+     1796778162.176,
+     0,
+     0
+    ],
+    [
+     1796778162.677,
+     0,
+     0
+    ],
+    [
+     1796778163.178,
+     0,
+     0
+    ],
+    [
+     1796778163.679,
+     0,
+     0
+    ],
+    [
+     1796778164.18,
+     2,
+     312
+    ],
+    [
+     1796778164.682,
+     0,
+     312
+    ],
+    [
+     1796778165.184,
+     0,
+     312
+    ],
+    [
+     1796778165.685,
+     0,
+     314
+    ],
+    [
+     1796778166.186,
+     0,
+     680
+    ],
+    [
+     1796778166.687,
+     0,
+     1514
+    ],
+    [
+     1796778167.188,
+     1,
+     2344
+    ],
+    [
+     1796778167.689,
+     0,
+     3482
+    ],
+    [
+     1796778168.19,
+     6,
+     5758
+    ],
+    [
+     1796778168.691,
+     1,
+     5758
+    ],
+    [
+     1796778169.192,
+     16,
+     5758
+    ],
+    [
+     1796778169.693,
+     64,
+     6384
+    ],
+    [
+     1796778170.194,
+     63,
+     6384
+    ],
+    [
+     1796778170.695,
+     71,
+     6384
+    ],
+    [
+     1796778171.196,
+     73,
+     6384
+    ],
+    [
+     1796778171.697,
+     56,
+     6384
+    ],
+    [
+     1796778172.201,
+     53,
+     6384
+    ],
+    [
+     1796778172.703,
+     52,
+     6384
+    ],
+    [
+     1796778173.205,
+     69,
+     6384
+    ],
+    [
+     1796778173.706,
+     60,
+     6384
+    ],
+    [
+     1796778174.212,
+     1,
+     6384
+    ],
+    [
+     1796778174.713,
+     0,
+     6384
+    ],
+    [
+     1796778175.214,
+     31,
+     4325
+    ]
+   ],
+   "mean_util_pct": 22.1
+  }
+ ],
+ "input": "$NEXUS/k11-52544.nxs",
+ "input_warmup": {
+  "seconds": 16.72,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$NEXUS/k11-52544/k11-52544-imaging.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-52544-band256-tomojax-fourier-ramp-pipeline-1xv100s/rep2/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 1.957,
+    "open_scan": 1.363,
+    "flush": 0.015,
+    "pipeline": 10.862
+   },
+   "versions": {
+    "tomojax": "1.0.0rc20",
+    "commit": "",
+    "jax": "0.12.1"
+   },
+   "notes": [
+    "The pipeline includes the scan open, slab writes and final flush."
+   ],
+   "started_at": 1796778163.561284,
+   "durable_at": 1796778174.4629643,
+   "output_shape": [
+    256,
+    2560,
+    2560
+   ],
+   "backend": "cupy",
+   "placement": {
+    "devices": [
+     "gpu:0"
+    ],
+    "strategy": "slabbed",
+    "retries": {}
+   },
+   "config": {
+    "exterior": "cylinder"
+   },
+   "truncation": {
+    "edge_ratio": 0.550693894095518,
+    "outside_fraction": 0.4455835474656336,
+    "interior_shift": -0.00010100267010461754,
+    "radius": 2074.6166123589715,
+    "field_of_view_radius": 689.6433876410287
+   },
+   "corrections": [
+    "flat_dark",
+    "log"
+   ],
+   "band_times": {
+    "open_scan": [
+     1.363
+    ],
+    "flush": [
+     0.015
+    ],
+    "pipeline": [
+     10.862
+    ]
+   },
+   "host_peak_gib": 11.44,
+   "finished_at": 1796778174.8844206
+  }
+ ],
+ "split": "none",
+ "total_s": 12.86,
+ "stages": {
+  "startup": 1.957,
+  "open_scan": 1.363,
+  "flush": 0.015,
+  "pipeline": 10.862
+ },
+ "versions": {
+  "tomojax": "1.0.0rc20",
+  "commit": "",
+  "jax": "0.12.1"
+ },
+ "host_peak_gib": 11.44
+}

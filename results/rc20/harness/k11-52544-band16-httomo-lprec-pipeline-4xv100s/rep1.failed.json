@@ -1,0 +1,119 @@
+{
+ "case": {
+  "library": "httomo",
+  "method": "lprec",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "band16",
+  "gpus": 4,
+  "gpu_model": "v100s",
+  "params": [],
+  "id": "k11-52544-band16-httomo-lprec-pipeline-4xv100s"
+ },
+ "rep": 1,
+ "order_in_job": 38,
+ "status": "failed",
+ "exit_codes": [
+  1
+ ],
+ "launch_at": 1796748445.8636484,
+ "worker_exit_s": 0.57,
+ "node": "node-001",
+ "slurm_job": "job-035",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-013",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  },
+  {
+   "index": "1",
+   "uuid": "device-014",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  },
+  {
+   "index": "2",
+   "uuid": "device-015",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  },
+  {
+   "index": "3",
+   "uuid": "device-016",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:47:26",
+ "gpu_use": [
+  {
+   "uuid": "device-013",
+   "peak_mib": 0,
+   "time_util_mib": [
+    [
+     1796748445.932,
+     0,
+     0
+    ]
+   ],
+   "mean_util_pct": 0.0
+  },
+  {
+   "uuid": "device-014",
+   "peak_mib": 0,
+   "time_util_mib": [
+    [
+     1796748445.932,
+     0,
+     0
+    ]
+   ],
+   "mean_util_pct": 0.0
+  },
+  {
+   "uuid": "device-015",
+   "peak_mib": 0,
+   "time_util_mib": [
+    [
+     1796748445.932,
+     0,
+     0
+    ]
+   ],
+   "mean_util_pct": 0.0
+  },
+  {
+   "uuid": "device-016",
+   "peak_mib": 0,
+   "time_util_mib": [
+    [
+     1796748445.933,
+     0,
+     0
+    ]
+   ],
+   "mean_util_pct": 0.0
+  }
+ ],
+ "input": "$NEXUS/k11-52544.nxs",
+ "input_warmup": {
+  "seconds": 15.48,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$NEXUS/k11-52544/k11-52544-imaging.h5"
+  ]
+ },
+ "check_slice": null,
+ "workers": [
+  null
+ ],
+ "split": "mpi",
+ "failure_reason": "Worker exit 1"
+}

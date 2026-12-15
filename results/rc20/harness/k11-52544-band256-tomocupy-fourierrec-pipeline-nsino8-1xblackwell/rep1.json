@@ -1,0 +1,295 @@
+{
+ "case": {
+  "library": "tomocupy",
+  "method": "fourierrec",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "band256",
+  "gpus": 1,
+  "gpu_model": "blackwell",
+  "params": [
+   [
+    "nsino",
+    8
+   ]
+  ],
+  "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino8-1xblackwell"
+ },
+ "rep": 1,
+ "order_in_job": 32,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796748040.586775,
+ "worker_exit_s": 19.68,
+ "node": "node-004",
+ "slurm_job": "job-034",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-001",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:41:00",
+ "gpu_use": [
+  {
+   "uuid": "device-001",
+   "peak_mib": 16639,
+   "time_util_mib": [
+    [
+     1796748040.663,
+     0,
+     0
+    ],
+    [
+     1796748041.196,
+     0,
+     0
+    ],
+    [
+     1796748041.703,
+     0,
+     1
+    ],
+    [
+     1796748042.204,
+     0,
+     4837
+    ],
+    [
+     1796748042.704,
+     0,
+     9837
+    ],
+    [
+     1796748043.204,
+     0,
+     9903
+    ],
+    [
+     1796748043.705,
+     0,
+     9903
+    ],
+    [
+     1796748044.205,
+     0,
+     9911
+    ],
+    [
+     1796748044.705,
+     0,
+     9911
+    ],
+    [
+     1796748045.206,
+     0,
+     9911
+    ],
+    [
+     1796748045.706,
+     0,
+     9911
+    ],
+    [
+     1796748046.206,
+     0,
+     9911
+    ],
+    [
+     1796748046.707,
+     0,
+     9911
+    ],
+    [
+     1796748047.207,
+     36,
+     9911
+    ],
+    [
+     1796748047.707,
+     36,
+     9911
+    ],
+    [
+     1796748048.208,
+     0,
+     12413
+    ],
+    [
+     1796748048.708,
+     0,
+     15355
+    ],
+    [
+     1796748049.208,
+     0,
+     15355
+    ],
+    [
+     1796748049.709,
+     1,
+     16639
+    ],
+    [
+     1796748050.209,
+     2,
+     16639
+    ],
+    [
+     1796748050.71,
+     1,
+     16639
+    ],
+    [
+     1796748051.21,
+     0,
+     16639
+    ],
+    [
+     1796748051.71,
+     86,
+     16639
+    ],
+    [
+     1796748052.211,
+     100,
+     16639
+    ],
+    [
+     1796748052.711,
+     100,
+     16639
+    ],
+    [
+     1796748053.212,
+     100,
+     16639
+    ],
+    [
+     1796748053.712,
+     100,
+     16639
+    ],
+    [
+     1796748054.212,
+     100,
+     16639
+    ],
+    [
+     1796748054.713,
+     100,
+     16639
+    ],
+    [
+     1796748055.213,
+     100,
+     16639
+    ],
+    [
+     1796748055.714,
+     100,
+     16639
+    ],
+    [
+     1796748056.214,
+     100,
+     16639
+    ],
+    [
+     1796748056.714,
+     100,
+     16639
+    ],
+    [
+     1796748057.215,
+     100,
+     16639
+    ],
+    [
+     1796748057.715,
+     100,
+     16639
+    ],
+    [
+     1796748058.215,
+     100,
+     16639
+    ],
+    [
+     1796748058.716,
+     15,
+     0
+    ],
+    [
+     1796748059.216,
+     0,
+     0
+    ],
+    [
+     1796748059.716,
+     0,
+     0
+    ]
+   ],
+   "mean_util_pct": 37.9
+  }
+ ],
+ "input": "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 8.38,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-52544-band256-tomocupy-fourierrec-pipeline-nsino8-1xblackwell/rep1/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 0.184,
+    "pipeline": 17.905,
+    "sync": 0.912
+   },
+   "versions": {
+    "tomocupy": "1.1.0"
+   },
+   "notes": [],
+   "started_at": 1796748040.7705436,
+   "nsino_per_chunk": 8,
+   "command": "$W/agents/remeasure/envs/tomocupy/bin/tomocupy recon --file-name $W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5 --reconstruction-type full --reconstruction-algorithm fourierrec --rotation-axis 1277.1174 --fbp-filter ramp --start-row 952 --end-row 1208 --save-format h5 --out-path-name $W/agents/remeasure/harness/volumes/k11-52544-band256-tomocupy-fourierrec-pipeline-nsino8-1xblackwell/w0/rec --logs-home $W/agents/remeasure/harness/runs/k11-52544-band256-tomocupy-fourierrec-pipeline-nsino8-1xblackwell/rep1/w0 --nsino-per-chunk 8",
+   "durable_at": 1796748059.5914462,
+   "output_shape": [
+    256,
+    2560,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     17.905
+    ],
+    "sync": [
+     0.912
+    ]
+   },
+   "host_peak_gib": 10.32,
+   "finished_at": 1796748059.7656317
+  }
+ ],
+ "split": "none",
+ "total_s": 19.0,
+ "stages": {
+  "startup": 0.184,
+  "pipeline": 17.905,
+  "sync": 0.912
+ },
+ "versions": {
+  "tomocupy": "1.1.0"
+ },
+ "host_peak_gib": 10.32
+}

@@ -1,0 +1,268 @@
+{
+ "case": {
+  "library": "tomojax-nexus",
+  "method": "fourier-ramp",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "full",
+  "gpus": 1,
+  "gpu_model": "blackwell",
+  "params": [],
+  "id": "k11-52544-full-tomojax-nexus-fourier-ramp-pipeline-1xblackwell"
+ },
+ "rep": 3,
+ "order_in_job": 82,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796761670.5737197,
+ "worker_exit_s": 17.77,
+ "node": "node-006",
+ "slurm_job": "job-038",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-021",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-08 20:28:08",
+ "gpu_use": [
+  {
+   "uuid": "device-021",
+   "peak_mib": 6709,
+   "time_util_mib": [
+    [
+     1796761670.708,
+     0,
+     0
+    ],
+    [
+     1796761671.279,
+     0,
+     0
+    ],
+    [
+     1796761671.78,
+     0,
+     0
+    ],
+    [
+     1796761672.28,
+     0,
+     0
+    ],
+    [
+     1796761672.78,
+     0,
+     39
+    ],
+    [
+     1796761673.281,
+     0,
+     573
+    ],
+    [
+     1796761673.781,
+     0,
+     1363
+    ],
+    [
+     1796761674.282,
+     4,
+     3179
+    ],
+    [
+     1796761674.782,
+     0,
+     6083
+    ],
+    [
+     1796761675.282,
+     16,
+     6083
+    ],
+    [
+     1796761675.783,
+     79,
+     6709
+    ],
+    [
+     1796761676.283,
+     85,
+     6709
+    ],
+    [
+     1796761676.784,
+     52,
+     6709
+    ],
+    [
+     1796761677.284,
+     91,
+     6709
+    ],
+    [
+     1796761677.785,
+     80,
+     6709
+    ],
+    [
+     1796761678.285,
+     92,
+     6709
+    ],
+    [
+     1796761678.786,
+     88,
+     6709
+    ],
+    [
+     1796761679.286,
+     92,
+     6709
+    ],
+    [
+     1796761679.786,
+     91,
+     6709
+    ],
+    [
+     1796761680.287,
+     91,
+     6709
+    ],
+    [
+     1796761680.787,
+     91,
+     6709
+    ],
+    [
+     1796761681.288,
+     1,
+     6709
+    ],
+    [
+     1796761681.788,
+     92,
+     6709
+    ],
+    [
+     1796761682.289,
+     44,
+     6709
+    ],
+    [
+     1796761682.789,
+     93,
+     6709
+    ],
+    [
+     1796761683.289,
+     92,
+     6709
+    ],
+    [
+     1796761683.79,
+     88,
+     6709
+    ],
+    [
+     1796761684.29,
+     92,
+     6709
+    ],
+    [
+     1796761684.791,
+     0,
+     6709
+    ],
+    [
+     1796761685.291,
+     86,
+     6709
+    ],
+    [
+     1796761685.792,
+     35,
+     6709
+    ],
+    [
+     1796761686.292,
+     93,
+     6709
+    ],
+    [
+     1796761686.792,
+     94,
+     6709
+    ],
+    [
+     1796761687.293,
+     92,
+     6709
+    ],
+    [
+     1796761687.793,
+     3,
+     4595
+    ]
+   ],
+   "mean_util_pct": 53.1
+  }
+ ],
+ "input": "$NEXUS/k11-52544.nxs",
+ "input_warmup": {
+  "seconds": 8.02,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$NEXUS/k11-52544/k11-52544-imaging.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-52544-full-tomojax-nexus-fourier-ramp-pipeline-1xblackwell/rep3/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 0.196,
+    "pipeline": 17.174
+   },
+   "versions": {
+    "tomojax": "1.0.0rc20",
+    "jax": "0.12.1"
+   },
+   "notes": [
+    "The pipeline is the command line from launch to exit; the file is fsynced after."
+   ],
+   "started_at": 1796761670.7697105,
+   "command": "$W/agents/remeasure/envs/tj/bin/tomojax reconstruct $NEXUS/k11-52544.nxs -o $W/agents/remeasure/harness/volumes/k11-52544-full-tomojax-nexus-fourier-ramp-pipeline-1xblackwell/w0/volume.nxs --method fourier --progress none --filter ramp",
+   "durable_at": 1796761687.9449444,
+   "output_shape": [
+    2160,
+    2560,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     17.174
+    ]
+   },
+   "host_peak_gib": 24.45,
+   "finished_at": 1796761688.0469394
+  }
+ ],
+ "split": "none",
+ "total_s": 17.37,
+ "stages": {
+  "startup": 0.196,
+  "pipeline": 17.174
+ },
+ "versions": {
+  "tomojax": "1.0.0rc20",
+  "jax": "0.12.1"
+ },
+ "host_peak_gib": 24.45
+}

@@ -1,0 +1,18 @@
+{
+ "library": "cil",
+ "version": "26.0.0",
+ "case": "walnut",
+ "task": "check",
+ "host": "node-002",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-030",
+ "cpus": "10",
+ "load_seconds": 0.5394329847767949,
+ "init_seconds": 0.5875308034010231,
+ "baseline_gib": 0.2674560546875,
+ "rows": [],
+ "relax": null,
+ "backend": "astra",
+ "fp_vs_exact": 0.024117053725851784,
+ "fp_corr": 0.9993046710207296
+}

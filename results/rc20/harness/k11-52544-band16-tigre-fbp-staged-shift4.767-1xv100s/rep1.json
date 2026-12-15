@@ -1,0 +1,202 @@
+{
+ "case": {
+  "library": "tigre",
+  "method": "fbp",
+  "mode": "staged",
+  "scan": "k11-52544",
+  "region": "band16",
+  "gpus": 1,
+  "gpu_model": "v100s",
+  "params": [
+   [
+    "shift",
+    4.767
+   ]
+  ],
+  "id": "k11-52544-band16-tigre-fbp-staged-shift4.767-1xv100s"
+ },
+ "rep": 1,
+ "order_in_job": 3,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796747363.474658,
+ "worker_exit_s": 9.59,
+ "node": "node-001",
+ "slurm_job": "job-035",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-013",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:29:33",
+ "gpu_use": [
+  {
+   "uuid": "device-013",
+   "peak_mib": 726,
+   "time_util_mib": [
+    [
+     1796747363.535,
+     0,
+     0
+    ],
+    [
+     1796747364.037,
+     0,
+     0
+    ],
+    [
+     1796747364.539,
+     0,
+     0
+    ],
+    [
+     1796747365.04,
+     0,
+     0
+    ],
+    [
+     1796747365.541,
+     0,
+     0
+    ],
+    [
+     1796747366.042,
+     0,
+     0
+    ],
+    [
+     1796747366.543,
+     0,
+     0
+    ],
+    [
+     1796747367.044,
+     0,
+     4
+    ],
+    [
+     1796747367.546,
+     0,
+     4
+    ],
+    [
+     1796747368.047,
+     0,
+     4
+    ],
+    [
+     1796747368.548,
+     0,
+     4
+    ],
+    [
+     1796747369.049,
+     0,
+     4
+    ],
+    [
+     1796747369.55,
+     0,
+     4
+    ],
+    [
+     1796747370.051,
+     0,
+     4
+    ],
+    [
+     1796747370.552,
+     1,
+     726
+    ],
+    [
+     1796747371.054,
+     100,
+     726
+    ],
+    [
+     1796747371.555,
+     100,
+     726
+    ],
+    [
+     1796747372.056,
+     100,
+     726
+    ],
+    [
+     1796747372.557,
+     32,
+     314
+    ]
+   ],
+   "mean_util_pct": 17.5
+  }
+ ],
+ "input": "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 16.63,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-52544-band16-tigre-fbp-staged-shift4.767-1xv100s/rep1/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 3.042,
+    "read": 2.296,
+    "correct": 0.238,
+    "recon": 3.363,
+    "write": 0.211
+   },
+   "versions": {
+    "tigre": "3.3.1"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: shared NumPy",
+    "TIGRE gpuids: 1 device(s)"
+   ],
+   "started_at": 1796747366.516152,
+   "durable_at": 1796747372.7202978,
+   "band_times": {
+    "read": [
+     2.296
+    ],
+    "correct": [
+     0.238
+    ],
+    "recon": [
+     3.363
+    ],
+    "write": [
+     0.18,
+     0.031
+    ]
+   },
+   "host_peak_gib": 3.55,
+   "finished_at": 1796747372.8103719
+  }
+ ],
+ "split": "none",
+ "total_s": 9.25,
+ "stages": {
+  "startup": 3.042,
+  "read": 2.296,
+  "correct": 0.238,
+  "recon": 3.363,
+  "write": 0.211
+ },
+ "versions": {
+  "tigre": "3.3.1"
+ },
+ "host_peak_gib": 3.55
+}

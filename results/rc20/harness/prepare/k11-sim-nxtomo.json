@@ -1,0 +1,11 @@
+{
+ "write_s": 0.03,
+ "bytes": 149608,
+ "over": "$W/agents/remeasure/harness/inputs/k11-sim_rowbands.h5",
+ "scan": "k11-sim",
+ "kind": "nxtomo",
+ "path": "$W/agents/remeasure/harness/inputs/k11-sim_nxtomo.nx",
+ "node": "node-004",
+ "slurm_job": "job-034",
+ "date": "2026-12-08 16:45"
+}

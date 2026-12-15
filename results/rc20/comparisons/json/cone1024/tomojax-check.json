@@ -1,0 +1,17 @@
+{
+ "library": "tomojax",
+ "version": "1.0.0rc20",
+ "case": "cone1024",
+ "task": "check",
+ "host": "node-001",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-002",
+ "cpus": "10",
+ "load_seconds": 7.611166394781321,
+ "init_seconds": 1.167169980239123,
+ "baseline_gib": 0.2674560546875,
+ "rows": [],
+ "relax": null,
+ "fp_vs_exact": 0.0007962149028072392,
+ "fp_corr": 0.9999994219627562
+}

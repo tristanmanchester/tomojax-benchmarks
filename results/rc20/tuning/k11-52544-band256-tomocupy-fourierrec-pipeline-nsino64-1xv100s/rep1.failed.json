@@ -1,0 +1,137 @@
+{
+ "case": {
+  "library": "tomocupy",
+  "method": "fourierrec",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "band256",
+  "gpus": 1,
+  "gpu_model": "v100s",
+  "params": [
+   [
+    "nsino",
+    64
+   ]
+  ],
+  "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino64-1xv100s"
+ },
+ "rep": 1,
+ "order_in_job": 28,
+ "status": "failed",
+ "exit_codes": [
+  1
+ ],
+ "launch_at": 1796800903.8045635,
+ "worker_exit_s": 7.58,
+ "node": "node-005",
+ "slurm_job": "job-043",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-002",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-09 07:21:51",
+ "gpu_use": [
+  {
+   "uuid": "device-002",
+   "peak_mib": 13350,
+   "time_util_mib": [
+    [
+     1796800903.859,
+     0,
+     0
+    ],
+    [
+     1796800904.36,
+     0,
+     0
+    ],
+    [
+     1796800904.861,
+     0,
+     0
+    ],
+    [
+     1796800905.363,
+     2,
+     316
+    ],
+    [
+     1796800905.864,
+     0,
+     13306
+    ],
+    [
+     1796800906.365,
+     0,
+     13306
+    ],
+    [
+     1796800906.866,
+     0,
+     13342
+    ],
+    [
+     1796800907.367,
+     0,
+     13350
+    ],
+    [
+     1796800907.867,
+     0,
+     13350
+    ],
+    [
+     1796800908.368,
+     16,
+     13350
+    ],
+    [
+     1796800908.869,
+     16,
+     13350
+    ],
+    [
+     1796800909.37,
+     16,
+     13350
+    ],
+    [
+     1796800909.871,
+     16,
+     13350
+    ],
+    [
+     1796800910.372,
+     10,
+     13350
+    ],
+    [
+     1796800910.873,
+     0,
+     13350
+    ]
+   ],
+   "mean_util_pct": 5.1
+  }
+ ],
+ "input": "$W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 15.89,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": null,
+ "workers": [
+  null
+ ],
+ "split": "none",
+ "failure_reason": "GPU allocation failure"
+}

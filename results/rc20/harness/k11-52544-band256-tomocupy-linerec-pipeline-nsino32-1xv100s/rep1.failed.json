@@ -1,0 +1,147 @@
+{
+ "case": {
+  "library": "tomocupy",
+  "method": "linerec",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "band256",
+  "gpus": 1,
+  "gpu_model": "v100s",
+  "params": [
+   [
+    "nsino",
+    32
+   ]
+  ],
+  "id": "k11-52544-band256-tomocupy-linerec-pipeline-nsino32-1xv100s"
+ },
+ "rep": 1,
+ "order_in_job": 56,
+ "status": "failed",
+ "exit_codes": [
+  1
+ ],
+ "launch_at": 1796749046.1730576,
+ "worker_exit_s": 8.59,
+ "node": "node-001",
+ "slurm_job": "job-035",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-013",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:57:34",
+ "gpu_use": [
+  {
+   "uuid": "device-013",
+   "peak_mib": 30370,
+   "time_util_mib": [
+    [
+     1796749046.23,
+     0,
+     0
+    ],
+    [
+     1796749046.742,
+     0,
+     0
+    ],
+    [
+     1796749047.232,
+     0,
+     0
+    ],
+    [
+     1796749047.733,
+     0,
+     0
+    ],
+    [
+     1796749048.234,
+     0,
+     16
+    ],
+    [
+     1796749048.736,
+     0,
+     316
+    ],
+    [
+     1796749049.237,
+     1,
+     30326
+    ],
+    [
+     1796749049.738,
+     0,
+     30326
+    ],
+    [
+     1796749050.239,
+     0,
+     30362
+    ],
+    [
+     1796749050.74,
+     0,
+     30370
+    ],
+    [
+     1796749051.241,
+     0,
+     30370
+    ],
+    [
+     1796749051.744,
+     19,
+     30370
+    ],
+    [
+     1796749052.248,
+     19,
+     30370
+    ],
+    [
+     1796749052.749,
+     19,
+     30370
+    ],
+    [
+     1796749053.25,
+     19,
+     30370
+    ],
+    [
+     1796749053.751,
+     19,
+     30370
+    ],
+    [
+     1796749054.253,
+     0,
+     30370
+    ]
+   ],
+   "mean_util_pct": 5.6
+  }
+ ],
+ "input": "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 17.35,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": null,
+ "workers": [
+  null
+ ],
+ "split": "none",
+ "failure_reason": "GPU allocation failure"
+}

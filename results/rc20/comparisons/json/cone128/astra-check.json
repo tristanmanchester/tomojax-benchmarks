@@ -1,0 +1,17 @@
+{
+ "library": "astra",
+ "version": "2.5.0",
+ "case": "cone128",
+ "task": "check",
+ "host": "node-002",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-006",
+ "cpus": "10",
+ "load_seconds": 0.015933151822537184,
+ "init_seconds": 1.2862970242276788,
+ "baseline_gib": 0.2674560546875,
+ "rows": [],
+ "relax": null,
+ "fp_vs_exact": 0.0061362158467534265,
+ "fp_corr": 0.999965896220689
+}

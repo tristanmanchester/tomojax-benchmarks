@@ -1,0 +1,11 @@
+{
+ "write_s": 0.1,
+ "bytes": 149608,
+ "over": "$W/harness/inputs/k11-52544_rowbands.h5",
+ "scan": "k11-52544",
+ "kind": "nxtomo",
+ "path": "$W/harness/inputs/k11-52544_nxtomo.nx",
+ "node": "node-007",
+ "slurm_job": null,
+ "date": "2026-11-26 20:31"
+}

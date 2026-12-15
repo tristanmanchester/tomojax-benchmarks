@@ -1,0 +1,245 @@
+{
+ "case": {
+  "library": "tomocupy",
+  "method": "fourierrec",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "band16",
+  "gpus": 1,
+  "gpu_model": "v100s",
+  "params": [
+   [
+    "shift",
+    0.5
+   ]
+  ],
+  "id": "k11-52544-band16-tomocupy-fourierrec-pipeline-shift0.5-1xv100s"
+ },
+ "rep": 1,
+ "order_in_job": 8,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796747519.4211023,
+ "worker_exit_s": 14.58,
+ "node": "node-001",
+ "slurm_job": "job-035",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-013",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:32:14",
+ "gpu_use": [
+  {
+   "uuid": "device-013",
+   "peak_mib": 16360,
+   "time_util_mib": [
+    [
+     1796747519.457,
+     0,
+     0
+    ],
+    [
+     1796747519.959,
+     0,
+     0
+    ],
+    [
+     1796747520.46,
+     0,
+     0
+    ],
+    [
+     1796747520.961,
+     0,
+     314
+    ],
+    [
+     1796747521.462,
+     0,
+     2088
+    ],
+    [
+     1796747521.963,
+     0,
+     9590
+    ],
+    [
+     1796747522.465,
+     0,
+     9590
+    ],
+    [
+     1796747522.966,
+     0,
+     9626
+    ],
+    [
+     1796747523.467,
+     0,
+     9634
+    ],
+    [
+     1796747523.969,
+     0,
+     9634
+    ],
+    [
+     1796747524.47,
+     18,
+     9634
+    ],
+    [
+     1796747524.971,
+     18,
+     9634
+    ],
+    [
+     1796747525.472,
+     17,
+     9634
+    ],
+    [
+     1796747525.973,
+     18,
+     9634
+    ],
+    [
+     1796747526.475,
+     18,
+     9634
+    ],
+    [
+     1796747526.976,
+     2,
+     9634
+    ],
+    [
+     1796747527.477,
+     0,
+     12134
+    ],
+    [
+     1796747527.978,
+     1,
+     12794
+    ],
+    [
+     1796747528.479,
+     0,
+     12794
+    ],
+    [
+     1796747528.98,
+     3,
+     12798
+    ],
+    [
+     1796747529.481,
+     0,
+     15108
+    ],
+    [
+     1796747529.983,
+     2,
+     16360
+    ],
+    [
+     1796747530.484,
+     2,
+     16360
+    ],
+    [
+     1796747530.986,
+     0,
+     16360
+    ],
+    [
+     1796747531.487,
+     0,
+     16360
+    ],
+    [
+     1796747531.988,
+     100,
+     16360
+    ],
+    [
+     1796747532.491,
+     100,
+     16360
+    ],
+    [
+     1796747532.992,
+     64,
+     7032
+    ],
+    [
+     1796747533.494,
+     0,
+     0
+    ]
+   ],
+   "mean_util_pct": 12.5
+  }
+ ],
+ "input": "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 16.08,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-52544-band16-tomocupy-fourierrec-pipeline-shift0.5-1xv100s/rep1/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 0.285,
+    "pipeline": 13.581,
+    "sync": 0.057
+   },
+   "versions": {
+    "tomocupy": "1.1.0"
+   },
+   "notes": [],
+   "started_at": 1796747519.7060468,
+   "nsino_per_chunk": 8,
+   "command": "$W/agents/remeasure/envs/tomocupy/bin/tomocupy recon --file-name $W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5 --reconstruction-type full --reconstruction-algorithm fourierrec --rotation-axis 1277.6174 --fbp-filter ramp --start-row 1072 --end-row 1088 --save-format h5 --out-path-name $W/agents/remeasure/harness/volumes/k11-52544-band16-tomocupy-fourierrec-pipeline-shift0.5-1xv100s/w0/rec --logs-home $W/agents/remeasure/harness/runs/k11-52544-band16-tomocupy-fourierrec-pipeline-shift0.5-1xv100s/rep1/w0",
+   "durable_at": 1796747533.4144812,
+   "output_shape": [
+    16,
+    2560,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     13.581
+    ],
+    "sync": [
+     0.057
+    ]
+   },
+   "host_peak_gib": 4.24,
+   "finished_at": 1796747533.508483
+  }
+ ],
+ "split": "none",
+ "total_s": 13.99,
+ "stages": {
+  "startup": 0.285,
+  "pipeline": 13.581,
+  "sync": 0.057
+ },
+ "versions": {
+  "tomocupy": "1.1.0"
+ },
+ "host_peak_gib": 4.24
+}

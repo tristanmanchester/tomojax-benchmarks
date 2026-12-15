@@ -1,0 +1,22 @@
+[
+ {
+  "block": 2,
+  "job": "job-001",
+  "run": "joint-default",
+  "rep": 0,
+  "seconds": 302.2779044760391,
+  "tomopy": "1.15.3",
+  "ncore": "20",
+  "settings": {}
+ },
+ {
+  "block": 2,
+  "job": "job-001",
+  "run": "seq-default",
+  "rep": 0,
+  "seconds": 304.82116249622777,
+  "tomopy": "1.15.3",
+  "ncore": "20",
+  "settings": {}
+ }
+]

@@ -1,0 +1,32 @@
+{
+ "library": "tomojax",
+ "version": "1.0.0rc20",
+ "case": "lamino1024",
+ "task": "cgls",
+ "host": "node-002",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-029",
+ "cpus": "10",
+ "load_seconds": 2.1953836660832167,
+ "init_seconds": 2.2320841550827026,
+ "baseline_gib": 0.2674560546875,
+ "rows": [
+  {
+   "iterations": 20,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 171.19932269025594,
+   "gpu_peak_gib": 28.7713623046875,
+   "effective_iterations": 20.0,
+   "termination": "iteration_limit",
+   "early_stop": false,
+   "residual_recomputations": 0.0,
+   "placement": "{'devices': ('gpu:0',), 'strategy': 'resident', 'retries': {}}",
+   "error": 0.34441790205620426,
+   "error_fov": 0.32056073957115894
+  }
+ ],
+ "relax": null,
+ "warmup_seconds": 29.921404662076384
+}

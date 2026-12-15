@@ -1,0 +1,137 @@
+{
+ "case": {
+  "library": "tomocupy",
+  "method": "linerec",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "band256",
+  "gpus": 1,
+  "gpu_model": "v100s",
+  "params": [
+   [
+    "nsino",
+    64
+   ]
+  ],
+  "id": "k11-52544-band256-tomocupy-linerec-pipeline-nsino64-1xv100s"
+ },
+ "rep": 1,
+ "order_in_job": 32,
+ "status": "failed",
+ "exit_codes": [
+  1
+ ],
+ "launch_at": 1796801172.8565185,
+ "worker_exit_s": 7.61,
+ "node": "node-005",
+ "slurm_job": "job-043",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-002",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-09 07:26:20",
+ "gpu_use": [
+  {
+   "uuid": "device-002",
+   "peak_mib": 20372,
+   "time_util_mib": [
+    [
+     1796801172.922,
+     0,
+     0
+    ],
+    [
+     1796801173.423,
+     0,
+     0
+    ],
+    [
+     1796801173.924,
+     0,
+     0
+    ],
+    [
+     1796801174.425,
+     1,
+     316
+    ],
+    [
+     1796801174.926,
+     0,
+     20328
+    ],
+    [
+     1796801175.427,
+     0,
+     20328
+    ],
+    [
+     1796801175.928,
+     0,
+     20364
+    ],
+    [
+     1796801176.429,
+     0,
+     20372
+    ],
+    [
+     1796801176.93,
+     0,
+     20372
+    ],
+    [
+     1796801177.431,
+     16,
+     20372
+    ],
+    [
+     1796801177.932,
+     16,
+     20372
+    ],
+    [
+     1796801178.433,
+     16,
+     20372
+    ],
+    [
+     1796801178.934,
+     16,
+     20372
+    ],
+    [
+     1796801179.435,
+     0,
+     20372
+    ],
+    [
+     1796801179.961,
+     62,
+     0
+    ]
+   ],
+   "mean_util_pct": 8.5
+  }
+ ],
+ "input": "$W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 16.36,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": null,
+ "workers": [
+  null
+ ],
+ "split": "none",
+ "failure_reason": "GPU allocation failure"
+}

@@ -1,0 +1,85 @@
+{
+ "case": {
+  "library": "tomopy",
+  "method": "gridrec",
+  "mode": "staged",
+  "scan": "k11-52544",
+  "region": "band256",
+  "gpus": 0,
+  "gpu_model": "blackwell",
+  "params": [],
+  "id": "k11-52544-band256-tomopy-gridrec-staged-cpu-blackwell"
+ },
+ "rep": 1,
+ "order_in_job": 35,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796765972.5828567,
+ "worker_exit_s": 21.0,
+ "node": "node-004",
+ "slurm_job": "job-036",
+ "cpus": 40,
+ "gpus": [],
+ "date": "2026-12-08 21:39:53",
+ "gpu_use": [],
+ "input": "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 8.51,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-52544-band256-tomopy-gridrec-staged-cpu-blackwell/rep1/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 4.899,
+    "read": 4.036,
+    "correct": 2.03,
+    "recon": 8.835,
+    "write": 0.944
+   },
+   "versions": {
+    "tomopy": "1.15.3"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; CPU only, all allocated cores"
+   ],
+   "started_at": 1796765977.4815025,
+   "durable_at": 1796765993.3410118,
+   "band_times": {
+    "read": [
+     4.036
+    ],
+    "correct": [
+     2.03
+    ],
+    "recon": [
+     8.835
+    ],
+    "write": [
+     0.888,
+     0.056
+    ]
+   },
+   "host_peak_gib": 68.57,
+   "finished_at": 1796765993.4214404
+  }
+ ],
+ "split": "none",
+ "total_s": 20.76,
+ "stages": {
+  "startup": 4.899,
+  "read": 4.036,
+  "correct": 2.03,
+  "recon": 8.835,
+  "write": 0.944
+ },
+ "versions": {
+  "tomopy": "1.15.3"
+ },
+ "host_peak_gib": 68.57
+}

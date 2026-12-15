@@ -1,0 +1,1781 @@
+{
+ "cone512": {
+  "fdk": {
+   "tomojax": {
+    "warm": 0.6346253710798919,
+    "cold": 3.493421016726643,
+    "peak": 1.5526123046875,
+    "error": 0.1426372118455909,
+    "warm_range": [
+     0.6247965027578175,
+     0.6729934448376298
+    ]
+   },
+   "astra": {
+    "warm": 2.761577314697206,
+    "cold": 2.886587860994041,
+    "peak": 1.9276123046875,
+    "error": 0.14263478552235764,
+    "warm_range": [
+     2.752004415728152,
+     2.7964278566651046
+    ]
+   },
+   "tigre": {
+    "warm": 0.7625445639714599,
+    "cold": 0.86815395206213,
+    "peak": 0.8846435546875,
+    "error": 0.14263625973579028,
+    "warm_range": [
+     0.7475069193169475,
+     0.7736687790602446
+    ]
+   },
+   "leap": {
+    "warm": 1.597866915166378,
+    "cold": 1.6803324343636632,
+    "peak": 1.9217529296875,
+    "error": 0.12306368414872512,
+    "warm_range": [
+     1.5890976609662175,
+     1.6254863226786256
+    ]
+   },
+   "cil": {
+    "warm": 0.8149465341120958,
+    "cold": 1.3092753770761192,
+    "peak": 0.8768310546875,
+    "error": 0.16514586778408535,
+    "warm_range": [
+     0.8040853827260435,
+     0.8212062628008425
+    ]
+   }
+  },
+  "cgls": {
+   "tomojax": {
+    "seconds": 18.202813449781388,
+    "runs": 3,
+    "range": [
+     17.923548493999988,
+     18.291241075843573
+    ],
+    "peak": 8.3865966796875,
+    "error": 0.0744234921694928,
+    "best": {
+     "error": 0.0744234921694928,
+     "iterations": 20
+    }
+   },
+   "astra": {
+    "seconds": 23.189830428920686,
+    "runs": 3,
+    "range": [
+     23.176705894991755,
+     23.20017203129828
+    ],
+    "peak": 4.0213623046875,
+    "error": 0.07119626491332881,
+    "best": {
+     "error": 0.07119626491332881,
+     "iterations": 20
+    }
+   },
+   "tigre": {
+    "seconds": 59.662930018268526,
+    "runs": 3,
+    "range": [
+     58.91284220479429,
+     59.72835827199742
+    ],
+    "peak": 0.8846435546875,
+    "error": 0.07082932899490173,
+    "best": {
+     "error": 0.07082932899490173,
+     "iterations": 20
+    }
+   },
+   "leap": {
+    "seconds": 105.0842321999371,
+    "runs": 3,
+    "range": [
+     103.680395135656,
+     105.15651486767456
+    ],
+    "peak": 1.3631591796875,
+    "error": 0.0747699112245766,
+    "best": {
+     "error": 0.0747699112245766,
+     "iterations": 20
+    }
+   },
+   "cil": {
+    "seconds": 70.77968145301566,
+    "runs": 3,
+    "range": [
+     70.51961462479085,
+     70.81352573400363
+    ],
+    "peak": 0.8768310546875,
+    "error": 0.07356285911109883,
+    "best": {
+     "error": 0.07356285911109883,
+     "iterations": 20
+    }
+   }
+  },
+  "sirt": {
+   "tomojax-": {
+    "label": "TomoJAX (1.75, its default)",
+    "runs": 3,
+    "seconds": 44.283758838661015,
+    "peak": 5.3846435546875,
+    "error": 0.07063485901360622,
+    "best": {
+     "error": 0.05594497386736818,
+     "iterations": 100
+    }
+   },
+   "astra-relax1.75": {
+    "label": "ASTRA, Relaxation 1.75",
+    "runs": 3,
+    "seconds": 52.665850507095456,
+    "peak": 4.0213623046875,
+    "error": 0.07076632944490238,
+    "best": {
+     "error": 0.05542420831108682,
+     "iterations": 100
+    }
+   },
+   "astra-": {
+    "label": "ASTRA, default (1)",
+    "runs": 3,
+    "seconds": 52.63540438609198,
+    "peak": 4.0213623046875,
+    "error": 0.0962203694265069,
+    "best": {
+     "error": 0.05528082744292706,
+     "iterations": 200
+    }
+   },
+   "tigre-relax1.75": {
+    "label": "TIGRE, lmbda 1.75",
+    "runs": 3,
+    "seconds": 63.72079141298309,
+    "peak": 0.8846435546875,
+    "error": 0.12144169900598192,
+    "best": {
+     "error": 0.06092618628451448,
+     "iterations": 200
+    }
+   },
+   "tigre-": {
+    "label": "TIGRE, default (1)",
+    "runs": 3,
+    "seconds": 63.54847186617553,
+    "peak": 0.8846435546875,
+    "error": 0.16663525330652776,
+    "best": {
+     "error": 0.07748639038162883,
+     "iterations": 200
+    }
+   },
+   "leap-": {
+    "label": "LEAP (fixed 0.9)",
+    "runs": 3,
+    "seconds": 152.4298433670774,
+    "peak": 1.3631591796875,
+    "error": 0.08738607774577876,
+    "best": {
+     "error": 0.05372742476673178,
+     "iterations": 200
+    }
+   },
+   "cil-relax1.75": {
+    "label": "CIL, relaxation 1.75",
+    "runs": 3,
+    "seconds": 181.7634088601917,
+    "peak": 0.8768310546875,
+    "error": 0.07037571803241977,
+    "best": {
+     "error": 0.05517764246264347,
+     "iterations": 100
+    }
+   },
+   "cil-": {
+    "label": "CIL, default (1)",
+    "runs": 3,
+    "seconds": 177.01209223503247,
+    "peak": 0.8768310546875,
+    "error": 0.09577812801780154,
+    "best": {
+     "error": 0.05510059923942266,
+     "iterations": 200
+    }
+   }
+  },
+  "tomojax_default": {
+   "cgls": {
+    "seconds": 21.156596874352545,
+    "error": 0.07259781160840417,
+    "iterations": 38.0,
+    "termination": "held_out_prediction",
+    "acceleration": null,
+    "peak": 8.3865966796875,
+    "warm": true
+   },
+   "sirt": {
+    "seconds": 28.71442831493914,
+    "error": 0.05434166350456777,
+    "iterations": 31.0,
+    "termination": "projection_discrepancy",
+    "acceleration": true,
+    "peak": 8.3865966796875,
+    "warm": true
+   }
+  },
+  "equal_error": {
+   "cgls": {
+    "target": 0.0747699112245766,
+    "times": {
+     "tomojax-": {
+      "label": "TomoJAX",
+      "iterations": 19.851242224829694,
+      "seconds": 17.653097610394298,
+      "at_first_budget": false
+     },
+     "astra-": {
+      "label": "ASTRA",
+      "iterations": 18.782825508146487,
+      "seconds": 21.924861450722563,
+      "at_first_budget": false
+     },
+     "tigre-": {
+      "label": "TIGRE",
+      "iterations": 18.496969252462556,
+      "seconds": 54.98585783385553,
+      "at_first_budget": false
+     },
+     "leap-": {
+      "label": "LEAP",
+      "iterations": 20.0,
+      "seconds": 103.30837446730584,
+      "at_first_budget": false
+     },
+     "cil-": {
+      "label": "CIL",
+      "iterations": 19.49225680794344,
+      "seconds": 68.88501227634936,
+      "at_first_budget": false
+     }
+    },
+    "tightest_shared": {
+     "target": 0.0744234921694928,
+     "times": {
+      "tomojax-": {
+       "label": "TomoJAX",
+       "iterations": 20.0,
+       "seconds": 17.78028647089377,
+       "at_first_budget": false
+      },
+      "astra-": {
+       "label": "ASTRA",
+       "iterations": 18.898239813726,
+       "seconds": 22.038199769621798,
+       "at_first_budget": false
+      },
+      "tigre-": {
+       "label": "TIGRE",
+       "iterations": 18.62588721662098,
+       "seconds": 55.3596761417831,
+       "at_first_budget": false
+      },
+      "cil-": {
+       "label": "CIL",
+       "iterations": 19.637133506854376,
+       "seconds": 69.36765029253306,
+       "at_first_budget": false
+      }
+     }
+    }
+   },
+   "sirt": {
+    "target": 0.06092618628451448,
+    "times": {
+     "tomojax-": {
+      "label": "TomoJAX (1.75, its default)",
+      "iterations": 81.70864720876244,
+      "seconds": 71.12759735405123,
+      "at_first_budget": false
+     },
+     "astra-relax1.75": {
+      "label": "ASTRA, Relaxation 1.75",
+      "iterations": 80.63432055166957,
+      "seconds": 82.64660047565715,
+      "at_first_budget": false
+     },
+     "astra-": {
+      "label": "ASTRA, default (1)",
+      "iterations": 146.6497699499215,
+      "seconds": 147.62460628637533,
+      "at_first_budget": false
+     },
+     "tigre-relax1.75": {
+      "label": "TIGRE, lmbda 1.75",
+      "iterations": 200.0,
+      "seconds": 247.5037346240133,
+      "at_first_budget": false
+     },
+     "tigre-": null,
+     "leap-": {
+      "label": "LEAP (fixed 0.9)",
+      "iterations": 99.08917045507926,
+      "seconds": 302.6554723858544,
+      "at_first_budget": false
+     },
+     "cil-relax1.75": {
+      "label": "CIL, relaxation 1.75",
+      "iterations": 79.63232243506175,
+      "seconds": 283.4813126453233,
+      "at_first_budget": false
+     },
+     "cil-": {
+      "label": "CIL, default (1)",
+      "iterations": 144.10867351783372,
+      "seconds": 493.6206108358044,
+      "at_first_budget": false
+     }
+    },
+    "tightest_shared": {
+     "target": 0.05594497386736818,
+     "times": {
+      "tomojax-": {
+       "label": "TomoJAX (1.75, its default)",
+       "iterations": 100.0,
+       "seconds": 86.77447771234438,
+       "at_first_budget": false
+      },
+      "astra-relax1.75": {
+       "label": "ASTRA, Relaxation 1.75",
+       "iterations": 98.08645751885592,
+       "seconds": 99.77150742692126,
+       "at_first_budget": false
+      },
+      "astra-": {
+       "label": "ASTRA, default (1)",
+       "iterations": 193.4476280566831,
+       "seconds": 193.6637977215115,
+       "at_first_budget": false
+      },
+      "leap-": {
+       "label": "LEAP (fixed 0.9)",
+       "iterations": 166.02610541242396,
+       "seconds": 503.8996332751908,
+       "at_first_budget": false
+      },
+      "cil-relax1.75": {
+       "label": "CIL, relaxation 1.75",
+       "iterations": 97.16167342592908,
+       "seconds": 343.3722077396661,
+       "at_first_budget": false
+      },
+      "cil-": {
+       "label": "CIL, default (1)",
+       "iterations": 191.5425403583547,
+       "seconds": 654.155118245962,
+       "at_first_budget": false
+      }
+     }
+    }
+   },
+   "fista": {
+    "target": 0.06393601868261575,
+    "times": {
+     "tomojax-": {
+      "label": "TomoJAX",
+      "iterations": 24.304058081070526,
+      "seconds": 40.15347139854586,
+      "at_first_budget": false
+     },
+     "tigre-": {
+      "label": "TIGRE",
+      "iterations": 25.0,
+      "seconds": 399.4392976728268,
+      "at_first_budget": false
+     },
+     "cil-": {
+      "label": "CIL",
+      "iterations": 24.035878036973156,
+      "seconds": 1059.292248862725,
+      "at_first_budget": false
+     }
+    },
+    "tightest_shared": {
+     "target": 0.024123169281924463,
+     "times": {
+      "tomojax-": {
+       "label": "TomoJAX",
+       "iterations": 55.98601936590693,
+       "seconds": 72.60261766198305,
+       "at_first_budget": false
+      },
+      "cil-": {
+       "label": "CIL",
+       "iterations": 50.0,
+       "seconds": 2202.741330051329,
+       "at_first_budget": false
+      }
+     }
+    }
+   }
+  }
+ },
+ "cone1024": {
+  "fdk": {
+   "tomojax": {
+    "warm": 5.618815979920328,
+    "cold": 8.336503959260881,
+    "peak": 9.2264404296875,
+    "error": 0.1902061063414846,
+    "warm_range": [
+     5.5830520847812295,
+     5.681005763821304
+    ]
+   },
+   "astra": {
+    "warm": 24.617955207359046,
+    "cold": 24.743838819209486,
+    "peak": 13.1502685546875,
+    "error": 0.19020274534003995,
+    "warm_range": [
+     24.516898840200156,
+     25.145773952361196
+    ]
+   },
+   "tigre": {
+    "warm": 7.495896390173584,
+    "cold": 7.721935711335391,
+    "peak": 4.5877685546875,
+    "error": 0.19020573783743805,
+    "warm_range": [
+     7.470144641119987,
+     7.554777089972049
+    ]
+   },
+   "leap": {
+    "warm": 17.953243969008327,
+    "cold": 17.998041993938386,
+    "peak": 13.1209716796875,
+    "error": 0.16030435840110516,
+    "warm_range": [
+     17.875854479148984,
+     18.02368221990764
+    ]
+   },
+   "cil": {
+    "warm": 9.351800730917603,
+    "cold": 10.143587880767882,
+    "peak": 4.5916748046875,
+    "error": 0.20759313331408275,
+    "warm_range": [
+     9.270891000051051,
+     9.442770509049296
+    ]
+   }
+  },
+  "cgls": {
+   "tomojax": {
+    "seconds": 289.8939725519158,
+    "runs": 3,
+    "range": [
+     289.4940955140628,
+     290.2693443209864
+    ],
+    "peak": 24.5174560546875,
+    "error": 0.06863445363602048,
+    "best": {
+     "error": 0.06863445363602048,
+     "iterations": 20
+    }
+   },
+   "astra": {
+    "seconds": 368.8238503970206,
+    "runs": 3,
+    "range": [
+     367.41212787805125,
+     369.0415672645904
+    ],
+    "peak": 29.9393310546875,
+    "error": 0.0683335099705986,
+    "best": {
+     "error": 0.0683335099705986,
+     "iterations": 20
+    }
+   },
+   "tigre": {
+    "seconds": 663.413594270125,
+    "runs": 3,
+    "range": [
+     660.7063986812718,
+     671.9279534048401
+    ],
+    "peak": 4.5877685546875,
+    "error": 0.0676191681883962,
+    "best": {
+     "error": 0.0676191681883962,
+     "iterations": 20
+    }
+   },
+   "leap": {
+    "seconds": 1094.4372711861506,
+    "runs": 1,
+    "range": [
+     1094.4372711861506,
+     1094.4372711861506
+    ],
+    "peak": 8.7147216796875,
+    "error": 0.0667286606820423,
+    "best": {
+     "error": 0.0667286606820423,
+     "iterations": 20
+    }
+   },
+   "cil": {
+    "seconds": 1007.8630602848716,
+    "runs": 1,
+    "range": [
+     1007.8630602848716,
+     1007.8630602848716
+    ],
+    "peak": 4.5916748046875,
+    "error": 0.06805553742460092,
+    "best": {
+     "error": 0.06805553742460092,
+     "iterations": 20
+    }
+   }
+  },
+  "sirt": {
+   "tomojax-": {
+    "label": "TomoJAX (1.75, its default)",
+    "runs": 1,
+    "seconds": 712.9146684780717,
+    "peak": 24.5174560546875,
+    "error": 0.07487920289951801,
+    "best": {
+     "error": 0.07487920289951801,
+     "iterations": 50
+    }
+   },
+   "astra-relax1.75": {
+    "label": "ASTRA, Relaxation 1.75",
+    "runs": 1,
+    "seconds": 859.1306258980185,
+    "peak": 29.9393310546875,
+    "error": 0.07508450728631953,
+    "best": {
+     "error": 0.07508450728631953,
+     "iterations": 50
+    }
+   },
+   "astra-": {
+    "label": "ASTRA, default (1)",
+    "runs": 1,
+    "seconds": 858.833631509915,
+    "peak": 29.9393310546875,
+    "error": 0.10089279685327093,
+    "best": {
+     "error": 0.10089279685327093,
+     "iterations": 50
+    }
+   },
+   "tigre-relax1.75": {
+    "label": "TIGRE, lmbda 1.75",
+    "runs": 1,
+    "seconds": 783.8236939818598,
+    "peak": 4.5877685546875,
+    "error": 0.125680938346738,
+    "best": {
+     "error": 0.125680938346738,
+     "iterations": 50
+    }
+   },
+   "tigre-": {
+    "label": "TIGRE, default (1)",
+    "runs": 1,
+    "seconds": 774.6045295591466,
+    "peak": 4.5877685546875,
+    "error": 0.17021962011469016,
+    "best": {
+     "error": 0.17021962011469016,
+     "iterations": 50
+    }
+   },
+   "leap-": {
+    "label": "LEAP (fixed 0.9)",
+    "runs": 1,
+    "seconds": 1960.3422841229476,
+    "peak": 8.7147216796875,
+    "error": 0.09235249732523294,
+    "best": {
+     "error": 0.09235249732523294,
+     "iterations": 50
+    }
+   },
+   "cil-relax1.75": {
+    "label": "CIL, relaxation 1.75",
+    "runs": 1,
+    "seconds": 2555.9150143759325,
+    "peak": 4.5916748046875,
+    "error": 0.07476372336441797,
+    "best": {
+     "error": 0.07476372336441797,
+     "iterations": 50
+    }
+   },
+   "cil-": {
+    "label": "CIL, default (1)",
+    "runs": 1,
+    "seconds": 2505.526310286019,
+    "peak": 4.5916748046875,
+    "error": 0.10049927797164786,
+    "best": {
+     "error": 0.10049927797164786,
+     "iterations": 50
+    }
+   }
+  },
+  "tomojax_default": {
+   "cgls": {
+    "seconds": 364.8191598649137,
+    "error": 0.06887010871882362,
+    "iterations": 40.0,
+    "termination": "held_out_prediction",
+    "acceleration": null,
+    "peak": 24.3944091796875,
+    "warm": false
+   },
+   "sirt": {
+    "seconds": 1316.6553251952864,
+    "error": 0.05185319446328013,
+    "iterations": 39.0,
+    "termination": "projection_discrepancy",
+    "acceleration": true,
+    "peak": 15.0096435546875,
+    "warm": false
+   }
+  },
+  "equal_error": {
+   "cgls": {
+    "target": 0.06863445363602048,
+    "times": {
+     "tomojax-": {
+      "label": "TomoJAX",
+      "iterations": 20.0,
+      "seconds": 290.1636815839447,
+      "at_first_budget": false
+     },
+     "astra-": {
+      "label": "ASTRA",
+      "iterations": 19.852015935233307,
+      "seconds": 365.350007156553,
+      "at_first_budget": false
+     },
+     "tigre-": {
+      "label": "TIGRE",
+      "iterations": 19.3924932902386,
+      "seconds": 648.3663838423381,
+      "at_first_budget": false
+     },
+     "leap-": {
+      "label": "LEAP",
+      "iterations": 17.837770886064316,
+      "seconds": 1013.3625779401666,
+      "at_first_budget": false
+     },
+     "cil-": {
+      "label": "CIL",
+      "iterations": 19.635180527873057,
+      "seconds": 992.1477380865958,
+      "at_first_budget": false
+     }
+    }
+   },
+   "sirt": {
+    "target": 0.125680938346738,
+    "times": {
+     "tomojax-": {
+      "label": "TomoJAX (1.75, its default)",
+      "iterations": 19.439987795659192,
+      "seconds": 289.37165377740143,
+      "at_first_budget": false
+     },
+     "astra-relax1.75": {
+      "label": "ASTRA, Relaxation 1.75",
+      "iterations": 19.589062682123988,
+      "seconds": 359.1200015870441,
+      "at_first_budget": false
+     },
+     "astra-": {
+      "label": "ASTRA, default (1)",
+      "iterations": 33.68066687248114,
+      "seconds": 590.6029613261852,
+      "at_first_budget": false
+     },
+     "tigre-relax1.75": {
+      "label": "TIGRE, lmbda 1.75",
+      "iterations": 50.0,
+      "seconds": 775.6101188301109,
+      "at_first_budget": false
+     },
+     "tigre-": null,
+     "leap-": {
+      "label": "LEAP (fixed 0.9)",
+      "iterations": 28.50971498204582,
+      "seconds": 1119.3398533847537,
+      "at_first_budget": false
+     },
+     "cil-relax1.75": {
+      "label": "CIL, relaxation 1.75",
+      "iterations": 19.429086640529135,
+      "seconds": 1078.2068132448194,
+      "at_first_budget": false
+     },
+     "cil-": {
+      "label": "CIL, default (1)",
+      "iterations": 33.39787615022823,
+      "seconds": 1696.6596073474416,
+      "at_first_budget": false
+     }
+    },
+    "tightest_shared": {
+     "target": 0.07487920289951801,
+     "times": {
+      "tomojax-": {
+       "label": "TomoJAX (1.75, its default)",
+       "iterations": 50.0,
+       "seconds": 713.796425646171,
+       "at_first_budget": false
+      },
+      "cil-relax1.75": {
+       "label": "CIL, relaxation 1.75",
+       "iterations": 49.88426845941791,
+       "seconds": 2558.263441688521,
+       "at_first_budget": false
+      }
+     }
+    }
+   }
+  }
+ },
+ "walnut": {
+  "fdk": {
+   "tomojax": {
+    "warm": 1.4561502458527684,
+    "cold": 4.489591358229518,
+    "peak": 1.4783935546875,
+    "error": 0.08665797170827907,
+    "warm_range": [
+     1.420829489827156,
+     1.4746501483023167
+    ]
+   },
+   "astra": {
+    "warm": 4.0040272930637,
+    "cold": 4.116493710316718,
+    "peak": 3.3240966796875,
+    "error": 0.10210781176092984,
+    "warm_range": [
+     3.9632807350717485,
+     4.0263626468367875
+    ]
+   },
+   "leap": {
+    "warm": 3.0063732168637216,
+    "cold": 3.120277263689786,
+    "peak": 3.3006591796875,
+    "error": 0.08641134069681342,
+    "warm_range": [
+     2.9815607499331236,
+     3.0223480528220534
+    ]
+   }
+  },
+  "cgls": {
+   "tomojax": {
+    "seconds": 61.266165086999536,
+    "runs": 3,
+    "range": [
+     61.21167979715392,
+     61.269208405166864
+    ],
+    "peak": 10.4393310546875,
+    "error": 0.04999963713941682,
+    "best": {
+     "error": 0.04999963713941682,
+     "iterations": 20
+    }
+   },
+   "astra": {
+    "seconds": 57.71667631017044,
+    "runs": 3,
+    "range": [
+     57.65182972000912,
+     57.80112224072218
+    ],
+    "peak": 6.7811279296875,
+    "error": 0.09794542870170182,
+    "best": {
+     "error": 0.03262137678525472,
+     "iterations": 40
+    }
+   },
+   "tigre": {
+    "seconds": 118.3081366121769,
+    "runs": 3,
+    "range": [
+     118.11828169319779,
+     118.41132735507563
+    ],
+    "peak": 0.8221435546875,
+    "error": 0.06113680215071209,
+    "best": {
+     "error": 0.04164213784912913,
+     "iterations": 40
+    }
+   },
+   "leap": {
+    "seconds": 163.24313337123021,
+    "runs": 3,
+    "range": [
+     161.19758784305304,
+     164.32481916621327
+    ],
+    "peak": 2.0526123046875,
+    "error": 0.041376843113518594,
+    "best": {
+     "error": 0.041376843113518594,
+     "iterations": 20
+    }
+   },
+   "cil": {
+    "seconds": 79.27594619709998,
+    "runs": 3,
+    "range": [
+     79.18991222418845,
+     79.29474302893505
+    ],
+    "peak": 3.3162841796875,
+    "error": 0.09430928345031814,
+    "best": {
+     "error": 0.03288519218913077,
+     "iterations": 40
+    }
+   }
+  },
+  "sirt": {
+   "tomojax-": {
+    "label": "TomoJAX (1.75, its default)",
+    "runs": 3,
+    "seconds": 148.86320291180164,
+    "peak": 6.4373779296875,
+    "error": 0.15462449442943704,
+    "best": {
+     "error": 0.05215464567098511,
+     "iterations": 200
+    }
+   },
+   "astra-relax1.75": {
+    "label": "ASTRA, Relaxation 1.75",
+    "runs": 3,
+    "seconds": 135.97023292491212,
+    "peak": 6.7811279296875,
+    "error": 0.15554957024063537,
+    "best": {
+     "error": 0.054055818719829674,
+     "iterations": 200
+    }
+   },
+   "astra-": {
+    "label": "ASTRA, default (1)",
+    "runs": 3,
+    "seconds": 135.86913310689852,
+    "peak": 6.7811279296875,
+    "error": 0.22216476592761653,
+    "best": {
+     "error": 0.08802215908478535,
+     "iterations": 200
+    }
+   },
+   "tigre-relax1.75": {
+    "label": "TIGRE, lmbda 1.75",
+    "runs": 3,
+    "seconds": 127.70873502735049,
+    "peak": 0.8221435546875,
+    "error": 0.29082165475738836,
+    "best": {
+     "error": 0.1237785427556313,
+     "iterations": 200
+    }
+   },
+   "tigre-": {
+    "label": "TIGRE, default (1)",
+    "runs": 3,
+    "seconds": 127.39246499259025,
+    "peak": 0.8221435546875,
+    "error": 0.38138975491777877,
+    "best": {
+     "error": 0.178060749310271,
+     "iterations": 200
+    }
+   },
+   "leap-": {
+    "label": "LEAP (fixed 0.9)",
+    "runs": 3,
+    "seconds": 265.948503321968,
+    "peak": 2.0526123046875,
+    "error": 0.1654366867062816,
+    "best": {
+     "error": 0.061866796008039536,
+     "iterations": 200
+    }
+   },
+   "cil-relax1.75": {
+    "label": "CIL, relaxation 1.75",
+    "runs": 3,
+    "seconds": 206.41014273790643,
+    "peak": 3.3162841796875,
+    "error": 0.15554957147509607,
+    "best": {
+     "error": 0.0540558141114521,
+     "iterations": 200
+    }
+   },
+   "cil-": {
+    "label": "CIL, default (1)",
+    "runs": 3,
+    "seconds": 199.28075637994334,
+    "peak": 3.3162841796875,
+    "error": 0.222164767654714,
+    "best": {
+     "error": 0.08802215912811633,
+     "iterations": 200
+    }
+   }
+  },
+  "tomojax_default": {
+   "cgls": {
+    "seconds": 113.95029814494774,
+    "error": 0.040241832949717705,
+    "iterations": 64.0,
+    "termination": "held_out_prediction",
+    "acceleration": null,
+    "peak": 10.4393310546875,
+    "warm": true
+   },
+   "sirt": {
+    "seconds": 148.9005413968116,
+    "error": 0.037328649979637966,
+    "iterations": 50.0,
+    "termination": "iteration_limit",
+    "acceleration": true,
+    "peak": 10.4393310546875,
+    "warm": true
+   }
+  },
+  "equal_error": {
+   "cgls": {
+    "target": 0.04999963713941682,
+    "times": {
+     "tomojax-": {
+      "label": "TomoJAX",
+      "iterations": 20.0,
+      "seconds": 58.176169517915696,
+      "at_first_budget": false
+     },
+     "astra-": {
+      "label": "ASTRA",
+      "iterations": 32.23155592261598,
+      "seconds": 87.3834133218534,
+      "at_first_budget": false
+     },
+     "tigre-": {
+      "label": "TIGRE",
+      "iterations": 30.473828932663338,
+      "seconds": 171.21321793446683,
+      "at_first_budget": false
+     },
+     "leap-": {
+      "label": "LEAP",
+      "iterations": 18.373135006663464,
+      "seconds": 145.61155896315142,
+      "at_first_budget": false
+     },
+     "cil-": {
+      "label": "CIL",
+      "iterations": 32.04612159260182,
+      "seconds": 121.4930526374462,
+      "at_first_budget": false
+     }
+    }
+   },
+   "sirt": {
+    "target": 0.1237785427556313,
+    "times": {
+     "tomojax-": {
+      "label": "TomoJAX (1.75, its default)",
+      "iterations": 73.4941619649787,
+      "seconds": 206.8726455684872,
+      "at_first_budget": false
+     },
+     "astra-relax1.75": {
+      "label": "ASTRA, Relaxation 1.75",
+      "iterations": 74.34791693402252,
+      "seconds": 194.76770118335867,
+      "at_first_budget": false
+     },
+     "astra-": {
+      "label": "ASTRA, default (1)",
+      "iterations": 130.0035029660787,
+      "seconds": 336.50945450255733,
+      "at_first_budget": false
+     },
+     "tigre-relax1.75": {
+      "label": "TIGRE, lmbda 1.75",
+      "iterations": 200.0,
+      "seconds": 483.085258346051,
+      "at_first_budget": false
+     },
+     "tigre-": null,
+     "leap-": {
+      "label": "LEAP (fixed 0.9)",
+      "iterations": 83.54414048889339,
+      "seconds": 424.38974521297024,
+      "at_first_budget": false
+     },
+     "cil-relax1.75": {
+      "label": "CIL, relaxation 1.75",
+      "iterations": 74.34791767696456,
+      "seconds": 295.2345596982416,
+      "at_first_budget": false
+     },
+     "cil-": {
+      "label": "CIL, default (1)",
+      "iterations": 130.0035041874469,
+      "seconds": 493.815353962248,
+      "at_first_budget": false
+     }
+    },
+    "tightest_shared": {
+     "target": 0.0540558141114521,
+     "times": {
+      "tomojax-": {
+       "label": "TomoJAX (1.75, its default)",
+       "iterations": 194.16164796374392,
+       "seconds": 536.7793880648994,
+       "at_first_budget": false
+      },
+      "cil-relax1.75": {
+       "label": "CIL, relaxation 1.75",
+       "iterations": 200.0,
+       "seconds": 768.8819825430401,
+       "at_first_budget": false
+      }
+     }
+    }
+   }
+  }
+ },
+ "lamino512": {
+  "fdk": {
+   "tomojax": {
+    "warm": 0.3678829502314329,
+    "cold": 2.9483944540843368,
+    "peak": 0.5740966796875,
+    "error": 0.7113736687117138,
+    "warm_range": [
+     0.36415281938388944,
+     0.37404661625623703
+    ]
+   }
+  },
+  "cgls": {
+   "tomojax": {
+    "seconds": 11.279737622942775,
+    "runs": 3,
+    "range": [
+     11.21947946259752,
+     11.313551298342645
+    ],
+    "peak": 3.9725341796875,
+    "error": 0.3203242704240855,
+    "best": {
+     "error": 0.3203242704240855,
+     "iterations": 20
+    }
+   },
+   "astra": {
+    "seconds": 15.464462354779243,
+    "runs": 3,
+    "range": [
+     15.441655797883868,
+     15.506677822209895
+    ],
+    "peak": 3.7596435546875,
+    "error": 0.3187070201060891,
+    "best": {
+     "error": 0.3157444401744624,
+     "iterations": 40
+    }
+   }
+  },
+  "sirt": {
+   "tomojax-": {
+    "label": "TomoJAX (1.75, its default)",
+    "runs": 3,
+    "seconds": 23.314857807941735,
+    "peak": 3.3143310546875,
+    "error": 0.3352592263903417,
+    "best": {
+     "error": 0.2541754776466624,
+     "iterations": 400
+    }
+   },
+   "astra-relax1.75": {
+    "label": "ASTRA, Relaxation 1.75",
+    "runs": 3,
+    "seconds": 36.046381026972085,
+    "peak": 3.7596435546875,
+    "error": 0.33511392915076715,
+    "best": {
+     "error": 0.2512332557266289,
+     "iterations": 400
+    }
+   },
+   "astra-": {
+    "label": "ASTRA, default (1)",
+    "runs": 3,
+    "seconds": 36.12295951414853,
+    "peak": 3.7596435546875,
+    "error": 0.3897982634732724,
+    "best": {
+     "error": 0.2532780826537778,
+     "iterations": 400
+    }
+   }
+  },
+  "tomojax_default": {
+   "cgls": {
+    "seconds": 16.142196413129568,
+    "error": 0.31755937472916207,
+    "iterations": 50.0,
+    "termination": "held_out_prediction",
+    "acceleration": null,
+    "peak": 5.5408935546875,
+    "warm": true
+   },
+   "sirt": {
+    "seconds": 20.187065643724054,
+    "error": 0.25256541490660284,
+    "iterations": 42.0,
+    "termination": "projection_discrepancy",
+    "acceleration": true,
+    "peak": 3.3631591796875,
+    "warm": true
+   }
+  },
+  "equal_error": {
+   "cgls": {
+    "target": 0.3203242704240855,
+    "times": {
+     "tomojax-": {
+      "label": "TomoJAX",
+      "iterations": 20.0,
+      "seconds": 11.500073812901974,
+      "at_first_budget": false
+     },
+     "astra-": {
+      "label": "ASTRA",
+      "iterations": 19.809715209153453,
+      "seconds": 15.316924035833075,
+      "at_first_budget": false
+     }
+    }
+   },
+   "sirt": {
+    "target": 0.2541754776466624,
+    "times": {
+     "tomojax-": {
+      "label": "TomoJAX (1.75, its default)",
+      "iterations": 400.0,
+      "seconds": 179.8385085943155,
+      "at_first_budget": false
+     },
+     "astra-relax1.75": {
+      "label": "ASTRA, Relaxation 1.75",
+      "iterations": 247.56668208805758,
+      "seconds": 171.73894483966444,
+      "at_first_budget": false
+     },
+     "astra-": {
+      "label": "ASTRA, default (1)",
+      "iterations": 391.00900907517274,
+      "seconds": 270.3366142379864,
+      "at_first_budget": false
+     }
+    }
+   }
+  }
+ },
+ "lamino1024": {
+  "fdk": {
+   "tomojax": {
+    "warm": 4.653644662350416,
+    "cold": 7.075065864715725,
+    "peak": 2.3592529296875,
+    "error": 0.7126423760046467,
+    "warm_range": [
+     4.62819976080209,
+     4.679791534785181
+    ]
+   }
+  },
+  "cgls": {
+   "tomojax": {
+    "seconds": 171.19932269025594,
+    "runs": 3,
+    "range": [
+     171.0888566300273,
+     171.3402902400121
+    ],
+    "peak": 28.7713623046875,
+    "error": 0.32056073957115894,
+    "best": {
+     "error": 0.32056073957115894,
+     "iterations": 20
+    }
+   },
+   "astra": {
+    "seconds": 238.17330315569416,
+    "runs": 3,
+    "range": [
+     238.13388964394107,
+     238.21958564128727
+    ],
+    "peak": 27.9158935546875,
+    "error": 0.3197101786952508,
+    "best": {
+     "error": 0.3197101786952508,
+     "iterations": 20
+    }
+   }
+  },
+  "sirt": {
+   "tomojax-": {
+    "label": "TomoJAX (1.75, its default)",
+    "runs": 1,
+    "seconds": 364.4083198569715,
+    "peak": 24.1737060546875,
+    "error": 0.33726117409016876,
+    "best": {
+     "error": 0.33726117409016876,
+     "iterations": 50
+    }
+   },
+   "astra-relax1.75": {
+    "label": "ASTRA, Relaxation 1.75",
+    "runs": 1,
+    "seconds": 566.4308888241649,
+    "peak": 27.9158935546875,
+    "error": 0.33713929385735547,
+    "best": {
+     "error": 0.33713929385735547,
+     "iterations": 50
+    }
+   },
+   "astra-": {
+    "label": "ASTRA, default (1)",
+    "runs": 1,
+    "seconds": 566.3039104533382,
+    "peak": 27.9158935546875,
+    "error": 0.39080890574648974,
+    "best": {
+     "error": 0.39080890574648974,
+     "iterations": 50
+    }
+   }
+  },
+  "tomojax_default": {},
+  "equal_error": {
+   "cgls": {
+    "target": 0.32056073957115894,
+    "times": {
+     "tomojax-": {
+      "label": "TomoJAX",
+      "iterations": 20.0,
+      "seconds": 166.6521577280946,
+      "at_first_budget": false
+     },
+     "astra-": {
+      "label": "ASTRA",
+      "iterations": 19.61010931878523,
+      "seconds": 233.93214035128602,
+      "at_first_budget": false
+     }
+    }
+   },
+   "sirt": {
+    "target": 0.33726117409016876,
+    "times": {
+     "tomojax-": {
+      "label": "TomoJAX (1.75, its default)",
+      "iterations": 50.0,
+      "seconds": 352.56478219712153,
+      "at_first_budget": false
+     },
+     "astra-relax1.75": {
+      "label": "ASTRA, Relaxation 1.75",
+      "iterations": 49.93932996077258,
+      "seconds": 565.9392584069598,
+      "at_first_budget": false
+     },
+     "astra-": null
+    }
+   }
+  }
+ },
+ "adjoint": {
+  "tomojax": {
+   "cone512": {
+    "positive": [
+     1.774607515597764e-11
+    ],
+    "gaussian": [
+     2.261556108685606e-06,
+     1.2359165185185676e-06,
+     6.329411348916102e-08
+    ]
+   },
+   "cone1024": {
+    "positive": [
+     1.425398983640166e-11
+    ],
+    "gaussian": [
+     3.212473670266668e-07,
+     3.7605946656188796e-08,
+     8.219387985994264e-07
+    ]
+   },
+   "walnut": {
+    "positive": [
+     4.335836240028526e-11
+    ],
+    "gaussian": [
+     4.786389278573959e-07,
+     1.0300495134772272e-07,
+     8.39027042402778e-07
+    ]
+   },
+   "lamino512": {
+    "positive": [
+     1.8107170992175962e-10
+    ],
+    "gaussian": [
+     5.692148631561151e-07,
+     1.9947283590960635e-06,
+     1.568968358550596e-05
+    ]
+   }
+  },
+  "astra": {
+   "cone512": {
+    "positive": [
+     0.01893685993963935
+    ],
+    "gaussian": [
+     0.33259112178824285,
+     0.3531662689285996,
+     0.07725571079927317
+    ]
+   },
+   "cone1024": {
+    "positive": [
+     0.018919716753315687
+    ],
+    "gaussian": [
+     0.18852980607140601,
+     0.06253182133263344,
+     0.017730534810661298
+    ]
+   },
+   "walnut": {
+    "positive": [
+     0.044605778749216875
+    ],
+    "gaussian": [
+     0.25253629517834003,
+     1.0778239035179393,
+     0.462742373852974
+    ]
+   },
+   "lamino512": {
+    "positive": [
+     1.131849393848446e-06
+    ],
+    "gaussian": [
+     0.18053456480646526,
+     0.19151326215635964,
+     1.2115736946394495
+    ]
+   }
+  },
+  "tigre": {
+   "cone512": {
+    "positive": [
+     7.846210460939365e-07
+    ],
+    "gaussian": [
+     1.37385549135324,
+     1.0973473385359998,
+     0.031089421205668065
+    ]
+   },
+   "cone1024": {
+    "positive": [
+     4.0996415525065556e-07
+    ],
+    "gaussian": [
+     0.3737349002221739,
+     0.055752305156602025,
+     0.3798421746858738
+    ]
+   },
+   "walnut": {
+    "positive": [
+     5.47082343522464e-07
+    ],
+    "gaussian": [
+     0.41675176039944783,
+     0.9065713240322739,
+     0.5113880797947493
+    ]
+   }
+  },
+  "leap": {
+   "cone512": {
+    "positive": [
+     0.0013063028737598146
+    ],
+    "gaussian": [
+     0.24580920251568614,
+     0.669841746095652,
+     0.07198028949259476
+    ]
+   },
+   "cone1024": {
+    "positive": [
+     0.0006126966056207816
+    ],
+    "gaussian": [
+     0.21293751918158255,
+     0.010250978397201778,
+     0.11598825541610627
+    ]
+   },
+   "walnut": {
+    "positive": [
+     0.0003099178854870121
+    ],
+    "gaussian": [
+     0.07072189644002268,
+     0.25314062866653625,
+     0.05409347279556742
+    ]
+   }
+  },
+  "cil": {
+   "cone512": {
+    "positive": [
+     1.7635139462977097e-07
+    ],
+    "gaussian": [
+     0.673029315397864,
+     0.3695739618342644,
+     0.15896788884371058
+    ]
+   },
+   "cone1024": {
+    "positive": [
+     1.60843796476831e-06
+    ],
+    "gaussian": [
+     0.13497495248499095,
+     0.0017407373339545292,
+     0.007991368613988081
+    ]
+   },
+   "walnut": {
+    "positive": [
+     0.044605778749216875
+    ],
+    "gaussian": [
+     0.25253629517834003,
+     1.0778239035179393,
+     0.462742373852974
+    ]
+   }
+  }
+ },
+ "tv": {
+  "par512": {
+   "auto": 3.889101466669662e-06,
+   "errors": {
+    "0.1": [
+     0.15030145650221338,
+     10.909891810268164
+    ],
+    "0.2": [
+     0.11282972948740379,
+     10.529464041814208
+    ],
+    "0.5": [
+     0.045852132131851686,
+     10.664927652105689
+    ],
+    "1.0": [
+     0.026980717452698363,
+     10.665930136106908
+    ],
+    "2.0": [
+     0.02350255387549199,
+     10.8250179332681
+    ],
+    "5.0": [
+     0.02521432212301063,
+     10.744714205153286
+    ],
+    "10.0": [
+     0.030427615069491994,
+     10.729372797068208
+    ]
+   },
+   "best_factor": 2.0,
+   "default": {
+    "method": "fista",
+    "call": 0,
+    "cold": true,
+    "seconds": 38.409863967914134,
+    "gpu_peak_gib": 1.8787841796875,
+    "effective_iterations": 200.0,
+    "termination": "iteration_limit",
+    "resolved_tv_weight": 3.889101466669662e-06,
+    "effective_tv_weight": 0.34389641880989075,
+    "early_stop": false,
+    "placement": "{'devices': ('gpu:0',), 'strategy': 'slabbed', 'retries': {}}",
+    "error": 0.026169515714614327,
+    "error_fov": 0.026168512747782365
+   }
+  },
+  "lamino512": {
+   "auto": 1.7406419468306268e-06,
+   "errors": {
+    "0.1": [
+     0.2582077894960657,
+     58.237394698895514
+    ],
+    "0.2": [
+     0.2504095931748546,
+     57.931013606954366
+    ],
+    "0.5": [
+     0.24310075166534273,
+     57.83438926516101
+    ],
+    "1.0": [
+     0.23997555236387139,
+     57.909089624881744
+    ],
+    "2.0": [
+     0.23583459812000557,
+     57.846809981856495
+    ],
+    "5.0": [
+     0.2266774998971482,
+     57.644365698099136
+    ],
+    "10.0": [
+     0.21652910924154425,
+     58.02820969372988
+    ]
+   },
+   "best_factor": 10.0,
+   "default": {
+    "method": "fista",
+    "call": 0,
+    "cold": true,
+    "seconds": 252.5498060467653,
+    "gpu_peak_gib": 3.0213623046875,
+    "effective_iterations": 200.0,
+    "termination": "iteration_limit",
+    "resolved_tv_weight": 1.7406419468306268e-06,
+    "effective_tv_weight": 0.3477630615234375,
+    "early_stop": false,
+    "placement": "{'devices': ('gpu:0',), 'strategy': 'slabbed', 'retries': {}}",
+    "error": 0.23756339939723412,
+    "error_fov": 0.23654447618260388
+   }
+  },
+  "cone512": {
+   "auto": 1.5522390110695656e-06,
+   "errors": {
+    "0.1": [
+     0.1393226744141215,
+     116.30015449924394
+    ],
+    "0.2": [
+     0.10607790933549702,
+     115.7354497318156
+    ],
+    "0.5": [
+     0.04275491388336973,
+     116.6559540326707
+    ],
+    "1.0": [
+     0.019284492886425957,
+     116.69211475830525
+    ],
+    "2.0": [
+     0.016369413743580412,
+     116.88248225208372
+    ],
+    "5.0": [
+     0.019782906576237394,
+     116.89654129464179
+    ],
+    "10.0": [
+     0.025627478041172137,
+     116.4993901499547
+    ]
+   },
+   "best_factor": 2.0,
+   "default": {
+    "method": "fista",
+    "call": 0,
+    "cold": true,
+    "seconds": 222.49966272711754,
+    "gpu_peak_gib": 5.6795654296875,
+    "effective_iterations": 200.0,
+    "termination": "iteration_limit",
+    "resolved_tv_weight": 1.5522390110695656e-06,
+    "effective_tv_weight": 0.27954909205436707,
+    "early_stop": false,
+    "placement": "{'devices': ('gpu:0',), 'strategy': 'resident', 'retries': {}}",
+    "error": 0.018899124788656435,
+    "error_fov": 0.018897238454610915
+   }
+  },
+  "walnut-sparse20": {
+   "auto": 2.169729631294769e-06,
+   "errors": {
+    "0.1": [
+     0.09684437527465058,
+     51.47217685403302
+    ],
+    "0.2": [
+     0.0888734361437423,
+     50.794377099722624
+    ],
+    "0.5": [
+     0.07394168221706117,
+     50.746414887718856
+    ],
+    "1.0": [
+     0.06449106913664776,
+     50.748330011963844
+    ],
+    "2.0": [
+     0.06350170039946143,
+     50.72653866792098
+    ],
+    "5.0": [
+     0.07850920822419259,
+     50.70595947094262
+    ],
+    "10.0": [
+     0.09736951638800542,
+     50.73933068430051
+    ]
+   },
+   "best_factor": 2.0,
+   "default": {
+    "method": "fista",
+    "call": 0,
+    "cold": true,
+    "seconds": 102.96381654590368,
+    "gpu_peak_gib": 4.8924560546875,
+    "effective_iterations": 200.0,
+    "termination": "iteration_limit",
+    "resolved_tv_weight": 2.169729631294769e-06,
+    "effective_tv_weight": 0.004980117082595825,
+    "early_stop": false,
+    "placement": "{'devices': ('gpu:0',), 'strategy': 'resident', 'retries': {}}",
+    "error": 0.0884294408584957,
+    "error_walnut": 0.06503256078239693,
+    "fit_residual": 0.024537490745622306
+   }
+  },
+  "cone512_tomojax_best": {
+   "iterations": 100,
+   "weight": 3.1044780221391313e-06,
+   "relax": null,
+   "rep": 0,
+   "seconds": 116.88248225208372,
+   "gpu_peak_gib": 5.6795654296875,
+   "effective_iterations": 100.0,
+   "termination": "iteration_limit",
+   "resolved_tv_weight": 3.1044780221391313e-06,
+   "effective_tv_weight": 0.5590981841087341,
+   "early_stop": false,
+   "placement": "{'devices': ('gpu:0',), 'strategy': 'resident', 'retries': {}}",
+   "error": 0.016370756416586862,
+   "error_fov": 0.016369413743580412
+  },
+  "cone512_tigre_sweep": {
+   "0.01": 0.17835641643871175,
+   "0.03": 0.17855263263009685,
+   "0.1": 0.17916964228444715,
+   "0.3": 0.18095203501203644,
+   "1.0": 0.18743915444395584
+  },
+  "cone512_tigre": {
+   "iterations": 100,
+   "weight": 0.01,
+   "relax": null,
+   "rep": 0,
+   "seconds": 765.6369999819435,
+   "gpu_peak_gib": 2.8162841796875,
+   "stdout": "to calculate Lipschitz const\nerror for val is:inf\nerror for val is:15.034476\nerror for val is:8.256721\nerror for val is:7.0272293\nerror for val is:6.359654\nerror for val is:5.7527776\nerror for val is:5.11178\nerror for val is:4.458817\nerror for val is:3.8415778\nerror for val is:3.2957706\nFISTA: estimated hyper (Lipschitz constant) = 5.457e+05 (2 x sigma_max(A)^2 via svd_power_method)\nFISTA algorithm in progress.\nEstimated time until completion : 00:08:01\nAlgorithm will finish at        : 05:22:27",
+   "error": 0.17892482306840088,
+   "error_fov": 0.17835641643871175
+  },
+  "cone512_cil_sweep": {
+   "1.0": 0.024123142418715368,
+   "0.01": 0.07101066415428672,
+   "0.03": 0.06329163809888977,
+   "0.1": 0.04288687440593333,
+   "0.3": 0.026746009490791423,
+   "3.0": 0.025974162103296825,
+   "10.0": 0.0364535076275936
+  },
+  "cone512_cil": {
+   "iterations": 50,
+   "weight": 1.0,
+   "relax": null,
+   "rep": 0,
+   "seconds": 2086.9380934429355,
+   "gpu_peak_gib": 0.8768310546875,
+   "error": 0.02412415264568558,
+   "error_fov": 0.024123142418715368
+  }
+ }
+}

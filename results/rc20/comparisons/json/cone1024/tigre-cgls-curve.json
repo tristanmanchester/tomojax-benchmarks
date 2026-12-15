@@ -1,0 +1,61 @@
+{
+ "library": "tigre",
+ "version": "3.3.1",
+ "case": "cone1024",
+ "task": "cgls",
+ "host": "node-001",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-003",
+ "cpus": "10",
+ "load_seconds": 1.610509044956416,
+ "init_seconds": 1.5610184157267213,
+ "baseline_gib": 0.2674560546875,
+ "rows": [
+  {
+   "iterations": 5,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 182.62430827878416,
+   "gpu_peak_gib": 4.5877685546875,
+   "stdout": "CGLS algorithm in progress.\nEstimated time until completion : 00:02:15\nAlgorithm will finish at        : 07:34:58\nAverage time taken for each iteration for CGLS:12.390245752595366(s)",
+   "error": 0.18663014304654788,
+   "error_fov": 0.1794030133049189
+  },
+  {
+   "iterations": 10,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 347.7285816958174,
+   "gpu_peak_gib": 4.5877685546875,
+   "stdout": "CGLS algorithm in progress.\nEstimated time until completion : 00:05:10\nAlgorithm will finish at        : 07:41:11\nAverage time taken for each iteration for CGLS:12.2621117180679(s)",
+   "error": 0.11409364842565835,
+   "error_fov": 0.10581173702937043
+  },
+  {
+   "iterations": 15,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 512.2963882577606,
+   "gpu_peak_gib": 4.5877685546875,
+   "stdout": "CGLS algorithm in progress.\nEstimated time until completion : 00:07:59\nAlgorithm will finish at        : 07:49:59\nAverage time taken for each iteration for CGLS:12.323367911856622(s)",
+   "error": 0.08743133668939247,
+   "error_fov": 0.07644334138616084
+  },
+  {
+   "iterations": 20,
+   "weight": null,
+   "relax": null,
+   "rep": 0,
+   "seconds": 667.1856351997703,
+   "gpu_peak_gib": 4.5877685546875,
+   "stdout": "CGLS algorithm in progress.\nEstimated time until completion : 00:10:33\nAlgorithm will finish at        : 08:01:15\nAverage time taken for each iteration for CGLS:12.088174458057619(s)",
+   "error": 0.08187614346922466,
+   "error_fov": 0.0676191681883962
+  }
+ ],
+ "relax": null,
+ "warmup_seconds": 51.652254942804575
+}

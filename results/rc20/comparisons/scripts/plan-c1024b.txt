@@ -1,0 +1,6 @@
+tomojax cone1024 sirt --budgets 50 --repeats 1 --tag r1
+astra cone1024 sirt --budgets 50 --repeats 1 --relax 1.75 --tag r1
+tigre cone1024 sirt --budgets 50 --repeats 1 --relax 1.75 --tag r1
+leap cone1024 sirt --budgets 50 --repeats 1 --tag r1
+cil cone1024 sirt --budgets 50 --repeats 1 --relax 1.75 --tag r1
+tomojax cone1024 default --repeats 0 --methods sirt,cgls --tag r1

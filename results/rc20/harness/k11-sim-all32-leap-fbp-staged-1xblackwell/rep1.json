@@ -1,0 +1,152 @@
+{
+ "case": {
+  "library": "leap",
+  "method": "fbp",
+  "mode": "staged",
+  "scan": "k11-sim",
+  "region": "all32",
+  "gpus": 1,
+  "gpu_model": "blackwell",
+  "params": [],
+  "id": "k11-sim-all32-leap-fbp-staged-1xblackwell"
+ },
+ "rep": 1,
+ "order_in_job": 50,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796748385.457639,
+ "worker_exit_s": 5.36,
+ "node": "node-004",
+ "slurm_job": "job-034",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-001",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:46:30",
+ "gpu_use": [
+  {
+   "uuid": "device-001",
+   "peak_mib": 6371,
+   "time_util_mib": [
+    [
+     1796748385.647,
+     0,
+     0
+    ],
+    [
+     1796748386.258,
+     0,
+     0
+    ],
+    [
+     1796748386.758,
+     0,
+     1
+    ],
+    [
+     1796748387.259,
+     0,
+     3
+    ],
+    [
+     1796748387.759,
+     0,
+     3859
+    ],
+    [
+     1796748388.259,
+     100,
+     6371
+    ],
+    [
+     1796748388.76,
+     100,
+     6371
+    ],
+    [
+     1796748389.26,
+     100,
+     6371
+    ],
+    [
+     1796748389.761,
+     100,
+     569
+    ],
+    [
+     1796748390.261,
+     0,
+     569
+    ]
+   ],
+   "mean_util_pct": 40.0
+  }
+ ],
+ "input": "$W/agents/remeasure/harness/inputs/k11-sim_rowbands.h5",
+ "input_warmup": {
+  "seconds": 0.06,
+  "files": [
+   "$W/agents/remeasure/sim/k11-sim.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-sim_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-sim-all32-leap-fbp-staged-1xblackwell/rep1/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 1.444,
+    "read": 0.169,
+    "correct": 0.299,
+    "recon": 2.234,
+    "write": 0.668
+   },
+   "versions": {
+    "leapct": "0+git63c9544"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: LEAP makeAttenuationRadiographs",
+    "LEAP set_gpus: 1 device(s)"
+   ],
+   "started_at": 1796748386.9011137,
+   "durable_at": 1796748390.2809777,
+   "band_times": {
+    "read": [
+     0.169
+    ],
+    "correct": [
+     0.299
+    ],
+    "recon": [
+     2.234
+    ],
+    "write": [
+     0.627,
+     0.041
+    ]
+   },
+   "host_peak_gib": 4.35,
+   "finished_at": 1796748390.3174164
+  }
+ ],
+ "split": "none",
+ "total_s": 4.82,
+ "stages": {
+  "startup": 1.444,
+  "read": 0.169,
+  "correct": 0.299,
+  "recon": 2.234,
+  "write": 0.668
+ },
+ "versions": {
+  "leapct": "0+git63c9544"
+ },
+ "host_peak_gib": 4.35
+}

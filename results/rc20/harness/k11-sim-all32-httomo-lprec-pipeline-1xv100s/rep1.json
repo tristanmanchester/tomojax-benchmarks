@@ -1,0 +1,317 @@
+{
+ "case": {
+  "library": "httomo",
+  "method": "lprec",
+  "mode": "pipeline",
+  "scan": "k11-sim",
+  "region": "all32",
+  "gpus": 1,
+  "gpu_model": "v100s",
+  "params": [],
+  "id": "k11-sim-all32-httomo-lprec-pipeline-1xv100s"
+ },
+ "rep": 1,
+ "order_in_job": 3,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796789773.9216821,
+ "worker_exit_s": 21.18,
+ "node": "node-005",
+ "slurm_job": "job-040",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-002",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-09 04:16:35",
+ "gpu_use": [
+  {
+   "uuid": "device-002",
+   "peak_mib": 11570,
+   "time_util_mib": [
+    [
+     1796789773.991,
+     0,
+     0
+    ],
+    [
+     1796789774.492,
+     0,
+     0
+    ],
+    [
+     1796789774.993,
+     0,
+     0
+    ],
+    [
+     1796789775.502,
+     0,
+     0
+    ],
+    [
+     1796789776.003,
+     0,
+     0
+    ],
+    [
+     1796789776.504,
+     2,
+     312
+    ],
+    [
+     1796789777.005,
+     0,
+     312
+    ],
+    [
+     1796789777.506,
+     0,
+     312
+    ],
+    [
+     1796789778.007,
+     0,
+     312
+    ],
+    [
+     1796789778.508,
+     0,
+     312
+    ],
+    [
+     1796789779.009,
+     0,
+     312
+    ],
+    [
+     1796789779.51,
+     0,
+     312
+    ],
+    [
+     1796789780.011,
+     0,
+     312
+    ],
+    [
+     1796789780.512,
+     0,
+     312
+    ],
+    [
+     1796789781.013,
+     0,
+     312
+    ],
+    [
+     1796789781.514,
+     0,
+     312
+    ],
+    [
+     1796789782.015,
+     0,
+     314
+    ],
+    [
+     1796789782.517,
+     0,
+     314
+    ],
+    [
+     1796789783.018,
+     15,
+     4066
+    ],
+    [
+     1796789783.519,
+     22,
+     2818
+    ],
+    [
+     1796789784.02,
+     1,
+     2818
+    ],
+    [
+     1796789784.521,
+     20,
+     2818
+    ],
+    [
+     1796789785.022,
+     20,
+     2818
+    ],
+    [
+     1796789785.523,
+     0,
+     2818
+    ],
+    [
+     1796789786.024,
+     36,
+     318
+    ],
+    [
+     1796789786.525,
+     0,
+     318
+    ],
+    [
+     1796789787.026,
+     0,
+     8268
+    ],
+    [
+     1796789787.527,
+     100,
+     326
+    ],
+    [
+     1796789788.03,
+     15,
+     326
+    ],
+    [
+     1796789788.531,
+     0,
+     328
+    ],
+    [
+     1796789789.087,
+     84,
+     3178
+    ],
+    [
+     1796789789.588,
+     0,
+     3178
+    ],
+    [
+     1796789790.089,
+     0,
+     3178
+    ],
+    [
+     1796789790.59,
+     0,
+     5742
+    ],
+    [
+     1796789791.091,
+     0,
+     5870
+    ],
+    [
+     1796789791.592,
+     100,
+     11570
+    ],
+    [
+     1796789792.093,
+     0,
+     11570
+    ],
+    [
+     1796789792.594,
+     0,
+     11570
+    ],
+    [
+     1796789793.095,
+     0,
+     11570
+    ],
+    [
+     1796789793.596,
+     100,
+     2828
+    ],
+    [
+     1796789794.097,
+     0,
+     2828
+    ],
+    [
+     1796789794.598,
+     37,
+     328
+    ]
+   ],
+   "mean_util_pct": 13.1
+  }
+ ],
+ "input": "$W/agents/remeasure/sim/k11-sim.nxs",
+ "input_warmup": {
+  "seconds": 0.21,
+  "files": [
+   "$W/agents/remeasure/sim/k11-sim.nxs",
+   "$W/agents/remeasure/sim/k11-sim/k11-sim-imaging.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-sim-all32-httomo-lprec-pipeline-1xv100s/rep1/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 1.206,
+    "pipeline": 19.631,
+    "sync": 0.002
+   },
+   "versions": {
+    "httomo": "3.3.2",
+    "httomolibgpu": "6.0.1"
+   },
+   "notes": [
+    "cutoff 1.0; LPRec explicitly uses filter_type=ramp"
+   ],
+   "started_at": 1796789775.127928,
+   "filter": "ramp",
+   "command": "mpirun -np 1 --oversubscribe --bind-to none --mca btl ^openib $TOMOPY_PYTHON -m httomo run $W/agents/remeasure/sim/k11-sim.nxs $W/agents/remeasure/harness/runs/k11-sim-all32-httomo-lprec-pipeline-1xv100s/rep1/w0/pipeline.yaml $W/agents/remeasure/harness/volumes/k11-sim-all32-httomo-lprec-pipeline-1xv100s/w0 --max-memory 729674945740 --reslice-dir $W/agents/remeasure/harness/runs/k11-sim-all32-httomo-lprec-pipeline-1xv100s/rep1/w0 --output-folder-name run --recon-filename-stem rec --monitor summary --monitor-output $W/agents/remeasure/harness/runs/k11-sim-all32-httomo-lprec-pipeline-1xv100s/rep1/w0/monitor.txt",
+   "durable_at": 1796789794.7660236,
+   "reported": {
+    "read": 2.71,
+    "correct": 2.164,
+    "recon": 4.716,
+    "write": 0.885,
+    "summed_over_ranks": 1,
+    "monitor_summary": "Summary Statistics (aggregated across 1 processes):\n  Total methods CPU time:      7.780s\n  Total methods GPU time:      5.379s\n  Total host2device time:      0.001s\n  Total device2host time:      1.642s\n  Total sources time    :      2.710s\n  Total sinks time      :      0.886s\n  Other overheads       :      5.050s\n  ---------------------------------------\n  Total pipeline time   :     16.425s\n  Total wall time       :     16.425s\n  ---------------------------------------\nMethod breakdowns:\n                    data_reducer :      0.014s ( 0.1%)\n      dark_flat_field_correction :      0.484s ( 2.9%)\n                    data_checker :      1.264s ( 7.7%)\n                       minus_log :      0.416s ( 2.5%)\n                 LPRec3d_tomobar :      4.716s (28.7%)\n          save_intermediate_data :      0.885s ( 5.4%)\n"
+   },
+   "output_shape": [
+    2560,
+    32,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     19.631
+    ],
+    "sync": [
+     0.002
+    ]
+   },
+   "host_peak_gib": 6.8,
+   "finished_at": 1796789794.8306856
+  }
+ ],
+ "split": "none",
+ "total_s": 20.84,
+ "stages": {
+  "startup": 1.206,
+  "pipeline": 19.631,
+  "sync": 0.002
+ },
+ "versions": {
+  "httomo": "3.3.2",
+  "httomolibgpu": "6.0.1"
+ },
+ "host_peak_gib": 6.8
+}

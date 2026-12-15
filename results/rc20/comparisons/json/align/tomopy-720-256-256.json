@@ -1,0 +1,63 @@
+[
+ {
+  "run": "joint-default",
+  "rep": 0,
+  "seconds": 301.68557813065127,
+  "tomopy": "1.15.3",
+  "ncore": "20",
+  "settings": {}
+ },
+ {
+  "run": "joint-default",
+  "rep": 1,
+  "seconds": 302.57279119687155,
+  "tomopy": "1.15.3",
+  "ncore": "20",
+  "settings": {}
+ },
+ {
+  "run": "joint-default",
+  "rep": 2,
+  "seconds": 302.1602813960053,
+  "tomopy": "1.15.3",
+  "ncore": "20",
+  "settings": {}
+ },
+ {
+  "run": "joint-demo",
+  "rep": 0,
+  "seconds": 3172.73266413901,
+  "tomopy": "1.15.3",
+  "ncore": "20",
+  "settings": {
+   "iters": 100,
+   "upsample_factor": 100,
+   "rin": 0.8,
+   "rout": 0.95
+  }
+ },
+ {
+  "run": "seq-default",
+  "rep": 0,
+  "seconds": 304.682262419723,
+  "tomopy": "1.15.3",
+  "ncore": "20",
+  "settings": {}
+ },
+ {
+  "run": "seq-default",
+  "rep": 1,
+  "seconds": 305.4110418111086,
+  "tomopy": "1.15.3",
+  "ncore": "20",
+  "settings": {}
+ },
+ {
+  "run": "seq-default",
+  "rep": 2,
+  "seconds": 304.04571862565354,
+  "tomopy": "1.15.3",
+  "ncore": "20",
+  "settings": {}
+ }
+]

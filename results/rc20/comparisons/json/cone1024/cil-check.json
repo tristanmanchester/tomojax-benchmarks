@@ -1,0 +1,18 @@
+{
+ "library": "cil",
+ "version": "26.0.0",
+ "case": "cone1024",
+ "task": "check",
+ "host": "node-001",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-002",
+ "cpus": "10",
+ "load_seconds": 1.5805454049259424,
+ "init_seconds": 1.7245780141092837,
+ "baseline_gib": 0.2674560546875,
+ "rows": [],
+ "relax": null,
+ "backend": "tigre",
+ "fp_vs_exact": 0.0008555808375385214,
+ "fp_corr": 0.9999993325261328
+}

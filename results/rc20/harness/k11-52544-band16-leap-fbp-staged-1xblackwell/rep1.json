@@ -1,0 +1,167 @@
+{
+ "case": {
+  "library": "leap",
+  "method": "fbp",
+  "mode": "staged",
+  "scan": "k11-52544",
+  "region": "band16",
+  "gpus": 1,
+  "gpu_model": "blackwell",
+  "params": [],
+  "id": "k11-52544-band16-leap-fbp-staged-1xblackwell"
+ },
+ "rep": 1,
+ "order_in_job": 26,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796747957.8859243,
+ "worker_exit_s": 6.72,
+ "node": "node-004",
+ "slurm_job": "job-034",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-001",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:39:24",
+ "gpu_use": [
+  {
+   "uuid": "device-001",
+   "peak_mib": 3471,
+   "time_util_mib": [
+    [
+     1796747957.994,
+     0,
+     0
+    ],
+    [
+     1796747958.553,
+     0,
+     0
+    ],
+    [
+     1796747959.053,
+     0,
+     0
+    ],
+    [
+     1796747959.553,
+     0,
+     0
+    ],
+    [
+     1796747960.053,
+     0,
+     0
+    ],
+    [
+     1796747960.554,
+     0,
+     0
+    ],
+    [
+     1796747961.054,
+     0,
+     1
+    ],
+    [
+     1796747961.556,
+     0,
+     3
+    ],
+    [
+     1796747962.056,
+     0,
+     3
+    ],
+    [
+     1796747962.557,
+     14,
+     2209
+    ],
+    [
+     1796747963.057,
+     100,
+     3471
+    ],
+    [
+     1796747963.557,
+     100,
+     3471
+    ],
+    [
+     1796747964.058,
+     0,
+     569
+    ]
+   ],
+   "mean_util_pct": 16.5
+  }
+ ],
+ "input": "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 13.26,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-52544-band16-leap-fbp-staged-1xblackwell/rep1/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 3.811,
+    "read": 0.367,
+    "correct": 0.168,
+    "recon": 1.38,
+    "write": 0.413
+   },
+   "versions": {
+    "leapct": "0+git63c9544"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: LEAP makeAttenuationRadiographs",
+    "LEAP set_gpus: 1 device(s)"
+   ],
+   "started_at": 1796747961.6970146,
+   "durable_at": 1796747964.0350013,
+   "band_times": {
+    "read": [
+     0.367
+    ],
+    "correct": [
+     0.168
+    ],
+    "recon": [
+     1.38
+    ],
+    "write": [
+     0.366,
+     0.047
+    ]
+   },
+   "host_peak_gib": 2.31,
+   "finished_at": 1796747964.0676045
+  }
+ ],
+ "split": "none",
+ "total_s": 6.15,
+ "stages": {
+  "startup": 3.811,
+  "read": 0.367,
+  "correct": 0.168,
+  "recon": 1.38,
+  "write": 0.413
+ },
+ "versions": {
+  "leapct": "0+git63c9544"
+ },
+ "host_peak_gib": 2.31
+}

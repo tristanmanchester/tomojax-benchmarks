@@ -1,0 +1,85 @@
+{
+ "case": {
+  "library": "tomocupy",
+  "method": "lprec",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "full",
+  "gpus": 1,
+  "gpu_model": "v100s",
+  "params": [],
+  "id": "k11-52544-full-tomocupy-lprec-pipeline-1xv100s"
+ },
+ "rep": 1,
+ "order_in_job": 9,
+ "status": "failed",
+ "exit_codes": [
+  1
+ ],
+ "launch_at": 1796800094.8077223,
+ "worker_exit_s": 2.57,
+ "node": "node-005",
+ "slurm_job": "job-043",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-002",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-09 07:08:17",
+ "gpu_use": [
+  {
+   "uuid": "device-002",
+   "peak_mib": 316,
+   "time_util_mib": [
+    [
+     1796800094.863,
+     0,
+     0
+    ],
+    [
+     1796800095.364,
+     0,
+     0
+    ],
+    [
+     1796800095.865,
+     0,
+     0
+    ],
+    [
+     1796800096.365,
+     1,
+     314
+    ],
+    [
+     1796800096.867,
+     0,
+     316
+    ]
+   ],
+   "mean_util_pct": 0.2
+  }
+ ],
+ "input": "$W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 16.26,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": null,
+ "workers": [
+  null
+ ],
+ "split": "none",
+ "failure_reason": "LPRec requires uniformly sampled [0°, 180°) views",
+ "log_tails": [
+  "lprec method works only with equally spaced angles in the interval [0,180) deg."
+ ]
+}

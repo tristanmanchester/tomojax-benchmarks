@@ -1,0 +1,31 @@
+{
+ "library": "tomojax",
+ "version": "1.0.0rc20",
+ "case": "par512",
+ "task": "default",
+ "host": "node-001",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-009",
+ "cpus": "10",
+ "load_seconds": 0.08063641004264355,
+ "init_seconds": 0.20977927604690194,
+ "baseline_gib": 0.2674560546875,
+ "rows": [
+  {
+   "method": "fista",
+   "call": 0,
+   "cold": true,
+   "seconds": 38.409863967914134,
+   "gpu_peak_gib": 1.8787841796875,
+   "effective_iterations": 200.0,
+   "termination": "iteration_limit",
+   "resolved_tv_weight": 3.889101466669662e-06,
+   "effective_tv_weight": 0.34389641880989075,
+   "early_stop": false,
+   "placement": "{'devices': ('gpu:0',), 'strategy': 'slabbed', 'retries': {}}",
+   "error": 0.026169515714614327,
+   "error_fov": 0.026168512747782365
+  }
+ ],
+ "relax": null
+}

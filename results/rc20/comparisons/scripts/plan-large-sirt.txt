@@ -1,0 +1,8 @@
+tomojax cone1024 sirt --budgets 5,15,30,50 --repeats 1 --tag curve
+astra cone1024 sirt --budgets 5,15,30,50 --repeats 1 --relax 1.75 --tag curve
+astra cone1024 sirt --budgets 5,15,30,50 --repeats 1 --tag curve
+tigre cone1024 sirt --budgets 5,15,30,50 --repeats 1 --relax 1.75 --tag curve
+tigre cone1024 sirt --budgets 5,15,30,50 --repeats 1 --tag curve
+leap cone1024 sirt --budgets 5,15,30,50 --repeats 1 --tag curve
+cil cone1024 sirt --budgets 5,15,30,50 --repeats 1 --relax 1.75 --tag curve
+cil cone1024 sirt --budgets 5,15,30,50 --repeats 1 --tag curve

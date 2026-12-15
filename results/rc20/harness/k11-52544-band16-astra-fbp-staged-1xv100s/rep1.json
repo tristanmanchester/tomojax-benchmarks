@@ -1,0 +1,211 @@
+{
+ "case": {
+  "library": "astra",
+  "method": "fbp",
+  "mode": "staged",
+  "scan": "k11-52544",
+  "region": "band16",
+  "gpus": 1,
+  "gpu_model": "v100s",
+  "params": [],
+  "id": "k11-52544-band16-astra-fbp-staged-1xv100s"
+ },
+ "rep": 1,
+ "order_in_job": 39,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796748464.2285209,
+ "worker_exit_s": 11.1,
+ "node": "node-001",
+ "slurm_job": "job-035",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-013",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:47:55",
+ "gpu_use": [
+  {
+   "uuid": "device-013",
+   "peak_mib": 930,
+   "time_util_mib": [
+    [
+     1796748464.272,
+     0,
+     0
+    ],
+    [
+     1796748464.773,
+     0,
+     0
+    ],
+    [
+     1796748465.275,
+     0,
+     0
+    ],
+    [
+     1796748465.776,
+     0,
+     0
+    ],
+    [
+     1796748466.277,
+     0,
+     0
+    ],
+    [
+     1796748466.781,
+     0,
+     0
+    ],
+    [
+     1796748467.282,
+     0,
+     0
+    ],
+    [
+     1796748467.783,
+     0,
+     0
+    ],
+    [
+     1796748468.284,
+     0,
+     0
+    ],
+    [
+     1796748468.785,
+     0,
+     0
+    ],
+    [
+     1796748469.286,
+     0,
+     0
+    ],
+    [
+     1796748469.802,
+     0,
+     16
+    ],
+    [
+     1796748470.306,
+     6,
+     930
+    ],
+    [
+     1796748470.809,
+     96,
+     324
+    ],
+    [
+     1796748471.31,
+     87,
+     430
+    ],
+    [
+     1796748471.811,
+     81,
+     430
+    ],
+    [
+     1796748472.313,
+     72,
+     430
+    ],
+    [
+     1796748472.814,
+     22,
+     430
+    ],
+    [
+     1796748473.315,
+     72,
+     430
+    ],
+    [
+     1796748473.816,
+     85,
+     324
+    ],
+    [
+     1796748474.319,
+     93,
+     324
+    ],
+    [
+     1796748474.82,
+     0,
+     322
+    ]
+   ],
+   "mean_util_pct": 27.9
+  }
+ ],
+ "input": "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 17.72,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-52544-band16-astra-fbp-staged-1xv100s/rep1/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 2.808,
+    "read": 1.995,
+    "correct": 0.233,
+    "recon": 5.287,
+    "write": 0.164
+   },
+   "versions": {
+    "astra": "2.5.0"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: shared NumPy"
+   ],
+   "started_at": 1796748467.0364854,
+   "durable_at": 1796748474.7376444,
+   "band_times": {
+    "read": [
+     1.995
+    ],
+    "correct": [
+     0.233
+    ],
+    "recon": [
+     5.287
+    ],
+    "write": [
+     0.102,
+     0.062
+    ]
+   },
+   "host_peak_gib": 2.47,
+   "finished_at": 1796748474.7737627
+  }
+ ],
+ "split": "none",
+ "total_s": 10.51,
+ "stages": {
+  "startup": 2.808,
+  "read": 1.995,
+  "correct": 0.233,
+  "recon": 5.287,
+  "write": 0.164
+ },
+ "versions": {
+  "astra": "2.5.0"
+ },
+ "host_peak_gib": 2.47
+}

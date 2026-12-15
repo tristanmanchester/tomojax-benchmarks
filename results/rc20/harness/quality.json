@@ -1,0 +1,366 @@
+{
+ "k11-sim-all32-astra-fbp-staged-1xblackwell": {
+  "library": "astra",
+  "method": "fbp",
+  "gpu_model": "blackwell",
+  "orientation": "flipud",
+  "shift_yx": [
+   0.005,
+   0.003
+  ],
+  "scale": 0.9998951522327172,
+  "rel_l2": 0.12885638922901946,
+  "noise": 0.1332669077045638,
+  "edge_10_90_px": 1.5,
+  "small_disk_contrast": 1.0033300065088933
+ },
+ "k11-sim-all32-astra-fbp-staged-1xv100s": {
+  "library": "astra",
+  "method": "fbp",
+  "gpu_model": "v100s",
+  "orientation": "flipud",
+  "shift_yx": [
+   0.005,
+   0.003
+  ],
+  "scale": 0.9998951522327172,
+  "rel_l2": 0.12885638922901946,
+  "noise": 0.1332669077045638,
+  "edge_10_90_px": 1.5,
+  "small_disk_contrast": 1.0033300065088933
+ },
+ "k11-sim-all32-cil-fbp-staged-1xv100s": {
+  "library": "cil",
+  "method": "fbp",
+  "gpu_model": "v100s",
+  "orientation": "flipud",
+  "shift_yx": [
+   0.005,
+   0.003
+  ],
+  "scale": 1.8072250731719761,
+  "rel_l2": 0.13231065652927945,
+  "noise": 0.13690934931189672,
+  "edge_10_90_px": 1.5,
+  "small_disk_contrast": 1.0279932513031955
+ },
+ "k11-sim-all32-httomo-fbp-pipeline-1xv100s": {
+  "library": "httomo",
+  "method": "fbp",
+  "gpu_model": "v100s",
+  "orientation": "flipud",
+  "shift_yx": [
+   0.002,
+   0.003
+  ],
+  "scale": 0.8463193247721681,
+  "rel_l2": 0.2360469851298799,
+  "noise": 0.16395007372343343,
+  "edge_10_90_px": 1.75,
+  "small_disk_contrast": 1.4093322177721697
+ },
+ "k11-sim-all32-httomo-lprec-pipeline-1xv100s": {
+  "library": "httomo",
+  "method": "lprec",
+  "gpu_model": "v100s",
+  "orientation": "flipud",
+  "shift_yx": [
+   0.504,
+   -0.498
+  ],
+  "scale": 2.5445392220882312,
+  "rel_l2": 0.1886689416398497,
+  "noise": 0.19558853391190212,
+  "edge_10_90_px": 1.25,
+  "small_disk_contrast": 1.0142676949445617
+ },
+ "k11-sim-all32-leap-fbp-staged-1xblackwell": {
+  "library": "leap",
+  "method": "fbp",
+  "gpu_model": "blackwell",
+  "orientation": "id",
+  "shift_yx": [
+   0.004,
+   0.003
+  ],
+  "scale": 1851.0761239750993,
+  "rel_l2": 0.10474828167763921,
+  "noise": 0.10795306927002168,
+  "edge_10_90_px": 1.75,
+  "small_disk_contrast": 0.9958075274550922
+ },
+ "k11-sim-all32-leap-fbp-staged-1xv100s": {
+  "library": "leap",
+  "method": "fbp",
+  "gpu_model": "v100s",
+  "orientation": "id",
+  "shift_yx": [
+   0.004,
+   0.003
+  ],
+  "scale": 1851.0760273851076,
+  "rel_l2": 0.10474828783773578,
+  "noise": 0.10795307447815297,
+  "edge_10_90_px": 1.75,
+  "small_disk_contrast": 0.9958075346701258
+ },
+ "k11-sim-all32-nabu-fbp-pipeline-1xblackwell": {
+  "library": "nabu",
+  "method": "fbp",
+  "gpu_model": "blackwell",
+  "orientation": "flipud",
+  "shift_yx": [
+   0.001,
+   0.002
+  ],
+  "scale": 18518.373589975457,
+  "rel_l2": 0.12909486879796178,
+  "noise": 0.13349758039272466,
+  "edge_10_90_px": 1.5,
+  "small_disk_contrast": 1.003822362036417
+ },
+ "k11-sim-all32-nabu-fbp-pipeline-1xv100s": {
+  "library": "nabu",
+  "method": "fbp",
+  "gpu_model": "v100s",
+  "orientation": "flipud",
+  "shift_yx": [
+   0.001,
+   0.002
+  ],
+  "scale": 18518.37361692372,
+  "rel_l2": 0.12909486764284514,
+  "noise": 0.13349757862026876,
+  "edge_10_90_px": 1.5,
+  "small_disk_contrast": 1.003822413670734
+ },
+ "k11-sim-all32-nabu-hbp-pipeline-1xblackwell": {
+  "library": "nabu",
+  "method": "hbp",
+  "gpu_model": "blackwell",
+  "orientation": "flipud",
+  "shift_yx": [
+   0.001,
+   0.002
+  ],
+  "scale": 18516.81531627668,
+  "rel_l2": 0.1113616147060129,
+  "noise": 0.11493889312948517,
+  "edge_10_90_px": 1.75,
+  "small_disk_contrast": 0.9985537138308214
+ },
+ "k11-sim-all32-nabu-hbp-pipeline-1xv100s": {
+  "library": "nabu",
+  "method": "hbp",
+  "gpu_model": "v100s",
+  "orientation": "flipud",
+  "shift_yx": [
+   0.001,
+   0.002
+  ],
+  "scale": 18516.81531091287,
+  "rel_l2": 0.11136161605956699,
+  "noise": 0.1149388929614177,
+  "edge_10_90_px": 1.75,
+  "small_disk_contrast": 0.9985536426659575
+ },
+ "k11-sim-all32-tigre-fbp-staged-1xblackwell": {
+  "library": "tigre",
+  "method": "fbp",
+  "gpu_model": "blackwell",
+  "orientation": "rot90",
+  "shift_yx": [
+   0.005,
+   0.003
+  ],
+  "scale": 1851.417965925128,
+  "rel_l2": 0.12887248810023827,
+  "noise": 0.13328541960221674,
+  "edge_10_90_px": 1.5,
+  "small_disk_contrast": 1.00345505144842
+ },
+ "k11-sim-all32-tigre-fbp-staged-1xv100s": {
+  "library": "tigre",
+  "method": "fbp",
+  "gpu_model": "v100s",
+  "orientation": "rot90",
+  "shift_yx": [
+   0.005,
+   0.003
+  ],
+  "scale": 1851.417965925128,
+  "rel_l2": 0.12887248810023827,
+  "noise": 0.13328541960221674,
+  "edge_10_90_px": 1.5,
+  "small_disk_contrast": 1.00345505144842
+ },
+ "k11-sim-all32-tomocupy-fourierrec-pipeline-1xblackwell": {
+  "library": "tomocupy",
+  "method": "fourierrec",
+  "gpu_model": "blackwell",
+  "orientation": "flipud",
+  "shift_yx": [
+   -0.496,
+   -0.498
+  ],
+  "scale": 1.2734705172286989,
+  "rel_l2": 0.18860173704475888,
+  "noise": 0.19550283564021756,
+  "edge_10_90_px": 1.25,
+  "small_disk_contrast": 1.0130923942632226
+ },
+ "k11-sim-all32-tomocupy-fourierrec-pipeline-1xv100s": {
+  "library": "tomocupy",
+  "method": "fourierrec",
+  "gpu_model": "v100s",
+  "orientation": "flipud",
+  "shift_yx": [
+   -0.496,
+   -0.498
+  ],
+  "scale": 1.273470542258688,
+  "rel_l2": 0.18860173223782314,
+  "noise": 0.1955028281589331,
+  "edge_10_90_px": 1.25,
+  "small_disk_contrast": 1.0130923611197633
+ },
+ "k11-sim-all32-tomocupy-linerec-pipeline-1xblackwell": {
+  "library": "tomocupy",
+  "method": "linerec",
+  "gpu_model": "blackwell",
+  "orientation": "flipud",
+  "shift_yx": [
+   -0.502,
+   -0.498
+  ],
+  "scale": 1.2730784707128753,
+  "rel_l2": 0.1289340756006823,
+  "noise": 0.13329017246805064,
+  "edge_10_90_px": 1.5,
+  "small_disk_contrast": 1.0053286871168443
+ },
+ "k11-sim-all32-tomocupy-linerec-pipeline-1xv100s": {
+  "library": "tomocupy",
+  "method": "linerec",
+  "gpu_model": "v100s",
+  "orientation": "flipud",
+  "shift_yx": [
+   -0.502,
+   -0.498
+  ],
+  "scale": 1.2730784700030995,
+  "rel_l2": 0.12893407520706698,
+  "noise": 0.13329017214193303,
+  "edge_10_90_px": 1.5,
+  "small_disk_contrast": 1.005328675639836
+ },
+ "k11-sim-all32-tomojax-fbp-pipeline-1xblackwell": {
+  "library": "tomojax",
+  "method": "fbp",
+  "gpu_model": "blackwell",
+  "orientation": "flipud",
+  "shift_yx": [
+   0.005,
+   0.005
+  ],
+  "scale": 1.8513819219616259,
+  "rel_l2": 0.12902675487103327,
+  "noise": 0.13342219077546727,
+  "edge_10_90_px": 1.5,
+  "small_disk_contrast": 1.0034070986544605
+ },
+ "k11-sim-all32-tomojax-fbp-pipeline-1xv100s": {
+  "library": "tomojax",
+  "method": "fbp",
+  "gpu_model": "v100s",
+  "orientation": "flipud",
+  "shift_yx": [
+   0.005,
+   0.005
+  ],
+  "scale": 1.8513819218569743,
+  "rel_l2": 0.1290267547854828,
+  "noise": 0.13342219069953629,
+  "edge_10_90_px": 1.5,
+  "small_disk_contrast": 1.003407096541788
+ },
+ "k11-sim-all32-tomojax-fourier-pipeline-1xblackwell": {
+  "library": "tomojax",
+  "method": "fourier",
+  "gpu_model": "blackwell",
+  "orientation": "flipud",
+  "shift_yx": [
+   0.005,
+   0.001
+  ],
+  "scale": 1.8521196754427913,
+  "rel_l2": 0.18951794305197844,
+  "noise": 0.19667198319261228,
+  "edge_10_90_px": 1.25,
+  "small_disk_contrast": 1.0127090259459013
+ },
+ "k11-sim-all32-tomojax-fourier-pipeline-1xv100s": {
+  "library": "tomojax",
+  "method": "fourier",
+  "gpu_model": "v100s",
+  "orientation": "flipud",
+  "shift_yx": [
+   0.005,
+   0.001
+  ],
+  "scale": 1.8521197428347962,
+  "rel_l2": 0.18951793840028236,
+  "noise": 0.19667197743577067,
+  "edge_10_90_px": 1.25,
+  "small_disk_contrast": 1.0127090073676226
+ },
+ "k11-sim-all32-tomojax-fourier-ramp-pipeline-1xblackwell": {
+  "library": "tomojax",
+  "method": "fourier-ramp",
+  "gpu_model": "blackwell",
+  "orientation": "flipud",
+  "shift_yx": [
+   0.005,
+   0.002
+  ],
+  "scale": 1.851605743020496,
+  "rel_l2": 0.12688843498509975,
+  "noise": 0.13132937628579552,
+  "edge_10_90_px": 1.5,
+  "small_disk_contrast": 1.0031136768448883
+ },
+ "k11-sim-all32-tomojax-fourier-ramp-pipeline-1xv100s": {
+  "library": "tomojax",
+  "method": "fourier-ramp",
+  "gpu_model": "v100s",
+  "orientation": "flipud",
+  "shift_yx": [
+   0.005,
+   0.002
+  ],
+  "scale": 1.851605801605402,
+  "rel_l2": 0.1268884324662687,
+  "noise": 0.1313293729480068,
+  "edge_10_90_px": 1.5,
+  "small_disk_contrast": 1.0031136384522614
+ },
+ "k11-sim-all32-tomopy-gridrec-staged-cpu-v100s": {
+  "library": "tomopy",
+  "method": "gridrec",
+  "gpu_model": "v100s",
+  "orientation": "flipud",
+  "shift_yx": [
+   -0.497,
+   -0.499
+  ],
+  "scale": 1.0836078198222894,
+  "rel_l2": 0.21918825863051772,
+  "noise": 0.22268555646577132,
+  "edge_10_90_px": 1.25,
+  "small_disk_contrast": 1.0962381633714107
+ },
+ "truth": {
+  "edge_10_90_px": 1.0,
+  "noise": 0.0
+ }
+}

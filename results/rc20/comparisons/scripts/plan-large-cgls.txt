@@ -1,0 +1,5 @@
+tomojax cone1024 cgls --budgets 5,10,15,20 --repeats 1 --tag curve
+astra cone1024 cgls --budgets 5,10,15,20 --repeats 1 --tag curve
+tigre cone1024 cgls --budgets 5,10,15,20 --repeats 1 --tag curve
+leap cone1024 cgls --budgets 5,10,15,20 --repeats 1 --tag curve
+cil cone1024 cgls --budgets 5,10,15,20 --repeats 1 --tag curve

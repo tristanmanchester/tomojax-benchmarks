@@ -1,0 +1,9 @@
+py heldout_run.py tomojax
+py centre.py stress-tomojax
+py centre.py stress-tomojax --variant=clean
+py centre.py diad-run k11-52544 k11-52548 k11-52549 k11-52551 k11-52553 k11-52555 k11-52557 k11-52559 k11-52561 k11-52563 k11-52567 k11-52595 k11-52605 k11-52607 k11-52609 k11-52611 k11-52613 k11-52615 k11-52617 k11-52619 k11-52621 k11-52625
+py align_compare.py tomojax 720 256 256
+py align_compare.py score 720 256 256
+pytorch torch_bridge.py grad
+pytorch torch_bridge.py speed
+py walnut_align.py $W/agents/remeasure/comparisons/results/align/walnut-rc20.json

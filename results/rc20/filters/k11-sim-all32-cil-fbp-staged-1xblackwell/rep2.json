@@ -1,0 +1,231 @@
+{
+ "case": {
+  "library": "cil",
+  "method": "fbp",
+  "mode": "staged",
+  "scan": "k11-sim",
+  "region": "all32",
+  "gpus": 1,
+  "gpu_model": "blackwell",
+  "params": [],
+  "id": "k11-sim-all32-cil-fbp-staged-1xblackwell"
+ },
+ "rep": 2,
+ "order_in_job": 68,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796797350.158138,
+ "worker_exit_s": 13.28,
+ "node": "node-004",
+ "slurm_job": "job-032",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-001",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-09 06:22:43",
+ "gpu_use": [
+  {
+   "uuid": "device-001",
+   "peak_mib": 1387,
+   "time_util_mib": [
+    [
+     1796797350.261,
+     0,
+     0
+    ],
+    [
+     1796797350.869,
+     0,
+     0
+    ],
+    [
+     1796797351.37,
+     0,
+     0
+    ],
+    [
+     1796797351.87,
+     0,
+     0
+    ],
+    [
+     1796797352.37,
+     0,
+     0
+    ],
+    [
+     1796797352.87,
+     0,
+     0
+    ],
+    [
+     1796797353.37,
+     0,
+     0
+    ],
+    [
+     1796797353.871,
+     0,
+     0
+    ],
+    [
+     1796797354.371,
+     0,
+     0
+    ],
+    [
+     1796797354.871,
+     0,
+     0
+    ],
+    [
+     1796797355.372,
+     0,
+     0
+    ],
+    [
+     1796797355.872,
+     0,
+     0
+    ],
+    [
+     1796797356.372,
+     0,
+     0
+    ],
+    [
+     1796797356.873,
+     0,
+     0
+    ],
+    [
+     1796797357.373,
+     0,
+     0
+    ],
+    [
+     1796797357.873,
+     0,
+     0
+    ],
+    [
+     1796797358.374,
+     0,
+     0
+    ],
+    [
+     1796797358.874,
+     0,
+     0
+    ],
+    [
+     1796797359.376,
+     0,
+     0
+    ],
+    [
+     1796797359.876,
+     0,
+     1
+    ],
+    [
+     1796797360.377,
+     53,
+     1387
+    ],
+    [
+     1796797360.877,
+     100,
+     1387
+    ],
+    [
+     1796797361.378,
+     100,
+     1387
+    ],
+    [
+     1796797361.878,
+     100,
+     1387
+    ],
+    [
+     1796797362.378,
+     100,
+     1387
+    ],
+    [
+     1796797362.879,
+     0,
+     0
+    ]
+   ],
+   "mean_util_pct": 17.4
+  }
+ ],
+ "input": "$W/agents/remeasure/filters/inputs/k11-sim_rowbands.h5",
+ "input_warmup": {
+  "seconds": 0.05,
+  "files": [
+   "$W/agents/remeasure/sim/k11-sim.nxs",
+   "$W/agents/remeasure/filters/inputs/k11-sim_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/filters/runs/k11-sim-all32-cil-fbp-staged-1xblackwell/rep2/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 5.111,
+    "read": 0.178,
+    "correct": 2.822,
+    "recon": 4.14,
+    "write": 0.148
+   },
+   "versions": {
+    "cil": "26.0.0"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; FBP backend: tigre (CIL's default)"
+   ],
+   "started_at": 1796797355.268639,
+   "durable_at": 1796797362.5644314,
+   "band_times": {
+    "read": [
+     0.178
+    ],
+    "correct": [
+     2.822
+    ],
+    "recon": [
+     4.14
+    ],
+    "write": [
+     0.101,
+     0.047
+    ]
+   },
+   "host_peak_gib": 6.16,
+   "finished_at": 1796797362.5875847
+  }
+ ],
+ "split": "none",
+ "total_s": 12.41,
+ "stages": {
+  "startup": 5.111,
+  "read": 0.178,
+  "correct": 2.822,
+  "recon": 4.14,
+  "write": 0.148
+ },
+ "versions": {
+  "cil": "26.0.0"
+ },
+ "host_peak_gib": 6.16
+}

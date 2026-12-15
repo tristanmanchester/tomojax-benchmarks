@@ -1,0 +1,41 @@
+{
+ "case": {
+  "library": "tomopy",
+  "method": "gridrec",
+  "mode": "staged",
+  "scan": "k11-52544",
+  "region": "band16",
+  "gpus": 0,
+  "gpu_model": "blackwell",
+  "params": [],
+  "id": "k11-52544-band16-tomopy-gridrec-staged-cpu-blackwell"
+ },
+ "rep": 1,
+ "order_in_job": 31,
+ "status": "failed",
+ "exit_codes": [
+  1
+ ],
+ "launch_at": 1796748031.8328228,
+ "worker_exit_s": 0.36,
+ "node": "node-004",
+ "slurm_job": "job-034",
+ "cpus": 40,
+ "gpus": [],
+ "date": "2026-12-08 16:40:32",
+ "gpu_use": [],
+ "input": "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 8.53,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": null,
+ "workers": [
+  null
+ ],
+ "split": "none",
+ "failure_reason": "Worker exit 1"
+}

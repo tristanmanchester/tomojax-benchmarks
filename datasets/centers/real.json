@@ -1,0 +1,891 @@
+[
+ {
+  "id": "k11-52544",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52544.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    404
+   ],
+   [
+    304,
+    553
+   ],
+   [
+    153,
+    0
+   ],
+   [
+    569,
+    0
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   -202.0,
+   -124.5,
+   76.5,
+   284.5
+  ]
+ },
+ {
+  "id": "k11-52548",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52548.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    362,
+    352
+   ],
+   [
+    0,
+    494
+   ],
+   [
+    477,
+    0
+   ],
+   [
+    184,
+    564
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   5.0,
+   -247.0,
+   238.5,
+   -190.0
+  ]
+ },
+ {
+  "id": "k11-52549",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52549.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    260,
+    0
+   ],
+   [
+    0,
+    691
+   ],
+   [
+    678,
+    313
+   ],
+   [
+    0,
+    255
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   130.0,
+   -345.5,
+   182.5,
+   -127.5
+  ]
+ },
+ {
+  "id": "k11-52551",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52551.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    579
+   ],
+   [
+    0,
+    520
+   ],
+   [
+    235,
+    0
+   ],
+   [
+    308,
+    0
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   -289.5,
+   -260.0,
+   117.5,
+   154.0
+  ]
+ },
+ {
+  "id": "k11-52553",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52553.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    241,
+    446
+   ],
+   [
+    626,
+    258
+   ],
+   [
+    356,
+    0
+   ],
+   [
+    0,
+    704
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   -102.5,
+   184.0,
+   178.0,
+   -352.0
+  ]
+ },
+ {
+  "id": "k11-52555",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52555.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    613,
+    701
+   ],
+   [
+    0,
+    452
+   ],
+   [
+    686,
+    0
+   ],
+   [
+    424,
+    715
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   -44.0,
+   -226.0,
+   343.0,
+   -145.5
+  ]
+ },
+ {
+  "id": "k11-52557",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52557.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    620,
+    0
+   ],
+   [
+    0,
+    405
+   ],
+   [
+    742,
+    0
+   ],
+   [
+    546,
+    265
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   310.0,
+   -202.5,
+   371.0,
+   140.5
+  ]
+ },
+ {
+  "id": "k11-52559",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52559.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    185,
+    0
+   ],
+   [
+    222,
+    0
+   ],
+   [
+    766,
+    0
+   ],
+   [
+    453,
+    0
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   92.5,
+   111.0,
+   383.0,
+   226.5
+  ]
+ },
+ {
+  "id": "k11-52561",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52561.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    215,
+    0
+   ],
+   [
+    398,
+    626
+   ],
+   [
+    763,
+    0
+   ],
+   [
+    327,
+    0
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   107.5,
+   -114.0,
+   381.5,
+   163.5
+  ]
+ },
+ {
+  "id": "k11-52563",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52563.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    372
+   ],
+   [
+    0,
+    645
+   ],
+   [
+    389,
+    293
+   ],
+   [
+    0,
+    121
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   -186.0,
+   -322.5,
+   48.0,
+   -60.5
+  ]
+ },
+ {
+  "id": "k11-52567",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52567.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    212,
+    0
+   ],
+   [
+    352,
+    340
+   ],
+   [
+    229,
+    0
+   ],
+   [
+    315,
+    709
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   106.0,
+   6.0,
+   114.5,
+   -197.0
+  ]
+ },
+ {
+  "id": "k11-52595",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52595.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    399,
+    689
+   ],
+   [
+    0,
+    165
+   ],
+   [
+    0,
+    608
+   ],
+   [
+    0,
+    206
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   -145.0,
+   -82.5,
+   -304.0,
+   -103.0
+  ]
+ },
+ {
+  "id": "k11-52605",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52605.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    606
+   ],
+   [
+    563,
+    722
+   ],
+   [
+    758,
+    0
+   ],
+   [
+    411,
+    0
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   -303.0,
+   -79.5,
+   379.0,
+   205.5
+  ]
+ },
+ {
+  "id": "k11-52607",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52607.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    131,
+    0
+   ],
+   [
+    0,
+    560
+   ],
+   [
+    110,
+    0
+   ],
+   [
+    459,
+    0
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   65.5,
+   -280.0,
+   55.0,
+   229.5
+  ]
+ },
+ {
+  "id": "k11-52609",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52609.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    152,
+    0
+   ],
+   [
+    141,
+    0
+   ],
+   [
+    578,
+    0
+   ],
+   [
+    0,
+    360
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   76.0,
+   70.5,
+   289.0,
+   -180.0
+  ]
+ },
+ {
+  "id": "k11-52611",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52611.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    218
+   ],
+   [
+    485,
+    214
+   ],
+   [
+    433,
+    0
+   ],
+   [
+    560,
+    0
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   -109.0,
+   135.5,
+   216.5,
+   280.0
+  ]
+ },
+ {
+  "id": "k11-52613",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52613.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    559,
+    487
+   ],
+   [
+    438,
+    0
+   ],
+   [
+    427,
+    0
+   ],
+   [
+    113,
+    760
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   36.0,
+   219.0,
+   213.5,
+   -323.5
+  ]
+ },
+ {
+  "id": "k11-52615",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52615.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    292,
+    262
+   ],
+   [
+    735,
+    0
+   ],
+   [
+    405,
+    0
+   ],
+   [
+    0,
+    510
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   15.0,
+   367.5,
+   202.5,
+   -255.0
+  ]
+ },
+ {
+  "id": "k11-52617",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52617.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    242,
+    0
+   ],
+   [
+    666,
+    119
+   ],
+   [
+    357,
+    691
+   ],
+   [
+    0,
+    748
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   121.0,
+   273.5,
+   -167.0,
+   -374.0
+  ]
+ },
+ {
+  "id": "k11-52619",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52619.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    219
+   ],
+   [
+    419,
+    325
+   ],
+   [
+    0,
+    205
+   ],
+   [
+    457,
+    363
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   -109.5,
+   47.0,
+   -102.5,
+   47.0
+  ]
+ },
+ {
+  "id": "k11-52621",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52621.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    309,
+    522
+   ],
+   [
+    0,
+    598
+   ],
+   [
+    154,
+    0
+   ],
+   [
+    569,
+    396
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   -106.5,
+   -299.0,
+   77.0,
+   86.5
+  ]
+ },
+ {
+  "id": "k11-52625",
+  "source": "DIAD k11 (corrected by TomoJAX, rows 1076:1084)",
+  "reference_px": null,
+  "file": "real/k11-52625.npz",
+  "n": 2560,
+  "views": 8000,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    689,
+    0
+   ],
+   [
+    284,
+    103
+   ],
+   [
+    629,
+    704
+   ],
+   [
+    391,
+    0
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   344.5,
+   90.5,
+   -37.5,
+   195.5
+  ]
+ },
+ {
+  "id": "i13-159815",
+  "source": "Diamond I13 159815 raw TIFFs, rows 1076:1084, mean flats/darks",
+  "reference_px": 120.0,
+  "reference_note": "Savu record: centre_of_rotation 718.5 in columns 441:-688",
+  "file": "real/i13-159815.npz",
+  "n": 2560,
+  "views": 3001,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    613,
+    0
+   ],
+   [
+    299,
+    0
+   ],
+   [
+    0,
+    344
+   ],
+   [
+    347,
+    542
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   306.5,
+   149.5,
+   -172.0,
+   -97.5
+  ]
+ },
+ {
+  "id": "aps-2bm",
+  "source": "APS 2-BM tomocupy test data, rows 7:15, mean flats/darks",
+  "reference_px": null,
+  "file": "real/aps-2bm.npz",
+  "n": 1536,
+  "views": 720,
+  "crops": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    86
+   ],
+   [
+    0,
+    274
+   ],
+   [
+    0,
+    77
+   ],
+   [
+    169,
+    159
+   ]
+  ],
+  "shifts_px": [
+   0.0,
+   -43.0,
+   -137.0,
+   -38.5,
+   5.0
+  ]
+ }
+]

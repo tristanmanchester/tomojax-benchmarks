@@ -1,0 +1,238 @@
+{
+ "case": {
+  "library": "nabu",
+  "method": "fbp",
+  "mode": "pipeline",
+  "scan": "k11-sim",
+  "region": "all32",
+  "gpus": 1,
+  "gpu_model": "blackwell",
+  "params": [],
+  "id": "k11-sim-all32-nabu-fbp-pipeline-1xblackwell"
+ },
+ "rep": 1,
+ "order_in_job": 44,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796748344.1480718,
+ "worker_exit_s": 14.32,
+ "node": "node-004",
+ "slurm_job": "job-034",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-001",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:45:58",
+ "gpu_use": [
+  {
+   "uuid": "device-001",
+   "peak_mib": 5141,
+   "time_util_mib": [
+    [
+     1796748344.289,
+     0,
+     0
+    ],
+    [
+     1796748344.894,
+     0,
+     0
+    ],
+    [
+     1796748345.395,
+     0,
+     0
+    ],
+    [
+     1796748345.895,
+     0,
+     0
+    ],
+    [
+     1796748346.395,
+     0,
+     0
+    ],
+    [
+     1796748346.897,
+     0,
+     22
+    ],
+    [
+     1796748347.4,
+     0,
+     559
+    ],
+    [
+     1796748347.9,
+     0,
+     561
+    ],
+    [
+     1796748348.401,
+     0,
+     561
+    ],
+    [
+     1796748348.901,
+     0,
+     561
+    ],
+    [
+     1796748349.401,
+     0,
+     561
+    ],
+    [
+     1796748349.904,
+     0,
+     877
+    ],
+    [
+     1796748350.405,
+     0,
+     877
+    ],
+    [
+     1796748350.905,
+     0,
+     957
+    ],
+    [
+     1796748351.405,
+     0,
+     1837
+    ],
+    [
+     1796748351.906,
+     0,
+     4341
+    ],
+    [
+     1796748352.406,
+     0,
+     4983
+    ],
+    [
+     1796748352.907,
+     100,
+     5141
+    ],
+    [
+     1796748353.407,
+     100,
+     5141
+    ],
+    [
+     1796748353.907,
+     0,
+     5141
+    ],
+    [
+     1796748354.407,
+     0,
+     5141
+    ],
+    [
+     1796748354.908,
+     0,
+     5141
+    ],
+    [
+     1796748355.408,
+     0,
+     5141
+    ],
+    [
+     1796748355.908,
+     0,
+     5141
+    ],
+    [
+     1796748356.409,
+     0,
+     5141
+    ],
+    [
+     1796748356.909,
+     0,
+     5141
+    ],
+    [
+     1796748357.41,
+     0,
+     5141
+    ],
+    [
+     1796748357.91,
+     4,
+     885
+    ]
+   ],
+   "mean_util_pct": 7.3
+  }
+ ],
+ "input": "$W/agents/remeasure/harness/inputs/k11-sim_nxtomo.nx",
+ "input_warmup": {
+  "seconds": 0.08,
+  "files": [
+   "$W/agents/remeasure/sim/k11-sim.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-sim_nxtomo.nx",
+   "$W/agents/remeasure/harness/inputs/k11-sim_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-sim-all32-nabu-fbp-pipeline-1xblackwell/rep1/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 0.107,
+    "pipeline": 13.755,
+    "sync": 0.064
+   },
+   "versions": {
+    "nabu": "2026.1.3"
+   },
+   "notes": [],
+   "started_at": 1796748344.2551541,
+   "command": "$W/envs/nabu/bin/nabu $W/agents/remeasure/harness/runs/k11-sim-all32-nabu-fbp-pipeline-1xblackwell/rep1/w0/nabu.conf",
+   "durable_at": 1796748358.0864835,
+   "reported": {
+    "read": 0.39
+   },
+   "output_shape": [
+    32,
+    2560,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     13.755
+    ],
+    "sync": [
+     0.064
+    ]
+   },
+   "host_peak_gib": 5.23,
+   "finished_at": 1796748358.1407971
+  }
+ ],
+ "split": "none",
+ "total_s": 13.94,
+ "stages": {
+  "startup": 0.107,
+  "pipeline": 13.755,
+  "sync": 0.064
+ },
+ "versions": {
+  "nabu": "2026.1.3"
+ },
+ "host_peak_gib": 5.23
+}

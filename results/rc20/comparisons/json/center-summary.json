@@ -1,0 +1,398 @@
+{
+ "Held-out synthetic scans": {
+  "TomoJAX default": {
+   "n": 120,
+   "failed": 0,
+   "within1": 119,
+   "median_px": 0.02929995376729977,
+   "worst_px": 1.955970281081207,
+   "seconds": 0.3045605318620801
+  },
+  "TomoJAX joint": {
+   "n": 120,
+   "failed": 0,
+   "within1": 106,
+   "median_px": 0.03268469879088798,
+   "worst_px": 54.68856127702128,
+   "seconds": 10.417844185372815
+  },
+  "TomoPy default": {
+   "n": 120,
+   "failed": 0,
+   "within1": 15,
+   "median_px": 219.6912986887242,
+   "worst_px": 936.75,
+   "seconds": 6.901914265006781
+  },
+  "TomoPy moderate": {
+   "n": 120,
+   "failed": 0,
+   "within1": 34,
+   "median_px": 335.2740276924864,
+   "worst_px": 1470.5527850112194,
+   "seconds": 26.478276351699606
+  },
+  "TomoPy wide": {
+   "n": 120,
+   "failed": 0,
+   "within1": 15,
+   "median_px": 410.23781975411663,
+   "worst_px": 1804.75,
+   "seconds": 39.39111853041686
+  },
+  "TomoPy default, ten cores": {
+   "n": 120,
+   "failed": 0,
+   "within1": 15,
+   "median_px": 219.6912986887242,
+   "worst_px": 936.75,
+   "seconds": 2.2029130088631064
+  },
+  "TomoPy moderate, ten cores": {
+   "n": 120,
+   "failed": 0,
+   "within1": 34,
+   "median_px": 335.2740276924864,
+   "worst_px": 1470.5527850112194,
+   "seconds": 7.997154619311914
+  },
+  "TomoPy wide, ten cores": {
+   "n": 120,
+   "failed": 0,
+   "within1": 15,
+   "median_px": 410.23781975411663,
+   "worst_px": 1804.75,
+   "seconds": 11.087589343544096
+  },
+  "Algotom default": {
+   "n": 120,
+   "failed": 0,
+   "within1": 9,
+   "median_px": 193.25801364986168,
+   "worst_px": 1020.0,
+   "seconds": 1.561522603733465
+  },
+  "Algotom moderate": {
+   "n": 120,
+   "failed": 0,
+   "within1": 35,
+   "median_px": 332.6715210653924,
+   "worst_px": 1452.1563629890584,
+   "seconds": 4.272967105964199
+  },
+  "Algotom wide": {
+   "n": 120,
+   "failed": 0,
+   "within1": 14,
+   "median_px": 419.1265793801939,
+   "worst_px": 1804.25,
+   "seconds": 5.857717625098303
+  },
+  "Algotom default, ten cores": {
+   "n": 120,
+   "failed": 0,
+   "within1": 9,
+   "median_px": 193.25801364986168,
+   "worst_px": 1020.0,
+   "seconds": 0.8156451929826289
+  },
+  "Algotom moderate, ten cores": {
+   "n": 120,
+   "failed": 0,
+   "within1": 35,
+   "median_px": 332.6715210653924,
+   "worst_px": 1452.1563629890584,
+   "seconds": 2.1784993186593056
+  },
+  "Algotom wide, ten cores": {
+   "n": 120,
+   "failed": 0,
+   "within1": 14,
+   "median_px": 419.1265793801939,
+   "worst_px": 1804.25,
+   "seconds": 2.9741741239558905
+  }
+ },
+ "Held-out real crops": {
+  "TomoJAX default": {
+   "n": 96,
+   "failed": 0,
+   "within1": 95,
+   "median_px": 0.030607312994352043,
+   "worst_px": 1.05358196331008,
+   "seconds": 0.5721852853894234
+  },
+  "TomoJAX joint": {
+   "n": 96,
+   "failed": 0,
+   "within1": 63,
+   "median_px": 0.4803414989468884,
+   "worst_px": 10.272444343988226,
+   "seconds": 15.861820340622216
+  },
+  "TomoPy default": {
+   "n": 96,
+   "failed": 0,
+   "within1": 6,
+   "median_px": 132.625,
+   "worst_px": 433.0,
+   "seconds": 131.9795251910109
+  },
+  "TomoPy moderate": {
+   "n": 96,
+   "failed": 0,
+   "within1": 33,
+   "median_px": 102.25,
+   "worst_px": 993.0,
+   "seconds": 340.3896499760449
+  },
+  "TomoPy wide": {
+   "n": 96,
+   "failed": 0,
+   "within1": 6,
+   "median_px": 903.0,
+   "worst_px": 2396.0,
+   "seconds": 462.3223620641511
+  },
+  "TomoPy default, ten cores": {
+   "n": 96,
+   "failed": 0,
+   "within1": 6,
+   "median_px": 132.625,
+   "worst_px": 433.0,
+   "seconds": 35.9673150095623
+  },
+  "TomoPy moderate, ten cores": {
+   "n": 96,
+   "failed": 0,
+   "within1": 33,
+   "median_px": 102.25,
+   "worst_px": 993.0,
+   "seconds": 84.77157609560527
+  },
+  "TomoPy wide, ten cores": {
+   "n": 96,
+   "failed": 0,
+   "within1": 6,
+   "median_px": 903.0,
+   "worst_px": 2396.0,
+   "seconds": 113.44426139537245
+  },
+  "Algotom default": {
+   "n": 96,
+   "failed": 0,
+   "within1": 32,
+   "median_px": 61.875,
+   "worst_px": 493.25,
+   "seconds": 38.883318363456056
+  },
+  "Algotom moderate": {
+   "n": 96,
+   "failed": 0,
+   "within1": 81,
+   "median_px": 0.25,
+   "worst_px": 993.0,
+   "seconds": 48.667247388511896
+  },
+  "Algotom wide": {
+   "n": 96,
+   "failed": 0,
+   "within1": 28,
+   "median_px": 508.625,
+   "worst_px": 2375.5,
+   "seconds": 51.449304848210886
+  },
+  "Algotom default, ten cores": {
+   "n": 96,
+   "failed": 0,
+   "within1": 32,
+   "median_px": 61.875,
+   "worst_px": 493.25,
+   "seconds": 19.251410239376128
+  },
+  "Algotom moderate, ten cores": {
+   "n": 96,
+   "failed": 0,
+   "within1": 81,
+   "median_px": 0.25,
+   "worst_px": 993.0,
+   "seconds": 23.75808019307442
+  },
+  "Algotom wide, ten cores": {
+   "n": 96,
+   "failed": 0,
+   "within1": 28,
+   "median_px": 508.625,
+   "worst_px": 2375.5,
+   "seconds": 26.4401569517795
+  }
+ },
+ "Stress suite, detector defects": {
+  "TomoJAX default": {
+   "n": 80,
+   "failed": 0,
+   "within1": 71,
+   "median_px": 0.31697484491057537,
+   "worst_px": 2.424328715081117,
+   "seconds": 0.08842502953484654
+  },
+  "TomoPy default": {
+   "n": 80,
+   "failed": 0,
+   "within1": 3,
+   "median_px": 53.40995115901856,
+   "worst_px": 180.64501168091712,
+   "seconds": 0.8457398896571249
+  },
+  "TomoPy wide": {
+   "n": 80,
+   "failed": 0,
+   "within1": 2,
+   "median_px": 163.34345532242682,
+   "worst_px": 300.8483618782698,
+   "seconds": 1.2913892997894436
+  },
+  "Algotom default": {
+   "n": 80,
+   "failed": 0,
+   "within1": 3,
+   "median_px": 74.58898262606705,
+   "worst_px": 161.0956623956582,
+   "seconds": 0.20032650185748935
+  },
+  "Algotom wide": {
+   "n": 80,
+   "failed": 0,
+   "within1": 2,
+   "median_px": 170.15354851591613,
+   "worst_px": 300.8483618782698,
+   "seconds": 0.46617698739282787
+  }
+ },
+ "Stress suite, clean": {
+  "TomoJAX default": {
+   "n": 80,
+   "failed": 0,
+   "within1": 80,
+   "median_px": 0.008686252982059273,
+   "worst_px": 0.06195391424400043,
+   "seconds": 0.08390982449054718
+  },
+  "TomoPy default": {
+   "n": 80,
+   "failed": 0,
+   "within1": 34,
+   "median_px": 9.781062771887875,
+   "worst_px": 128.19987355526746,
+   "seconds": 0.8505077308509499
+  },
+  "TomoPy wide": {
+   "n": 80,
+   "failed": 0,
+   "within1": 15,
+   "median_px": 206.8923870792304,
+   "worst_px": 302.5956623956582,
+   "seconds": 1.2948639909736812
+  },
+  "Algotom default": {
+   "n": 80,
+   "failed": 0,
+   "within1": 18,
+   "median_px": 85.43416317425329,
+   "worst_px": 128.19987355526746,
+   "seconds": 0.20103973150253296
+  },
+  "Algotom wide": {
+   "n": 80,
+   "failed": 0,
+   "within1": 14,
+   "median_px": 207.0173870792304,
+   "worst_px": 301.0956623956582,
+   "seconds": 0.4648377716075629
+  }
+ },
+ "DIAD uncropped vs opposite views": {
+  "TomoJAX default": {
+   "n": 22,
+   "failed": 0,
+   "within1": 22,
+   "median_px": 0.01860613157832658,
+   "worst_px": 0.33450190181275996,
+   "seconds": 2.88392467610538
+  },
+  "TomoPy default": {
+   "n": 22,
+   "failed": 0,
+   "within1": 20,
+   "median_px": 0.2995887398767132,
+   "worst_px": 1.206355459723781,
+   "seconds": 46.432768776779994
+  },
+  "TomoPy wide": {
+   "n": 22,
+   "failed": 0,
+   "within1": 20,
+   "median_px": 0.2995887398767132,
+   "worst_px": 1.206355459723781,
+   "seconds": 108.25041407509707
+  },
+  "Algotom default": {
+   "n": 22,
+   "failed": 0,
+   "within1": 19,
+   "median_px": 0.2582662080586422,
+   "worst_px": 1.706355459723781,
+   "seconds": 20.992898725904524
+  },
+  "Algotom wide": {
+   "n": 22,
+   "failed": 0,
+   "within1": 19,
+   "median_px": 0.2582662080586422,
+   "worst_px": 1.706355459723781,
+   "seconds": 22.42168699274771
+  }
+ },
+ "DIAD cropped": {
+  "TomoJAX default": {
+   "n": 44,
+   "failed": 0,
+   "within1": 44,
+   "median_px": 0.011617662081832236,
+   "worst_px": 0.1387020666932699,
+   "seconds": 0.9498012699186802
+  },
+  "TomoPy default": {
+   "n": 44,
+   "failed": 0,
+   "within1": 0,
+   "median_px": 98.625,
+   "worst_px": 145.0,
+   "seconds": 41.70912331691943
+  },
+  "TomoPy wide": {
+   "n": 44,
+   "failed": 0,
+   "within1": 42,
+   "median_px": 0.25,
+   "worst_px": 1.25,
+   "seconds": 92.4263734202832
+  },
+  "Algotom default": {
+   "n": 44,
+   "failed": 0,
+   "within1": 41,
+   "median_px": 0.25,
+   "worst_px": 126.0,
+   "seconds": 19.465124062728137
+  },
+  "Algotom wide": {
+   "n": 44,
+   "failed": 0,
+   "within1": 41,
+   "median_px": 0.25,
+   "worst_px": 126.0,
+   "seconds": 23.26417878852226
+  }
+ }
+}

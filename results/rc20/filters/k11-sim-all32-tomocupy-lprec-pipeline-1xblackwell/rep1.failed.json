@@ -1,0 +1,75 @@
+{
+ "case": {
+  "library": "tomocupy",
+  "method": "lprec",
+  "mode": "pipeline",
+  "scan": "k11-sim",
+  "region": "all32",
+  "gpus": 1,
+  "gpu_model": "blackwell",
+  "params": [],
+  "id": "k11-sim-all32-tomocupy-lprec-pipeline-1xblackwell"
+ },
+ "rep": 1,
+ "order_in_job": 23,
+ "status": "failed",
+ "exit_codes": [
+  1
+ ],
+ "launch_at": 1796796268.8785655,
+ "worker_exit_s": 1.65,
+ "node": "node-004",
+ "slurm_job": "job-032",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-001",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-09 06:04:30",
+ "gpu_use": [
+  {
+   "uuid": "device-001",
+   "peak_mib": 561,
+   "time_util_mib": [
+    [
+     1796796268.961,
+     0,
+     0
+    ],
+    [
+     1796796269.515,
+     0,
+     0
+    ],
+    [
+     1796796270.015,
+     0,
+     561
+    ]
+   ],
+   "mean_util_pct": 0.0
+  }
+ ],
+ "input": "$W/agents/remeasure/filters/inputs/k11-sim_rowbands.h5",
+ "input_warmup": {
+  "seconds": 0.17,
+  "files": [
+   "$W/agents/remeasure/sim/k11-sim.nxs",
+   "$W/agents/remeasure/filters/inputs/k11-sim_rowbands.h5"
+  ]
+ },
+ "check_slice": null,
+ "workers": [
+  null
+ ],
+ "split": "none",
+ "failure_reason": "LPRec requires uniformly sampled [0°, 180°) views",
+ "log_tails": [
+  "lprec method works only with equally spaced angles in the interval [0,180) deg."
+ ]
+}

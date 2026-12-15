@@ -1,0 +1,198 @@
+{
+ "case": {
+  "library": "tomojax-nexus",
+  "method": "fbp",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "band16",
+  "gpus": 1,
+  "gpu_model": "v100s",
+  "params": [],
+  "id": "k11-52544-band16-tomojax-nexus-fbp-pipeline-1xv100s"
+ },
+ "rep": 1,
+ "order_in_job": 25,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796747936.00489,
+ "worker_exit_s": 10.57,
+ "node": "node-001",
+ "slurm_job": "job-035",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-013",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:39:06",
+ "gpu_use": [
+  {
+   "uuid": "device-013",
+   "peak_mib": 4590,
+   "time_util_mib": [
+    [
+     1796747936.044,
+     0,
+     0
+    ],
+    [
+     1796747936.545,
+     0,
+     0
+    ],
+    [
+     1796747937.046,
+     0,
+     0
+    ],
+    [
+     1796747937.547,
+     0,
+     0
+    ],
+    [
+     1796747938.048,
+     0,
+     0
+    ],
+    [
+     1796747938.549,
+     0,
+     0
+    ],
+    [
+     1796747939.051,
+     0,
+     312
+    ],
+    [
+     1796747939.552,
+     0,
+     312
+    ],
+    [
+     1796747940.053,
+     0,
+     314
+    ],
+    [
+     1796747940.554,
+     0,
+     316
+    ],
+    [
+     1796747941.055,
+     0,
+     316
+    ],
+    [
+     1796747941.556,
+     3,
+     472
+    ],
+    [
+     1796747942.058,
+     18,
+     1498
+    ],
+    [
+     1796747942.559,
+     0,
+     1498
+    ],
+    [
+     1796747943.06,
+     4,
+     4570
+    ],
+    [
+     1796747943.561,
+     0,
+     4590
+    ],
+    [
+     1796747944.062,
+     0,
+     4590
+    ],
+    [
+     1796747944.563,
+     100,
+     4590
+    ],
+    [
+     1796747945.064,
+     92,
+     4590
+    ],
+    [
+     1796747945.565,
+     96,
+     4590
+    ],
+    [
+     1796747946.067,
+     1,
+     4590
+    ]
+   ],
+   "mean_util_pct": 15.0
+  }
+ ],
+ "input": "$NEXUS/k11-52544.nxs",
+ "input_warmup": {
+  "seconds": 16.49,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$NEXUS/k11-52544/k11-52544-imaging.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-52544-band16-tomojax-nexus-fbp-pipeline-1xv100s/rep1/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 0.238,
+    "pipeline": 10.185
+   },
+   "versions": {
+    "tomojax": "1.0.0rc20",
+    "jax": "0.12.1"
+   },
+   "notes": [
+    "The pipeline is the command line from launch to exit; the file is fsynced after."
+   ],
+   "started_at": 1796747936.2419968,
+   "command": "$W/agents/remeasure/envs/tj/bin/tomojax reconstruct $NEXUS/k11-52544.nxs -o $W/agents/remeasure/harness/volumes/k11-52544-band16-tomojax-nexus-fbp-pipeline-1xv100s/w0/volume.nxs --method fbp --progress none --slices 1072:1088",
+   "durable_at": 1796747946.4474611,
+   "output_shape": [
+    16,
+    2560,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     10.185
+    ]
+   },
+   "host_peak_gib": 2.12,
+   "finished_at": 1796747946.5230134
+  }
+ ],
+ "split": "none",
+ "total_s": 10.44,
+ "stages": {
+  "startup": 0.238,
+  "pipeline": 10.185
+ },
+ "versions": {
+  "tomojax": "1.0.0rc20",
+  "jax": "0.12.1"
+ },
+ "host_peak_gib": 2.12
+}

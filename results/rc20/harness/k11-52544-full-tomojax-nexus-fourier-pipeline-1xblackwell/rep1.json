@@ -1,0 +1,283 @@
+{
+ "case": {
+  "library": "tomojax-nexus",
+  "method": "fourier",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "full",
+  "gpus": 1,
+  "gpu_model": "blackwell",
+  "params": [],
+  "id": "k11-52544-full-tomojax-nexus-fourier-pipeline-1xblackwell"
+ },
+ "rep": 1,
+ "order_in_job": 5,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796753970.308383,
+ "worker_exit_s": 19.24,
+ "node": "node-006",
+ "slurm_job": "job-038",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-021",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-08 18:19:49",
+ "gpu_use": [
+  {
+   "uuid": "device-021",
+   "peak_mib": 6901,
+   "time_util_mib": [
+    [
+     1796753970.409,
+     0,
+     0
+    ],
+    [
+     1796753970.969,
+     0,
+     0
+    ],
+    [
+     1796753971.469,
+     0,
+     0
+    ],
+    [
+     1796753971.969,
+     0,
+     0
+    ],
+    [
+     1796753972.47,
+     0,
+     0
+    ],
+    [
+     1796753972.97,
+     0,
+     0
+    ],
+    [
+     1796753973.471,
+     0,
+     1
+    ],
+    [
+     1796753973.981,
+     0,
+     559
+    ],
+    [
+     1796753974.481,
+     0,
+     575
+    ],
+    [
+     1796753974.982,
+     0,
+     941
+    ],
+    [
+     1796753975.482,
+     1,
+     2857
+    ],
+    [
+     1796753975.982,
+     0,
+     4397
+    ],
+    [
+     1796753976.483,
+     1,
+     6275
+    ],
+    [
+     1796753976.983,
+     0,
+     6275
+    ],
+    [
+     1796753977.484,
+     79,
+     6901
+    ],
+    [
+     1796753977.984,
+     71,
+     6901
+    ],
+    [
+     1796753978.485,
+     90,
+     6901
+    ],
+    [
+     1796753978.985,
+     87,
+     6901
+    ],
+    [
+     1796753979.485,
+     39,
+     6901
+    ],
+    [
+     1796753979.986,
+     92,
+     6901
+    ],
+    [
+     1796753980.486,
+     0,
+     6901
+    ],
+    [
+     1796753980.987,
+     90,
+     6901
+    ],
+    [
+     1796753981.487,
+     84,
+     6901
+    ],
+    [
+     1796753981.987,
+     90,
+     6901
+    ],
+    [
+     1796753982.488,
+     90,
+     6901
+    ],
+    [
+     1796753982.988,
+     92,
+     6901
+    ],
+    [
+     1796753983.489,
+     91,
+     6901
+    ],
+    [
+     1796753983.989,
+     86,
+     6901
+    ],
+    [
+     1796753984.49,
+     91,
+     6901
+    ],
+    [
+     1796753984.99,
+     20,
+     6901
+    ],
+    [
+     1796753985.49,
+     93,
+     6901
+    ],
+    [
+     1796753985.991,
+     0,
+     6901
+    ],
+    [
+     1796753986.491,
+     91,
+     6901
+    ],
+    [
+     1796753986.991,
+     89,
+     6901
+    ],
+    [
+     1796753987.492,
+     89,
+     6901
+    ],
+    [
+     1796753987.992,
+     91,
+     6901
+    ],
+    [
+     1796753988.493,
+     93,
+     6901
+    ],
+    [
+     1796753988.993,
+     2,
+     6901
+    ]
+   ],
+   "mean_util_pct": 45.8
+  }
+ ],
+ "input": "$NEXUS/k11-52544.nxs",
+ "input_warmup": {
+  "seconds": 8.07,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$NEXUS/k11-52544/k11-52544-imaging.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-52544-full-tomojax-nexus-fourier-pipeline-1xblackwell/rep1/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 0.404,
+    "pipeline": 18.609
+   },
+   "versions": {
+    "tomojax": "1.0.0rc20",
+    "jax": "0.12.1"
+   },
+   "notes": [
+    "The pipeline is the command line from launch to exit; the file is fsynced after."
+   ],
+   "started_at": 1796753970.7124236,
+   "command": "$W/agents/remeasure/envs/tj/bin/tomojax reconstruct $NEXUS/k11-52544.nxs -o $W/agents/remeasure/harness/volumes/k11-52544-full-tomojax-nexus-fourier-pipeline-1xblackwell/w0/volume.nxs --method fourier --progress none",
+   "durable_at": 1796753989.3246834,
+   "output_shape": [
+    2160,
+    2560,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     18.609
+    ]
+   },
+   "host_peak_gib": 24.15,
+   "finished_at": 1796753989.3940406
+  }
+ ],
+ "split": "none",
+ "total_s": 19.02,
+ "stages": {
+  "startup": 0.404,
+  "pipeline": 18.609
+ },
+ "versions": {
+  "tomojax": "1.0.0rc20",
+  "jax": "0.12.1"
+ },
+ "host_peak_gib": 24.15
+}

@@ -1,0 +1,62 @@
+{
+ "case": {
+  "library": "cil",
+  "method": "fbp",
+  "mode": "staged",
+  "scan": "k11-sim",
+  "region": "all32",
+  "gpus": 1,
+  "gpu_model": "v100s",
+  "params": [],
+  "id": "k11-sim-all32-cil-fbp-staged-1xv100s"
+ },
+ "rep": 1,
+ "order_in_job": 69,
+ "status": "failed",
+ "exit_codes": [
+  1
+ ],
+ "launch_at": 1796749230.5574248,
+ "worker_exit_s": 0.55,
+ "node": "node-001",
+ "slurm_job": "job-035",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-013",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-08 17:00:31",
+ "gpu_use": [
+  {
+   "uuid": "device-013",
+   "peak_mib": 0,
+   "time_util_mib": [
+    [
+     1796749230.603,
+     0,
+     0
+    ]
+   ],
+   "mean_util_pct": 0.0
+  }
+ ],
+ "input": "$W/agents/remeasure/harness/inputs/k11-sim_rowbands.h5",
+ "input_warmup": {
+  "seconds": 0.21,
+  "files": [
+   "$W/agents/remeasure/sim/k11-sim.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-sim_rowbands.h5"
+  ]
+ },
+ "check_slice": null,
+ "workers": [
+  null
+ ],
+ "split": "none",
+ "failure_reason": "Worker exit 1"
+}

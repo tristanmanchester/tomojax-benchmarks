@@ -1,0 +1,158 @@
+{
+ "case": {
+  "library": "tomojax-nexus",
+  "method": "fourier",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "band256",
+  "gpus": 1,
+  "gpu_model": "blackwell",
+  "params": [],
+  "id": "k11-52544-band256-tomojax-nexus-fourier-pipeline-1xblackwell"
+ },
+ "rep": 3,
+ "order_in_job": 75,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796767177.0029795,
+ "worker_exit_s": 6.67,
+ "node": "node-004",
+ "slurm_job": "job-036",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-001",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-08 21:59:43",
+ "gpu_use": [
+  {
+   "uuid": "device-001",
+   "peak_mib": 6709,
+   "time_util_mib": [
+    [
+     1796767177.083,
+     0,
+     0
+    ],
+    [
+     1796767177.607,
+     0,
+     0
+    ],
+    [
+     1796767178.107,
+     0,
+     0
+    ],
+    [
+     1796767178.607,
+     0,
+     0
+    ],
+    [
+     1796767179.108,
+     0,
+     22
+    ],
+    [
+     1796767179.611,
+     0,
+     575
+    ],
+    [
+     1796767180.111,
+     4,
+     1363
+    ],
+    [
+     1796767180.611,
+     3,
+     4203
+    ],
+    [
+     1796767181.112,
+     1,
+     6083
+    ],
+    [
+     1796767181.612,
+     2,
+     6083
+    ],
+    [
+     1796767182.113,
+     94,
+     6709
+    ],
+    [
+     1796767182.613,
+     92,
+     6709
+    ],
+    [
+     1796767183.119,
+     4,
+     6709
+    ]
+   ],
+   "mean_util_pct": 15.4
+  }
+ ],
+ "input": "$NEXUS/k11-52544.nxs",
+ "input_warmup": {
+  "seconds": 10.0,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$NEXUS/k11-52544/k11-52544-imaging.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-52544-band256-tomojax-nexus-fourier-pipeline-1xblackwell/rep3/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 0.189,
+    "pipeline": 6.245
+   },
+   "versions": {
+    "tomojax": "1.0.0rc20",
+    "jax": "0.12.1"
+   },
+   "notes": [
+    "The pipeline is the command line from launch to exit; the file is fsynced after."
+   ],
+   "started_at": 1796767177.1914444,
+   "command": "$W/agents/remeasure/envs/tj/bin/tomojax reconstruct $NEXUS/k11-52544.nxs -o $W/agents/remeasure/harness/volumes/k11-52544-band256-tomojax-nexus-fourier-pipeline-1xblackwell/w0/volume.nxs --method fourier --progress none --slices 952:1208",
+   "durable_at": 1796767183.4411783,
+   "output_shape": [
+    256,
+    2560,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     6.245
+    ]
+   },
+   "host_peak_gib": 11.54,
+   "finished_at": 1796767183.5000243
+  }
+ ],
+ "split": "none",
+ "total_s": 6.44,
+ "stages": {
+  "startup": 0.189,
+  "pipeline": 6.245
+ },
+ "versions": {
+  "tomojax": "1.0.0rc20",
+  "jax": "0.12.1"
+ },
+ "host_peak_gib": 11.54
+}

@@ -1,0 +1,537 @@
+{
+ "case": {
+  "library": "tomocupy",
+  "method": "lprec",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "full",
+  "gpus": 8,
+  "gpu_model": "blackwell",
+  "params": [
+   [
+    "nsino",
+    32
+   ]
+  ],
+  "id": "k11-52544-full-tomocupy-lprec-pipeline-nsino32-8xblackwell"
+ },
+ "rep": 1,
+ "order_in_job": 39,
+ "status": "failed",
+ "exit_codes": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "launch_at": 1796796618.1752763,
+ "worker_exit_s": 4.86,
+ "node": "node-004",
+ "slurm_job": "job-032",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-001",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "1",
+   "uuid": "device-006",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "2",
+   "uuid": "device-007",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "3",
+   "uuid": "device-008",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "4",
+   "uuid": "device-009",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "5",
+   "uuid": "device-010",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "6",
+   "uuid": "device-011",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  },
+  {
+   "index": "7",
+   "uuid": "device-012",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-09 06:10:23",
+ "gpu_use": [
+  {
+   "uuid": "device-001",
+   "peak_mib": 563,
+   "time_util_mib": [
+    [
+     1796796618.284,
+     0,
+     0
+    ],
+    [
+     1796796618.837,
+     0,
+     0
+    ],
+    [
+     1796796619.342,
+     0,
+     1
+    ],
+    [
+     1796796619.884,
+     0,
+     1
+    ],
+    [
+     1796796620.423,
+     0,
+     1
+    ],
+    [
+     1796796620.97,
+     0,
+     3
+    ],
+    [
+     1796796621.48,
+     0,
+     3
+    ],
+    [
+     1796796622.001,
+     0,
+     41
+    ],
+    [
+     1796796622.516,
+     0,
+     563
+    ]
+   ],
+   "mean_util_pct": 0.0
+  },
+  {
+   "uuid": "device-006",
+   "peak_mib": 563,
+   "time_util_mib": [
+    [
+     1796796618.295,
+     0,
+     0
+    ],
+    [
+     1796796618.837,
+     0,
+     0
+    ],
+    [
+     1796796619.349,
+     0,
+     1
+    ],
+    [
+     1796796619.89,
+     0,
+     1
+    ],
+    [
+     1796796620.429,
+     0,
+     3
+    ],
+    [
+     1796796620.97,
+     0,
+     22
+    ],
+    [
+     1796796621.48,
+     0,
+     22
+    ],
+    [
+     1796796622.001,
+     0,
+     561
+    ],
+    [
+     1796796622.52,
+     0,
+     563
+    ]
+   ],
+   "mean_util_pct": 0.0
+  },
+  {
+   "uuid": "device-007",
+   "peak_mib": 563,
+   "time_util_mib": [
+    [
+     1796796618.31,
+     0,
+     0
+    ],
+    [
+     1796796618.837,
+     0,
+     0
+    ],
+    [
+     1796796619.352,
+     0,
+     1
+    ],
+    [
+     1796796619.893,
+     0,
+     1
+    ],
+    [
+     1796796620.435,
+     0,
+     1
+    ],
+    [
+     1796796620.97,
+     0,
+     1
+    ],
+    [
+     1796796621.48,
+     0,
+     3
+    ],
+    [
+     1796796622.001,
+     0,
+     41
+    ],
+    [
+     1796796622.52,
+     0,
+     563
+    ]
+   ],
+   "mean_util_pct": 0.0
+  },
+  {
+   "uuid": "device-008",
+   "peak_mib": 563,
+   "time_util_mib": [
+    [
+     1796796618.31,
+     0,
+     0
+    ],
+    [
+     1796796618.837,
+     0,
+     0
+    ],
+    [
+     1796796619.357,
+     0,
+     1
+    ],
+    [
+     1796796619.9,
+     0,
+     1
+    ],
+    [
+     1796796620.435,
+     0,
+     1
+    ],
+    [
+     1796796620.971,
+     0,
+     1
+    ],
+    [
+     1796796621.48,
+     0,
+     3
+    ],
+    [
+     1796796622.001,
+     0,
+     41
+    ],
+    [
+     1796796622.521,
+     0,
+     563
+    ]
+   ],
+   "mean_util_pct": 0.0
+  },
+  {
+   "uuid": "device-009",
+   "peak_mib": 563,
+   "time_util_mib": [
+    [
+     1796796618.316,
+     0,
+     0
+    ],
+    [
+     1796796618.837,
+     0,
+     0
+    ],
+    [
+     1796796619.365,
+     0,
+     0
+    ],
+    [
+     1796796619.903,
+     0,
+     1
+    ],
+    [
+     1796796620.447,
+     0,
+     1
+    ],
+    [
+     1796796620.971,
+     0,
+     1
+    ],
+    [
+     1796796621.493,
+     0,
+     1
+    ],
+    [
+     1796796622.001,
+     0,
+     39
+    ],
+    [
+     1796796622.521,
+     0,
+     563
+    ]
+   ],
+   "mean_util_pct": 0.0
+  },
+  {
+   "uuid": "device-010",
+   "peak_mib": 563,
+   "time_util_mib": [
+    [
+     1796796618.321,
+     0,
+     0
+    ],
+    [
+     1796796618.837,
+     0,
+     0
+    ],
+    [
+     1796796619.372,
+     0,
+     0
+    ],
+    [
+     1796796619.91,
+     0,
+     1
+    ],
+    [
+     1796796620.451,
+     0,
+     1
+    ],
+    [
+     1796796620.971,
+     0,
+     3
+    ],
+    [
+     1796796621.493,
+     0,
+     3
+    ],
+    [
+     1796796622.001,
+     0,
+     39
+    ],
+    [
+     1796796622.521,
+     0,
+     563
+    ]
+   ],
+   "mean_util_pct": 0.0
+  },
+  {
+   "uuid": "device-011",
+   "peak_mib": 563,
+   "time_util_mib": [
+    [
+     1796796618.336,
+     0,
+     0
+    ],
+    [
+     1796796618.837,
+     0,
+     0
+    ],
+    [
+     1796796619.374,
+     0,
+     0
+    ],
+    [
+     1796796619.914,
+     0,
+     1
+    ],
+    [
+     1796796620.462,
+     0,
+     1
+    ],
+    [
+     1796796620.971,
+     0,
+     3
+    ],
+    [
+     1796796621.499,
+     0,
+     3
+    ],
+    [
+     1796796622.001,
+     0,
+     39
+    ],
+    [
+     1796796622.521,
+     0,
+     563
+    ]
+   ],
+   "mean_util_pct": 0.0
+  },
+  {
+   "uuid": "device-012",
+   "peak_mib": 563,
+   "time_util_mib": [
+    [
+     1796796618.337,
+     0,
+     0
+    ],
+    [
+     1796796618.837,
+     0,
+     0
+    ],
+    [
+     1796796619.375,
+     0,
+     0
+    ],
+    [
+     1796796619.917,
+     0,
+     1
+    ],
+    [
+     1796796620.469,
+     0,
+     1
+    ],
+    [
+     1796796620.971,
+     0,
+     1
+    ],
+    [
+     1796796621.5,
+     0,
+     22
+    ],
+    [
+     1796796622.002,
+     0,
+     561
+    ],
+    [
+     1796796622.522,
+     0,
+     563
+    ]
+   ],
+   "mean_util_pct": 0.0
+  }
+ ],
+ "input": "$W/agents/remeasure/filters/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 8.23,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/filters/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": null,
+ "workers": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "split": "rows",
+ "failure_reason": "LPRec requires uniformly sampled [0°, 180°) views",
+ "log_tails": [
+  "lprec method works only with equally spaced angles in the interval [0,180) deg."
+ ]
+}

@@ -1,0 +1,34 @@
+[
+ {
+  "rep": 0,
+  "cold": true,
+  "seconds": 43.46095118904486,
+  "landmark_rms_px": 0.024579355236840773,
+  "worst_view_px": 0.08175270072643862,
+  "image_relative_l2": 0.030549179289020508
+ },
+ {
+  "rep": 1,
+  "cold": false,
+  "seconds": 36.11662568571046,
+  "landmark_rms_px": 0.024579355236840773,
+  "worst_view_px": 0.08175270072643862,
+  "image_relative_l2": 0.030549179289020508
+ },
+ {
+  "rep": 2,
+  "cold": false,
+  "seconds": 36.290476927068084,
+  "landmark_rms_px": 0.024579355236840773,
+  "worst_view_px": 0.08175270072643862,
+  "image_relative_l2": 0.030549179289020508
+ },
+ {
+  "rep": 3,
+  "cold": false,
+  "seconds": 37.48007268644869,
+  "landmark_rms_px": 0.024579355236840773,
+  "worst_view_px": 0.08175270072643862,
+  "image_relative_l2": 0.030549179289020508
+ }
+]

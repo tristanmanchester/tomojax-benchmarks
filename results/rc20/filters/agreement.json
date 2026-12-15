@@ -1,0 +1,647 @@
+{
+ "reference": "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xblackwell",
+ "cases": {
+  "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-1xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 0.96272,
+   "corr_5x5": 0.98977,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.553,
+   "grid_shift_yx": [
+    0.5,
+    -0.5
+   ],
+   "corr_shifted_grid": 0.96827
+  },
+  "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-1xv100s": {
+   "job": "job-033",
+   "rep": 1,
+   "corr": 0.96272,
+   "corr_5x5": 0.98977,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.553,
+   "grid_shift_yx": [
+    0.5,
+    -0.5
+   ],
+   "corr_shifted_grid": 0.96827
+  },
+  "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-4xv100s": {
+   "job": "job-033",
+   "rep": 1,
+   "corr": 0.96272,
+   "corr_5x5": 0.98977,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.553,
+   "grid_shift_yx": [
+    0.5,
+    -0.5
+   ],
+   "corr_shifted_grid": 0.96827
+  },
+  "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-8xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 0.96272,
+   "corr_5x5": 0.98977,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.553,
+   "grid_shift_yx": [
+    0.5,
+    -0.5
+   ],
+   "corr_shifted_grid": 0.96827
+  },
+  "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino16-1xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 0.96272,
+   "corr_5x5": 0.98977,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.553,
+   "grid_shift_yx": [
+    0.5,
+    -0.5
+   ],
+   "corr_shifted_grid": 0.96827
+  },
+  "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino16-1xv100s": {
+   "job": "job-033",
+   "rep": 1,
+   "corr": 0.96272,
+   "corr_5x5": 0.98977,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.553,
+   "grid_shift_yx": [
+    0.5,
+    -0.5
+   ],
+   "corr_shifted_grid": 0.96827
+  },
+  "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino16-4xv100s": {
+   "job": "job-033",
+   "rep": 1,
+   "corr": 0.96272,
+   "corr_5x5": 0.98977,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.553,
+   "grid_shift_yx": [
+    0.5,
+    -0.5
+   ],
+   "corr_shifted_grid": 0.96827
+  },
+  "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino16-8xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 0.96272,
+   "corr_5x5": 0.98977,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.553,
+   "grid_shift_yx": [
+    0.5,
+    -0.5
+   ],
+   "corr_shifted_grid": 0.96827
+  },
+  "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino32-1xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 0.96272,
+   "corr_5x5": 0.98977,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.553,
+   "grid_shift_yx": [
+    0.5,
+    -0.5
+   ],
+   "corr_shifted_grid": 0.96827
+  },
+  "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino32-8xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 0.96272,
+   "corr_5x5": 0.98977,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.553,
+   "grid_shift_yx": [
+    0.5,
+    -0.5
+   ],
+   "corr_shifted_grid": 0.96827
+  },
+  "k11-52544-band256-tomojax-fourier-pipeline-1xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 0.98794,
+   "corr_5x5": 0.99989,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 1.0283
+  },
+  "k11-52544-band256-tomojax-fourier-pipeline-1xv100s": {
+   "job": "job-033",
+   "rep": 1,
+   "corr": 0.98794,
+   "corr_5x5": 0.99989,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 1.0283
+  },
+  "k11-52544-band256-tomojax-fourier-pipeline-4xv100s": {
+   "job": "job-033",
+   "rep": 1,
+   "corr": 0.98794,
+   "corr_5x5": 0.99989,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 1.0283
+  },
+  "k11-52544-band256-tomojax-fourier-pipeline-8xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 0.98794,
+   "corr_5x5": 0.99989,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 1.0283
+  },
+  "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 1.0,
+   "corr_5x5": 1.0,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 1.0
+  },
+  "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xv100s": {
+   "job": "job-033",
+   "rep": 1,
+   "corr": 1.0,
+   "corr_5x5": 1.0,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 1.0
+  },
+  "k11-52544-band256-tomojax-fourier-ramp-pipeline-4xv100s": {
+   "job": "job-033",
+   "rep": 1,
+   "corr": 1.0,
+   "corr_5x5": 1.0,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 1.0
+  },
+  "k11-52544-band256-tomojax-fourier-ramp-pipeline-8xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 1.0,
+   "corr_5x5": 1.0,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 1.0
+  },
+  "k11-52544-band256-tomojax-fourier-shepp-logan-pipeline-1xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 0.99877,
+   "corr_5x5": 0.99999,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.9876
+  },
+  "k11-52544-band256-tomojax-fourier-shepp-logan-pipeline-1xv100s": {
+   "job": "job-033",
+   "rep": 1,
+   "corr": 0.99877,
+   "corr_5x5": 0.99999,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.9876
+  },
+  "k11-52544-band256-tomojax-fourier-shepp-logan-pipeline-4xv100s": {
+   "job": "job-033",
+   "rep": 1,
+   "corr": 0.99877,
+   "corr_5x5": 0.99999,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.9876
+  },
+  "k11-52544-band256-tomojax-fourier-shepp-logan-pipeline-8xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 0.99877,
+   "corr_5x5": 0.99999,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.9876
+  },
+  "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-1xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 0.96272,
+   "corr_5x5": 0.98977,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.553,
+   "grid_shift_yx": [
+    0.5,
+    -0.5
+   ],
+   "corr_shifted_grid": 0.96827
+  },
+  "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-1xv100s": {
+   "job": "job-033",
+   "rep": 1,
+   "corr": 0.96272,
+   "corr_5x5": 0.98977,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.553,
+   "grid_shift_yx": [
+    0.5,
+    -0.5
+   ],
+   "corr_shifted_grid": 0.96827
+  },
+  "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-4xv100s": {
+   "job": "job-033",
+   "rep": 1,
+   "corr": 0.96272,
+   "corr_5x5": 0.98977,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.553,
+   "grid_shift_yx": [
+    0.5,
+    -0.5
+   ],
+   "corr_shifted_grid": 0.96827
+  },
+  "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-8xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 0.96272,
+   "corr_5x5": 0.98977,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.553,
+   "grid_shift_yx": [
+    0.5,
+    -0.5
+   ],
+   "corr_shifted_grid": 0.96827
+  },
+  "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino16-1xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 0.96272,
+   "corr_5x5": 0.98977,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.553,
+   "grid_shift_yx": [
+    0.5,
+    -0.5
+   ],
+   "corr_shifted_grid": 0.96827
+  },
+  "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino16-1xv100s": {
+   "job": "job-033",
+   "rep": 1,
+   "corr": 0.96272,
+   "corr_5x5": 0.98977,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.553,
+   "grid_shift_yx": [
+    0.5,
+    -0.5
+   ],
+   "corr_shifted_grid": 0.96827
+  },
+  "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino16-4xv100s": {
+   "job": "job-033",
+   "rep": 1,
+   "corr": 0.96272,
+   "corr_5x5": 0.98977,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.553,
+   "grid_shift_yx": [
+    0.5,
+    -0.5
+   ],
+   "corr_shifted_grid": 0.96827
+  },
+  "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino16-8xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 0.96272,
+   "corr_5x5": 0.98977,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.553,
+   "grid_shift_yx": [
+    0.5,
+    -0.5
+   ],
+   "corr_shifted_grid": 0.96827
+  },
+  "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino32-1xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 0.96272,
+   "corr_5x5": 0.98977,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.553,
+   "grid_shift_yx": [
+    0.5,
+    -0.5
+   ],
+   "corr_shifted_grid": 0.96827
+  },
+  "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino32-8xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 0.96272,
+   "corr_5x5": 0.98977,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.553,
+   "grid_shift_yx": [
+    0.5,
+    -0.5
+   ],
+   "corr_shifted_grid": 0.96827
+  },
+  "k11-52544-full-tomojax-fourier-pipeline-1xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 0.98794,
+   "corr_5x5": 0.99989,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 1.0283
+  },
+  "k11-52544-full-tomojax-fourier-pipeline-1xv100s": {
+   "job": "job-033",
+   "rep": 1,
+   "corr": 0.98794,
+   "corr_5x5": 0.99989,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 1.0283
+  },
+  "k11-52544-full-tomojax-fourier-pipeline-4xv100s": {
+   "job": "job-033",
+   "rep": 1,
+   "corr": 0.98794,
+   "corr_5x5": 0.99989,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 1.0283
+  },
+  "k11-52544-full-tomojax-fourier-pipeline-8xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 0.98794,
+   "corr_5x5": 0.99989,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 1.0283
+  },
+  "k11-52544-full-tomojax-fourier-ramp-pipeline-1xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 1.0,
+   "corr_5x5": 1.0,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 1.0
+  },
+  "k11-52544-full-tomojax-fourier-ramp-pipeline-1xv100s": {
+   "job": "job-033",
+   "rep": 1,
+   "corr": 1.0,
+   "corr_5x5": 1.0,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 1.0
+  },
+  "k11-52544-full-tomojax-fourier-ramp-pipeline-4xv100s": {
+   "job": "job-033",
+   "rep": 1,
+   "corr": 1.0,
+   "corr_5x5": 1.0,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 1.0
+  },
+  "k11-52544-full-tomojax-fourier-ramp-pipeline-8xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 1.0,
+   "corr_5x5": 1.0,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 1.0
+  },
+  "k11-52544-full-tomojax-fourier-shepp-logan-pipeline-1xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 0.99877,
+   "corr_5x5": 0.99999,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.9876
+  },
+  "k11-52544-full-tomojax-fourier-shepp-logan-pipeline-1xv100s": {
+   "job": "job-033",
+   "rep": 1,
+   "corr": 0.99877,
+   "corr_5x5": 0.99999,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.9876
+  },
+  "k11-52544-full-tomojax-fourier-shepp-logan-pipeline-4xv100s": {
+   "job": "job-033",
+   "rep": 1,
+   "corr": 0.99877,
+   "corr_5x5": 0.99999,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.9876
+  },
+  "k11-52544-full-tomojax-fourier-shepp-logan-pipeline-8xblackwell": {
+   "job": "job-032",
+   "rep": 1,
+   "corr": 0.99877,
+   "corr_5x5": 0.99999,
+   "orientation": "id",
+   "mirror": false,
+   "scale_vs_reference": 0.9876
+  }
+ },
+ "pairs": {
+  "tomocupy-fourierrec-parzen | tomojax-fourier": 0.92832,
+  "tomocupy-fourierrec-parzen | tomojax-fourier-ramp": 0.96272,
+  "tomocupy-fourierrec-parzen | tomojax-fourier-shepp-logan": 0.97187,
+  "tomojax-fourier | tomojax-fourier-ramp": 0.98794,
+  "tomojax-fourier | tomojax-fourier-shepp-logan": 0.9815,
+  "tomojax-fourier-ramp | tomojax-fourier-shepp-logan": 0.99877
+ },
+ "pair_details": {
+  "tomocupy-fourierrec-parzen | tomojax-fourier": {
+   "a": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-1xblackwell",
+   "b": "k11-52544-band256-tomojax-fourier-pipeline-1xblackwell",
+   "orientation": "id",
+   "corr_5x5": 0.98901,
+   "corr_shifted_grid": 0.93413,
+   "corr_shifted_5x5": 0.99278
+  },
+  "tomocupy-fourierrec-parzen | tomojax-fourier-ramp": {
+   "a": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-1xblackwell",
+   "b": "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xblackwell",
+   "orientation": "id",
+   "corr_5x5": 0.98977,
+   "corr_shifted_grid": 0.96827,
+   "corr_shifted_5x5": 0.99351
+  },
+  "tomocupy-fourierrec-parzen | tomojax-fourier-shepp-logan": {
+   "a": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-1xblackwell",
+   "b": "k11-52544-band256-tomojax-fourier-shepp-logan-pipeline-1xblackwell",
+   "orientation": "id",
+   "corr_5x5": 0.99004,
+   "corr_shifted_grid": 0.97728,
+   "corr_shifted_5x5": 0.99378
+  },
+  "tomojax-fourier | tomojax-fourier-ramp": {
+   "a": "k11-52544-band256-tomojax-fourier-pipeline-1xblackwell",
+   "b": "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xblackwell",
+   "orientation": "id",
+   "corr_5x5": 0.99989,
+   "corr_shifted_grid": 0.98794,
+   "corr_shifted_5x5": 0.99989
+  },
+  "tomojax-fourier | tomojax-fourier-shepp-logan": {
+   "a": "k11-52544-band256-tomojax-fourier-pipeline-1xblackwell",
+   "b": "k11-52544-band256-tomojax-fourier-shepp-logan-pipeline-1xblackwell",
+   "orientation": "id",
+   "corr_5x5": 0.99981,
+   "corr_shifted_grid": 0.9815,
+   "corr_shifted_5x5": 0.99981
+  },
+  "tomojax-fourier-ramp | tomojax-fourier-shepp-logan": {
+   "a": "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xblackwell",
+   "b": "k11-52544-band256-tomojax-fourier-shepp-logan-pipeline-1xblackwell",
+   "orientation": "id",
+   "corr_5x5": 0.99999,
+   "corr_shifted_grid": 0.99877,
+   "corr_shifted_5x5": 0.99999
+  }
+ },
+ "chunk_agreement": {
+  "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino16-1xblackwell": {
+   "reference": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-1xblackwell",
+   "relative_l2": 9.085413822606865e-06
+  },
+  "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino16-1xv100s": {
+   "reference": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-1xv100s",
+   "relative_l2": 9.089493272892964e-06
+  },
+  "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino16-4xv100s": {
+   "reference": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-4xv100s",
+   "relative_l2": 9.090199937010805e-06
+  },
+  "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino16-8xblackwell": {
+   "reference": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-8xblackwell",
+   "relative_l2": 9.085353644001738e-06
+  },
+  "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino32-1xblackwell": {
+   "reference": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-1xblackwell",
+   "relative_l2": 9.659427242275865e-06
+  },
+  "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino32-8xblackwell": {
+   "reference": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-8xblackwell",
+   "relative_l2": 9.621625276331798e-06
+  },
+  "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino16-1xblackwell": {
+   "reference": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-1xblackwell",
+   "relative_l2": 9.841063044552807e-06
+  },
+  "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino16-1xv100s": {
+   "reference": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-1xv100s",
+   "relative_l2": 9.842404763331037e-06
+  },
+  "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino16-4xv100s": {
+   "reference": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-4xv100s",
+   "relative_l2": 9.086631265490307e-06
+  },
+  "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino16-8xblackwell": {
+   "reference": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-8xblackwell",
+   "relative_l2": 9.088358702997008e-06
+  },
+  "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino32-1xblackwell": {
+   "reference": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-1xblackwell",
+   "relative_l2": 1.0284304326065931e-05
+  },
+  "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino32-8xblackwell": {
+   "reference": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-8xblackwell",
+   "relative_l2": 9.649127543535156e-06
+  }
+ },
+ "patch_response": {
+  "tomocupy-fourierrec-parzen": {
+   "shift_yx": [
+    0.493,
+    -0.503
+   ],
+   "held_out_native": 0.96264,
+   "held_out_shifted": 0.96824,
+   "high_vs_low_amplitude": 0.0463
+  },
+  "tomojax-fourier": {
+   "shift_yx": [
+    0.0,
+    0.0
+   ],
+   "held_out_native": 0.98772,
+   "held_out_shifted": 0.98772,
+   "high_vs_low_amplitude": 1.7295
+  },
+  "tomojax-fourier-ramp": {
+   "shift_yx": [
+    0.0,
+    0.0
+   ],
+   "held_out_native": 1.0,
+   "held_out_shifted": 1.0,
+   "high_vs_low_amplitude": 1.0
+  },
+  "tomojax-fourier-shepp-logan": {
+   "shift_yx": [
+    0.0,
+    0.0
+   ],
+   "held_out_native": 0.99874,
+   "held_out_shifted": 0.99874,
+   "high_vs_low_amplitude": 0.7727
+  }
+ }
+}

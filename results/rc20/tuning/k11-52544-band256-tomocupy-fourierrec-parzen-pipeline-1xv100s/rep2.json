@@ -1,0 +1,330 @@
+{
+ "case": {
+  "library": "tomocupy",
+  "method": "fourierrec-parzen",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "band256",
+  "gpus": 1,
+  "gpu_model": "v100s",
+  "params": [],
+  "id": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-1xv100s"
+ },
+ "rep": 2,
+ "order_in_job": 65,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796804702.5214827,
+ "worker_exit_s": 23.9,
+ "node": "node-005",
+ "slurm_job": "job-043",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-002",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-09 08:25:26",
+ "gpu_use": [
+  {
+   "uuid": "device-002",
+   "peak_mib": 16360,
+   "time_util_mib": [
+    [
+     1796804702.576,
+     0,
+     0
+    ],
+    [
+     1796804703.078,
+     0,
+     0
+    ],
+    [
+     1796804703.579,
+     0,
+     0
+    ],
+    [
+     1796804704.08,
+     0,
+     314
+    ],
+    [
+     1796804704.581,
+     0,
+     4590
+    ],
+    [
+     1796804705.082,
+     0,
+     9590
+    ],
+    [
+     1796804705.583,
+     0,
+     9590
+    ],
+    [
+     1796804706.084,
+     0,
+     9634
+    ],
+    [
+     1796804706.585,
+     0,
+     9634
+    ],
+    [
+     1796804707.086,
+     20,
+     9634
+    ],
+    [
+     1796804707.587,
+     20,
+     9634
+    ],
+    [
+     1796804708.088,
+     20,
+     9634
+    ],
+    [
+     1796804708.589,
+     20,
+     9634
+    ],
+    [
+     1796804709.091,
+     20,
+     9634
+    ],
+    [
+     1796804709.592,
+     0,
+     9634
+    ],
+    [
+     1796804710.093,
+     0,
+     12134
+    ],
+    [
+     1796804710.594,
+     1,
+     12794
+    ],
+    [
+     1796804711.095,
+     0,
+     12794
+    ],
+    [
+     1796804711.596,
+     2,
+     12798
+    ],
+    [
+     1796804712.097,
+     0,
+     15076
+    ],
+    [
+     1796804712.598,
+     1,
+     16360
+    ],
+    [
+     1796804713.099,
+     5,
+     16360
+    ],
+    [
+     1796804713.601,
+     4,
+     16360
+    ],
+    [
+     1796804714.102,
+     0,
+     16360
+    ],
+    [
+     1796804714.603,
+     75,
+     16360
+    ],
+    [
+     1796804715.104,
+     100,
+     16360
+    ],
+    [
+     1796804715.605,
+     100,
+     16360
+    ],
+    [
+     1796804716.106,
+     100,
+     16360
+    ],
+    [
+     1796804716.607,
+     100,
+     16360
+    ],
+    [
+     1796804717.108,
+     100,
+     16360
+    ],
+    [
+     1796804717.609,
+     100,
+     16360
+    ],
+    [
+     1796804718.11,
+     100,
+     16360
+    ],
+    [
+     1796804718.612,
+     100,
+     16360
+    ],
+    [
+     1796804719.113,
+     100,
+     16360
+    ],
+    [
+     1796804719.614,
+     100,
+     16360
+    ],
+    [
+     1796804720.115,
+     100,
+     16360
+    ],
+    [
+     1796804720.616,
+     100,
+     16360
+    ],
+    [
+     1796804721.119,
+     100,
+     16360
+    ],
+    [
+     1796804721.62,
+     100,
+     16360
+    ],
+    [
+     1796804722.121,
+     100,
+     16360
+    ],
+    [
+     1796804722.622,
+     100,
+     16360
+    ],
+    [
+     1796804723.123,
+     100,
+     16360
+    ],
+    [
+     1796804723.624,
+     100,
+     16360
+    ],
+    [
+     1796804724.126,
+     100,
+     16360
+    ],
+    [
+     1796804724.627,
+     100,
+     16360
+    ],
+    [
+     1796804725.128,
+     100,
+     16360
+    ],
+    [
+     1796804725.916,
+     64,
+     0
+    ]
+   ],
+   "mean_util_pct": 50.0
+  }
+ ],
+ "input": "$W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5",
+ "input_warmup": {
+  "seconds": 16.55,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/tuning/runs/k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-1xv100s/rep2/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 0.233,
+    "pipeline": 23.153,
+    "sync": 0.316
+   },
+   "versions": {
+    "tomocupy": "1.1.0"
+   },
+   "notes": [],
+   "started_at": 1796804702.753887,
+   "nsino_per_chunk": 8,
+   "command": "$W/agents/remeasure/envs/tomocupy/bin/tomocupy recon --file-name $W/agents/remeasure/tuning/inputs/k11-52544_rowbands.h5 --reconstruction-type full --reconstruction-algorithm fourierrec --rotation-axis 1277.1174 --fbp-filter parzen --start-row 952 --end-row 1208 --save-format h5 --out-path-name $W/agents/remeasure/tuning/volumes/k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-1xv100s/w0/rec --logs-home $W/agents/remeasure/tuning/runs/k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-1xv100s/rep2/w0",
+   "durable_at": 1796804726.224367,
+   "output_shape": [
+    256,
+    2560,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     23.153
+    ],
+    "sync": [
+     0.316
+    ]
+   },
+   "host_peak_gib": 10.71,
+   "finished_at": 1796804726.3493724
+  }
+ ],
+ "split": "none",
+ "total_s": 23.7,
+ "stages": {
+  "startup": 0.233,
+  "pipeline": 23.153,
+  "sync": 0.316
+ },
+ "versions": {
+  "tomocupy": "1.1.0"
+ },
+ "host_peak_gib": 10.71
+}

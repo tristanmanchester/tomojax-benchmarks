@@ -1,0 +1,61 @@
+{
+ "library": "tigre",
+ "version": "3.3.1",
+ "case": "cone512",
+ "task": "fista",
+ "host": "node-001",
+ "gpu": "Tesla V100S-PCIE-32GB",
+ "job": "job-009",
+ "cpus": "10",
+ "load_seconds": 0.21332956431433558,
+ "init_seconds": 1.2715724199078977,
+ "baseline_gib": 0.2674560546875,
+ "rows": [
+  {
+   "iterations": 100,
+   "weight": 0.03,
+   "relax": null,
+   "rep": 0,
+   "seconds": 766.637540420983,
+   "gpu_peak_gib": 2.8162841796875,
+   "stdout": "to calculate Lipschitz const\nerror for val is:inf\nerror for val is:15.034476\nerror for val is:8.256721\nerror for val is:7.0272293\nerror for val is:6.359654\nerror for val is:5.7527776\nerror for val is:5.11178\nerror for val is:4.458817\nerror for val is:3.8415778\nerror for val is:3.2957706\nFISTA: estimated hyper (Lipschitz constant) = 5.457e+05 (2 x sigma_max(A)^2 via svd_power_method)\nFISTA algorithm in progress.\nEstimated time until completion : 00:08:02\nAlgorithm will finish at        : 06:16:10",
+   "error": 0.1791210397979519,
+   "error_fov": 0.17855263263009685
+  },
+  {
+   "iterations": 100,
+   "weight": 0.1,
+   "relax": null,
+   "rep": 0,
+   "seconds": 766.593716013711,
+   "gpu_peak_gib": 2.8162841796875,
+   "stdout": "to calculate Lipschitz const\nerror for val is:inf\nerror for val is:15.034476\nerror for val is:8.256721\nerror for val is:7.0272293\nerror for val is:6.359654\nerror for val is:5.7527776\nerror for val is:5.11178\nerror for val is:4.458817\nerror for val is:3.8415778\nerror for val is:3.2957706\nFISTA: estimated hyper (Lipschitz constant) = 5.457e+05 (2 x sigma_max(A)^2 via svd_power_method)\nFISTA algorithm in progress.\nEstimated time until completion : 00:08:06\nAlgorithm will finish at        : 06:29:04",
+   "error": 0.17973863779394048,
+   "error_fov": 0.17916964228444715
+  },
+  {
+   "iterations": 100,
+   "weight": 0.3,
+   "relax": null,
+   "rep": 0,
+   "seconds": 766.8798505091108,
+   "gpu_peak_gib": 2.8162841796875,
+   "stdout": "to calculate Lipschitz const\nerror for val is:inf\nerror for val is:15.034476\nerror for val is:8.256721\nerror for val is:7.0272293\nerror for val is:6.359654\nerror for val is:5.7527776\nerror for val is:5.11178\nerror for val is:4.458817\nerror for val is:3.8415778\nerror for val is:3.2957706\nFISTA: estimated hyper (Lipschitz constant) = 5.457e+05 (2 x sigma_max(A)^2 via svd_power_method)\nFISTA algorithm in progress.\nEstimated time until completion : 00:08:08\nAlgorithm will finish at        : 06:43:31",
+   "error": 0.18152272294094443,
+   "error_fov": 0.18095203501203644
+  },
+  {
+   "iterations": 100,
+   "weight": 1.0,
+   "relax": null,
+   "rep": 0,
+   "seconds": 767.0041083227843,
+   "gpu_peak_gib": 2.8162841796875,
+   "stdout": "to calculate Lipschitz const\nerror for val is:inf\nerror for val is:15.034476\nerror for val is:8.256721\nerror for val is:7.0272293\nerror for val is:6.359654\nerror for val is:5.7527776\nerror for val is:5.11178\nerror for val is:4.458817\nerror for val is:3.8415778\nerror for val is:3.2957706\nFISTA: estimated hyper (Lipschitz constant) = 5.457e+05 (2 x sigma_max(A)^2 via svd_power_method)\nFISTA algorithm in progress.\nEstimated time until completion : 00:08:09\nAlgorithm will finish at        : 06:56:19",
+   "error": 0.18801571146111337,
+   "error_fov": 0.18743915444395584
+  }
+ ],
+ "relax": null,
+ "warmup_seconds": 282.94252946274355
+}

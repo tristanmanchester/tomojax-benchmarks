@@ -1,0 +1,252 @@
+{
+ "case": {
+  "library": "httomo",
+  "method": "fbp",
+  "mode": "pipeline",
+  "scan": "k11-sim",
+  "region": "all32",
+  "gpus": 1,
+  "gpu_model": "blackwell",
+  "params": [],
+  "id": "k11-sim-all32-httomo-fbp-pipeline-1xblackwell"
+ },
+ "rep": 3,
+ "order_in_job": 98,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796798252.8695424,
+ "worker_exit_s": 14.79,
+ "node": "node-004",
+ "slurm_job": "job-032",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-001",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-09 06:37:47",
+ "gpu_use": [
+  {
+   "uuid": "device-001",
+   "peak_mib": 8877,
+   "time_util_mib": [
+    [
+     1796798252.985,
+     0,
+     0
+    ],
+    [
+     1796798253.593,
+     0,
+     0
+    ],
+    [
+     1796798254.093,
+     0,
+     0
+    ],
+    [
+     1796798254.594,
+     0,
+     0
+    ],
+    [
+     1796798255.094,
+     0,
+     0
+    ],
+    [
+     1796798255.594,
+     0,
+     0
+    ],
+    [
+     1796798256.095,
+     0,
+     22
+    ],
+    [
+     1796798256.597,
+     0,
+     559
+    ],
+    [
+     1796798257.098,
+     0,
+     559
+    ],
+    [
+     1796798257.598,
+     0,
+     559
+    ],
+    [
+     1796798258.098,
+     0,
+     559
+    ],
+    [
+     1796798258.598,
+     0,
+     559
+    ],
+    [
+     1796798259.098,
+     0,
+     561
+    ],
+    [
+     1796798259.599,
+     0,
+     4315
+    ],
+    [
+     1796798260.099,
+     3,
+     3065
+    ],
+    [
+     1796798260.599,
+     5,
+     573
+    ],
+    [
+     1796798261.099,
+     0,
+     573
+    ],
+    [
+     1796798261.6,
+     0,
+     5577
+    ],
+    [
+     1796798262.1,
+     83,
+     8877
+    ],
+    [
+     1796798262.6,
+     100,
+     8877
+    ],
+    [
+     1796798263.1,
+     100,
+     8877
+    ],
+    [
+     1796798263.601,
+     100,
+     8877
+    ],
+    [
+     1796798264.101,
+     100,
+     8877
+    ],
+    [
+     1796798264.601,
+     0,
+     6377
+    ],
+    [
+     1796798265.102,
+     0,
+     6427
+    ],
+    [
+     1796798265.602,
+     0,
+     6477
+    ],
+    [
+     1796798266.102,
+     0,
+     4675
+    ],
+    [
+     1796798266.603,
+     17,
+     575
+    ],
+    [
+     1796798267.103,
+     2,
+     0
+    ]
+   ],
+   "mean_util_pct": 17.6
+  }
+ ],
+ "input": "$W/agents/remeasure/sim/k11-sim.nxs",
+ "input_warmup": {
+  "seconds": 0.05,
+  "files": [
+   "$W/agents/remeasure/sim/k11-sim.nxs",
+   "$W/agents/remeasure/sim/k11-sim/k11-sim-imaging.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/filters/runs/k11-sim-all32-httomo-fbp-pipeline-1xblackwell/rep3/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 1.62,
+    "pipeline": 12.607,
+    "sync": 0.09
+   },
+   "versions": {
+    "httomo": "3.3.2",
+    "httomolibgpu": "6.0.1"
+   },
+   "notes": [
+    "cutoff 1.0; LPRec explicitly uses filter_type=ramp"
+   ],
+   "started_at": 1796798254.489426,
+   "filter": "FBP cutoff 1.0",
+   "command": "mpirun -np 1 --oversubscribe --bind-to none --mca btl ^openib $TOMOPY_PYTHON -m httomo run $W/agents/remeasure/sim/k11-sim.nxs $W/agents/remeasure/filters/runs/k11-sim-all32-httomo-fbp-pipeline-1xblackwell/rep3/w0/pipeline.yaml $W/agents/remeasure/filters/volumes/k11-sim-all32-httomo-fbp-pipeline-1xblackwell/w0 --max-memory 729567431884 --reslice-dir $W/agents/remeasure/filters/runs/k11-sim-all32-httomo-fbp-pipeline-1xblackwell/rep3/w0 --output-folder-name run --recon-filename-stem rec --monitor summary --monitor-output $W/agents/remeasure/filters/runs/k11-sim-all32-httomo-fbp-pipeline-1xblackwell/rep3/w0/monitor.txt",
+   "durable_at": 1796798267.19618,
+   "reported": {
+    "read": 1.063,
+    "correct": 1.1059999999999999,
+    "recon": 4.892,
+    "write": 0.233,
+    "summed_over_ranks": 1,
+    "monitor_summary": "Summary Statistics (aggregated across 1 processes):\n  Total methods CPU time:      6.236s\n  Total methods GPU time:      5.584s\n  Total host2device time:      0.001s\n  Total device2host time:      0.333s\n  Total sources time    :      1.063s\n  Total sinks time      :      0.198s\n  Other overheads       :      1.107s\n  ---------------------------------------\n  Total pipeline time   :      8.603s\n  Total wall time       :      8.603s\n  ---------------------------------------\nMethod breakdowns:\n                    data_reducer :      0.006s ( 0.1%)\n      dark_flat_field_correction :      0.469s ( 5.4%)\n                    data_checker :      0.414s ( 4.8%)\n                       minus_log :      0.223s ( 2.6%)\n                   FBP3d_tomobar :      4.892s (56.9%)\n          save_intermediate_data :      0.233s ( 2.7%)\n"
+   },
+   "output_shape": [
+    2560,
+    32,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     12.607
+    ],
+    "sync": [
+     0.09
+    ]
+   },
+   "host_peak_gib": 6.92,
+   "finished_at": 1796798267.2312126
+  }
+ ],
+ "split": "none",
+ "total_s": 14.33,
+ "stages": {
+  "startup": 1.62,
+  "pipeline": 12.607,
+  "sync": 0.09
+ },
+ "versions": {
+  "httomo": "3.3.2",
+  "httomolibgpu": "6.0.1"
+ },
+ "host_peak_gib": 6.92
+}

@@ -1,0 +1,392 @@
+{
+ "case": {
+  "library": "httomo",
+  "method": "fbp",
+  "mode": "pipeline",
+  "scan": "k11-sim",
+  "region": "all32",
+  "gpus": 1,
+  "gpu_model": "v100s",
+  "params": [],
+  "id": "k11-sim-all32-httomo-fbp-pipeline-1xv100s"
+ },
+ "rep": 1,
+ "order_in_job": 2,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796789744.9291577,
+ "worker_exit_s": 28.72,
+ "node": "node-005",
+ "slurm_job": "job-040",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-002",
+   "name": "Tesla V100S-PCIE-32GB",
+   "driver": "580.178.04",
+   "memory": "32768 MiB"
+  }
+ ],
+ "date": "2026-12-09 04:16:13",
+ "gpu_use": [
+  {
+   "uuid": "device-002",
+   "peak_mib": 8630,
+   "time_util_mib": [
+    [
+     1796789744.984,
+     0,
+     0
+    ],
+    [
+     1796789745.485,
+     0,
+     0
+    ],
+    [
+     1796789745.986,
+     0,
+     0
+    ],
+    [
+     1796789746.488,
+     0,
+     0
+    ],
+    [
+     1796789746.989,
+     0,
+     0
+    ],
+    [
+     1796789747.49,
+     0,
+     0
+    ],
+    [
+     1796789747.991,
+     0,
+     0
+    ],
+    [
+     1796789748.492,
+     0,
+     0
+    ],
+    [
+     1796789748.994,
+     0,
+     312
+    ],
+    [
+     1796789749.495,
+     0,
+     312
+    ],
+    [
+     1796789749.996,
+     0,
+     312
+    ],
+    [
+     1796789750.497,
+     0,
+     312
+    ],
+    [
+     1796789750.998,
+     0,
+     312
+    ],
+    [
+     1796789751.5,
+     0,
+     312
+    ],
+    [
+     1796789752.001,
+     0,
+     312
+    ],
+    [
+     1796789752.502,
+     0,
+     312
+    ],
+    [
+     1796789753.003,
+     0,
+     312
+    ],
+    [
+     1796789753.504,
+     0,
+     312
+    ],
+    [
+     1796789754.005,
+     0,
+     312
+    ],
+    [
+     1796789754.507,
+     0,
+     312
+    ],
+    [
+     1796789755.009,
+     0,
+     312
+    ],
+    [
+     1796789755.511,
+     0,
+     312
+    ],
+    [
+     1796789756.013,
+     0,
+     314
+    ],
+    [
+     1796789756.515,
+     6,
+     4066
+    ],
+    [
+     1796789757.016,
+     0,
+     4068
+    ],
+    [
+     1796789757.517,
+     23,
+     5318
+    ],
+    [
+     1796789758.018,
+     70,
+     2818
+    ],
+    [
+     1796789758.519,
+     20,
+     2818
+    ],
+    [
+     1796789759.02,
+     0,
+     2818
+    ],
+    [
+     1796789759.521,
+     0,
+     2818
+    ],
+    [
+     1796789760.024,
+     1,
+     326
+    ],
+    [
+     1796789760.525,
+     0,
+     326
+    ],
+    [
+     1796789761.026,
+     0,
+     328
+    ],
+    [
+     1796789761.527,
+     0,
+     2828
+    ],
+    [
+     1796789762.028,
+     44,
+     7830
+    ],
+    [
+     1796789762.529,
+     100,
+     8630
+    ],
+    [
+     1796789763.03,
+     100,
+     8630
+    ],
+    [
+     1796789763.531,
+     100,
+     8630
+    ],
+    [
+     1796789764.032,
+     100,
+     8630
+    ],
+    [
+     1796789764.533,
+     100,
+     8630
+    ],
+    [
+     1796789765.035,
+     100,
+     8630
+    ],
+    [
+     1796789765.538,
+     100,
+     8630
+    ],
+    [
+     1796789766.038,
+     100,
+     8630
+    ],
+    [
+     1796789766.542,
+     100,
+     8630
+    ],
+    [
+     1796789767.043,
+     100,
+     8630
+    ],
+    [
+     1796789767.544,
+     100,
+     8630
+    ],
+    [
+     1796789768.046,
+     100,
+     8630
+    ],
+    [
+     1796789768.547,
+     100,
+     8630
+    ],
+    [
+     1796789769.048,
+     100,
+     8630
+    ],
+    [
+     1796789769.549,
+     100,
+     8630
+    ],
+    [
+     1796789770.05,
+     100,
+     8630
+    ],
+    [
+     1796789770.551,
+     0,
+     6130
+    ],
+    [
+     1796789771.052,
+     0,
+     6230
+    ],
+    [
+     1796789771.553,
+     40,
+     1128
+    ],
+    [
+     1796789772.056,
+     3,
+     1128
+    ],
+    [
+     1796789772.557,
+     25,
+     328
+    ],
+    [
+     1796789773.142,
+     0,
+     0
+    ]
+   ],
+   "mean_util_pct": 32.1
+  }
+ ],
+ "input": "$W/agents/remeasure/sim/k11-sim.nxs",
+ "input_warmup": {
+  "seconds": 0.24,
+  "files": [
+   "$W/agents/remeasure/sim/k11-sim.nxs",
+   "$W/agents/remeasure/sim/k11-sim/k11-sim-imaging.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-sim-all32-httomo-fbp-pipeline-1xv100s/rep1/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 1.88,
+    "pipeline": 26.326,
+    "sync": 0.127
+   },
+   "versions": {
+    "httomo": "3.3.2",
+    "httomolibgpu": "6.0.1"
+   },
+   "notes": [
+    "cutoff 1.0; LPRec explicitly uses filter_type=ramp"
+   ],
+   "started_at": 1796789746.8088138,
+   "filter": "FBP cutoff 1.0",
+   "command": "mpirun -np 1 --oversubscribe --bind-to none --mca btl ^openib $TOMOPY_PYTHON -m httomo run $W/agents/remeasure/sim/k11-sim.nxs $W/agents/remeasure/harness/runs/k11-sim-all32-httomo-fbp-pipeline-1xv100s/rep1/w0/pipeline.yaml $W/agents/remeasure/harness/volumes/k11-sim-all32-httomo-fbp-pipeline-1xv100s/w0 --max-memory 729674945740 --reslice-dir $W/agents/remeasure/harness/runs/k11-sim-all32-httomo-fbp-pipeline-1xv100s/rep1/w0 --output-folder-name run --recon-filename-stem rec --monitor summary --monitor-output $W/agents/remeasure/harness/runs/k11-sim-all32-httomo-fbp-pipeline-1xv100s/rep1/w0/monitor.txt",
+   "durable_at": 1796789773.2744346,
+   "reported": {
+    "read": 2.873,
+    "correct": 2.2329999999999997,
+    "recon": 10.031,
+    "write": 0.905,
+    "summed_over_ranks": 1,
+    "monitor_summary": "Summary Statistics (aggregated across 1 processes):\n  Total methods CPU time:     13.184s\n  Total methods GPU time:     10.780s\n  Total host2device time:      0.001s\n  Total device2host time:      1.645s\n  Total sources time    :      2.873s\n  Total sinks time      :      0.883s\n  Other overheads       :      3.888s\n  ---------------------------------------\n  Total pipeline time   :     20.828s\n  Total wall time       :     20.828s\n  ---------------------------------------\nMethod breakdowns:\n                    data_reducer :      0.014s ( 0.1%)\n      dark_flat_field_correction :      0.707s ( 3.4%)\n                    data_checker :      1.257s ( 6.0%)\n                       minus_log :      0.269s ( 1.3%)\n                   FBP3d_tomobar :     10.031s (48.2%)\n          save_intermediate_data :      0.905s ( 4.3%)\n"
+   },
+   "output_shape": [
+    2560,
+    32,
+    2560
+   ],
+   "band_times": {
+    "pipeline": [
+     26.326
+    ],
+    "sync": [
+     0.127
+    ]
+   },
+   "host_peak_gib": 6.8,
+   "finished_at": 1796789773.3867538
+  }
+ ],
+ "split": "none",
+ "total_s": 28.35,
+ "stages": {
+  "startup": 1.88,
+  "pipeline": 26.326,
+  "sync": 0.127
+ },
+ "versions": {
+  "httomo": "3.3.2",
+  "httomolibgpu": "6.0.1"
+ },
+ "host_peak_gib": 6.8
+}

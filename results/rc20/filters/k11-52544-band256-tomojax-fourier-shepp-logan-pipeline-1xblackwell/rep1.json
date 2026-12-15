@@ -1,0 +1,201 @@
+{
+ "case": {
+  "library": "tomojax",
+  "method": "fourier-shepp-logan",
+  "mode": "pipeline",
+  "scan": "k11-52544",
+  "region": "band256",
+  "gpus": 1,
+  "gpu_model": "blackwell",
+  "params": [],
+  "id": "k11-52544-band256-tomojax-fourier-shepp-logan-pipeline-1xblackwell"
+ },
+ "rep": 1,
+ "order_in_job": 19,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796796233.0093806,
+ "worker_exit_s": 7.65,
+ "node": "node-004",
+ "slurm_job": "job-032",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-001",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-09 06:04:00",
+ "gpu_use": [
+  {
+   "uuid": "device-001",
+   "peak_mib": 6645,
+   "time_util_mib": [
+    [
+     1796796233.094,
+     0,
+     0
+    ],
+    [
+     1796796233.619,
+     0,
+     0
+    ],
+    [
+     1796796234.12,
+     0,
+     0
+    ],
+    [
+     1796796234.621,
+     0,
+     1
+    ],
+    [
+     1796796235.123,
+     0,
+     569
+    ],
+    [
+     1796796235.623,
+     5,
+     1359
+    ],
+    [
+     1796796236.124,
+     1,
+     3113
+    ],
+    [
+     1796796236.624,
+     2,
+     6019
+    ],
+    [
+     1796796237.125,
+     2,
+     6019
+    ],
+    [
+     1796796237.625,
+     87,
+     6645
+    ],
+    [
+     1796796238.125,
+     89,
+     6645
+    ],
+    [
+     1796796238.626,
+     54,
+     6645
+    ],
+    [
+     1796796239.126,
+     1,
+     6645
+    ],
+    [
+     1796796239.627,
+     0,
+     6645
+    ],
+    [
+     1796796240.127,
+     0,
+     6645
+    ]
+   ],
+   "mean_util_pct": 16.1
+  }
+ ],
+ "input": "$NEXUS/k11-52544.nxs",
+ "input_warmup": {
+  "seconds": 8.02,
+  "files": [
+   "$NEXUS/k11-52544.nxs",
+   "$NEXUS/k11-52544/k11-52544-imaging.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/filters/runs/k11-52544-band256-tomojax-fourier-shepp-logan-pipeline-1xblackwell/rep1/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 1.11,
+    "open_scan": 0.663,
+    "flush": 0.003,
+    "pipeline": 4.81
+   },
+   "versions": {
+    "tomojax": "1.0.0rc20",
+    "commit": "",
+    "jax": "0.12.1"
+   },
+   "notes": [
+    "The pipeline includes the scan open, slab writes and final flush."
+   ],
+   "started_at": 1796796234.1195028,
+   "durable_at": 1796796238.9521961,
+   "output_shape": [
+    256,
+    2560,
+    2560
+   ],
+   "backend": "cupy",
+   "placement": {
+    "devices": [
+     "gpu:0"
+    ],
+    "strategy": "slabbed",
+    "retries": {}
+   },
+   "config": {
+    "exterior": "cylinder"
+   },
+   "truncation": {
+    "edge_ratio": 0.550693894095518,
+    "outside_fraction": 0.4455835474656336,
+    "interior_shift": -0.00010100267010461754,
+    "radius": 2074.6166123589715,
+    "field_of_view_radius": 689.6433876410287
+   },
+   "corrections": [
+    "flat_dark",
+    "log"
+   ],
+   "band_times": {
+    "open_scan": [
+     0.663
+    ],
+    "flush": [
+     0.003
+    ],
+    "pipeline": [
+     4.81
+    ]
+   },
+   "host_peak_gib": 11.59,
+   "finished_at": 1796796240.1819098
+  }
+ ],
+ "split": "none",
+ "total_s": 5.94,
+ "stages": {
+  "startup": 1.11,
+  "open_scan": 0.663,
+  "flush": 0.003,
+  "pipeline": 4.81
+ },
+ "versions": {
+  "tomojax": "1.0.0rc20",
+  "commit": "",
+  "jax": "0.12.1"
+ },
+ "host_peak_gib": 11.59
+}

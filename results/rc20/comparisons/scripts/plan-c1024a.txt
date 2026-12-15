@@ -1,0 +1,36 @@
+tomojax cone1024 check
+astra cone1024 check
+tigre cone1024 check
+leap cone1024 check
+cil cone1024 check
+tomojax cone1024 adjoint
+astra cone1024 adjoint
+tigre cone1024 adjoint
+leap cone1024 adjoint
+cil cone1024 adjoint
+tomojax cone1024 fdk --repeats 3 --tag r1
+astra cone1024 fdk --repeats 3 --tag r1
+tigre cone1024 fdk --repeats 3 --tag r1
+leap cone1024 fdk --repeats 3 --tag r1
+cil cone1024 fdk --repeats 3 --tag r1
+tomojax cone1024 fdk --repeats 3 --tag r2
+astra cone1024 fdk --repeats 3 --tag r2
+tigre cone1024 fdk --repeats 3 --tag r2
+leap cone1024 fdk --repeats 3 --tag r2
+cil cone1024 fdk --repeats 3 --tag r2
+tomojax cone1024 fdk --repeats 3 --tag r3
+astra cone1024 fdk --repeats 3 --tag r3
+tigre cone1024 fdk --repeats 3 --tag r3
+leap cone1024 fdk --repeats 3 --tag r3
+cil cone1024 fdk --repeats 3 --tag r3
+tomojax cone1024 cgls --budgets 20 --repeats 1 --tag r1
+astra cone1024 cgls --budgets 20 --repeats 1 --tag r1
+tigre cone1024 cgls --budgets 20 --repeats 1 --tag r1
+leap cone1024 cgls --budgets 20 --repeats 1 --tag r1
+cil cone1024 cgls --budgets 20 --repeats 1 --tag r1
+tomojax cone1024 cgls --budgets 20 --repeats 1 --tag r2
+astra cone1024 cgls --budgets 20 --repeats 1 --tag r2
+tigre cone1024 cgls --budgets 20 --repeats 1 --tag r2
+tomojax cone1024 cgls --budgets 20 --repeats 1 --tag r3
+astra cone1024 cgls --budgets 20 --repeats 1 --tag r3
+tigre cone1024 cgls --budgets 20 --repeats 1 --tag r3

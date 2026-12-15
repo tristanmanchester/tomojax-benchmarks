@@ -1,0 +1,152 @@
+{
+ "case": {
+  "library": "tigre",
+  "method": "fbp",
+  "mode": "staged",
+  "scan": "k11-sim",
+  "region": "all32",
+  "gpus": 1,
+  "gpu_model": "blackwell",
+  "params": [],
+  "id": "k11-sim-all32-tigre-fbp-staged-1xblackwell"
+ },
+ "rep": 1,
+ "order_in_job": 49,
+ "status": "ok",
+ "exit_codes": [
+  0
+ ],
+ "launch_at": 1796748380.0415275,
+ "worker_exit_s": 5.32,
+ "node": "node-004",
+ "slurm_job": "job-034",
+ "cpus": 40,
+ "gpus": [
+  {
+   "index": "0",
+   "uuid": "device-001",
+   "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "driver": "615.71.09",
+   "memory": "97887 MiB"
+  }
+ ],
+ "date": "2026-12-08 16:46:25",
+ "gpu_use": [
+  {
+   "uuid": "device-001",
+   "peak_mib": 1383,
+   "time_util_mib": [
+    [
+     1796748380.181,
+     0,
+     0
+    ],
+    [
+     1796748380.792,
+     0,
+     0
+    ],
+    [
+     1796748381.292,
+     0,
+     0
+    ],
+    [
+     1796748381.793,
+     0,
+     1
+    ],
+    [
+     1796748382.307,
+     0,
+     3
+    ],
+    [
+     1796748382.807,
+     0,
+     3
+    ],
+    [
+     1796748383.307,
+     100,
+     1383
+    ],
+    [
+     1796748383.808,
+     100,
+     1383
+    ],
+    [
+     1796748384.308,
+     13,
+     563
+    ],
+    [
+     1796748384.808,
+     0,
+     563
+    ]
+   ],
+   "mean_util_pct": 21.3
+  }
+ ],
+ "input": "$W/agents/remeasure/harness/inputs/k11-sim_rowbands.h5",
+ "input_warmup": {
+  "seconds": 0.12,
+  "files": [
+   "$W/agents/remeasure/sim/k11-sim.nxs",
+   "$W/agents/remeasure/harness/inputs/k11-sim_rowbands.h5"
+  ]
+ },
+ "check_slice": "$W/agents/remeasure/harness/runs/k11-sim-all32-tigre-fbp-staged-1xblackwell/rep1/w0/slice.npy",
+ "workers": [
+  {
+   "stages": {
+    "startup": 1.576,
+    "read": 0.167,
+    "correct": 0.106,
+    "recon": 1.743,
+    "write": 0.971
+   },
+   "versions": {
+    "tigre": "3.3.1"
+   },
+   "notes": [
+    "read: shared h5py on the row-band copy; correct: shared NumPy",
+    "TIGRE gpuids: 1 device(s)"
+   ],
+   "started_at": 1796748381.6173353,
+   "durable_at": 1796748385.0534983,
+   "band_times": {
+    "read": [
+     0.167
+    ],
+    "correct": [
+     0.106
+    ],
+    "recon": [
+     1.743
+    ],
+    "write": [
+     0.956,
+     0.015
+    ]
+   },
+   "host_peak_gib": 6.85,
+   "finished_at": 1796748385.0787215
+  }
+ ],
+ "split": "none",
+ "total_s": 5.01,
+ "stages": {
+  "startup": 1.576,
+  "read": 0.167,
+  "correct": 0.106,
+  "recon": 1.743,
+  "write": 0.971
+ },
+ "versions": {
+  "tigre": "3.3.1"
+ },
+ "host_peak_gib": 6.85
+}

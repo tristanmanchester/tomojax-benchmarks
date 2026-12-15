@@ -1,0 +1,7442 @@
+{
+ "quality": {
+  "astra-fbp": {
+   "library": "astra",
+   "method": "fbp",
+   "gpu_model": "v100s",
+   "orientation": "flipud",
+   "shift_yx": [
+    0.005,
+    0.003
+   ],
+   "scale": 0.9998951522327172,
+   "rel_l2": 0.12885638922901946,
+   "noise": 0.1332669077045638,
+   "edge_10_90_px": 1.5,
+   "small_disk_contrast": 1.0033300065088933
+  },
+  "cil-fbp": {
+   "library": "cil",
+   "method": "fbp",
+   "gpu_model": "v100s",
+   "orientation": "flipud",
+   "shift_yx": [
+    0.005,
+    0.003
+   ],
+   "scale": 1.8072250731719761,
+   "rel_l2": 0.13231065652927945,
+   "noise": 0.13690934931189672,
+   "edge_10_90_px": 1.5,
+   "small_disk_contrast": 1.0279932513031955
+  },
+  "httomo-fbp": {
+   "library": "httomo",
+   "method": "fbp",
+   "gpu_model": "v100s",
+   "orientation": "flipud",
+   "shift_yx": [
+    0.002,
+    0.003
+   ],
+   "scale": 0.8463193247721681,
+   "rel_l2": 0.2360469851298799,
+   "noise": 0.16395007372343343,
+   "edge_10_90_px": 1.75,
+   "small_disk_contrast": 1.4093322177721697
+  },
+  "httomo-lprec": {
+   "library": "httomo",
+   "method": "lprec",
+   "gpu_model": "v100s",
+   "orientation": "flipud",
+   "shift_yx": [
+    0.504,
+    -0.498
+   ],
+   "scale": 2.5445392220882312,
+   "rel_l2": 0.1886689416398497,
+   "noise": 0.19558853391190212,
+   "edge_10_90_px": 1.25,
+   "small_disk_contrast": 1.0142676949445617
+  },
+  "leap-fbp": {
+   "library": "leap",
+   "method": "fbp",
+   "gpu_model": "v100s",
+   "orientation": "id",
+   "shift_yx": [
+    0.004,
+    0.003
+   ],
+   "scale": 1851.0760273851076,
+   "rel_l2": 0.10474828783773578,
+   "noise": 0.10795307447815297,
+   "edge_10_90_px": 1.75,
+   "small_disk_contrast": 0.9958075346701258
+  },
+  "nabu-fbp": {
+   "library": "nabu",
+   "method": "fbp",
+   "gpu_model": "v100s",
+   "orientation": "flipud",
+   "shift_yx": [
+    0.001,
+    0.002
+   ],
+   "scale": 18518.37361692372,
+   "rel_l2": 0.12909486764284514,
+   "noise": 0.13349757862026876,
+   "edge_10_90_px": 1.5,
+   "small_disk_contrast": 1.003822413670734
+  },
+  "nabu-hbp": {
+   "library": "nabu",
+   "method": "hbp",
+   "gpu_model": "v100s",
+   "orientation": "flipud",
+   "shift_yx": [
+    0.001,
+    0.002
+   ],
+   "scale": 18516.81531091287,
+   "rel_l2": 0.11136161605956699,
+   "noise": 0.1149388929614177,
+   "edge_10_90_px": 1.75,
+   "small_disk_contrast": 0.9985536426659575
+  },
+  "tigre-fbp": {
+   "library": "tigre",
+   "method": "fbp",
+   "gpu_model": "v100s",
+   "orientation": "rot90",
+   "shift_yx": [
+    0.005,
+    0.003
+   ],
+   "scale": 1851.417965925128,
+   "rel_l2": 0.12887248810023827,
+   "noise": 0.13328541960221674,
+   "edge_10_90_px": 1.5,
+   "small_disk_contrast": 1.00345505144842
+  },
+  "tomocupy-fourierrec": {
+   "library": "tomocupy",
+   "method": "fourierrec",
+   "gpu_model": "v100s",
+   "orientation": "flipud",
+   "shift_yx": [
+    -0.496,
+    -0.498
+   ],
+   "scale": 1.273470542258688,
+   "rel_l2": 0.18860173223782314,
+   "noise": 0.1955028281589331,
+   "edge_10_90_px": 1.25,
+   "small_disk_contrast": 1.0130923611197633
+  },
+  "tomocupy-linerec": {
+   "library": "tomocupy",
+   "method": "linerec",
+   "gpu_model": "v100s",
+   "orientation": "flipud",
+   "shift_yx": [
+    -0.502,
+    -0.498
+   ],
+   "scale": 1.2730784700030995,
+   "rel_l2": 0.12893407520706698,
+   "noise": 0.13329017214193303,
+   "edge_10_90_px": 1.5,
+   "small_disk_contrast": 1.005328675639836
+  },
+  "tomojax-fbp": {
+   "library": "tomojax",
+   "method": "fbp",
+   "gpu_model": "v100s",
+   "orientation": "flipud",
+   "shift_yx": [
+    0.005,
+    0.005
+   ],
+   "scale": 1.8513819218569743,
+   "rel_l2": 0.1290267547854828,
+   "noise": 0.13342219069953629,
+   "edge_10_90_px": 1.5,
+   "small_disk_contrast": 1.003407096541788
+  },
+  "tomojax-fourier": {
+   "library": "tomojax",
+   "method": "fourier",
+   "gpu_model": "v100s",
+   "orientation": "flipud",
+   "shift_yx": [
+    0.005,
+    0.001
+   ],
+   "scale": 1.8521197428347962,
+   "rel_l2": 0.18951793840028236,
+   "noise": 0.19667197743577067,
+   "edge_10_90_px": 1.25,
+   "small_disk_contrast": 1.0127090073676226
+  },
+  "tomojax-fourier-ramp": {
+   "library": "tomojax",
+   "method": "fourier-ramp",
+   "gpu_model": "v100s",
+   "orientation": "flipud",
+   "shift_yx": [
+    0.005,
+    0.002
+   ],
+   "scale": 1.851605801605402,
+   "rel_l2": 0.1268884324662687,
+   "noise": 0.1313293729480068,
+   "edge_10_90_px": 1.5,
+   "small_disk_contrast": 1.0031136384522614
+  },
+  "tomopy-gridrec": {
+   "library": "tomopy",
+   "method": "gridrec",
+   "gpu_model": "v100s",
+   "orientation": "flipud",
+   "shift_yx": [
+    -0.497,
+    -0.499
+   ],
+   "scale": 1.0836078198222894,
+   "rel_l2": 0.21918825863051772,
+   "noise": 0.22268555646577132,
+   "edge_10_90_px": 1.25,
+   "small_disk_contrast": 1.0962381633714107
+  },
+  "tomocupy-fourierrec-parzen": {
+   "library": "tomocupy",
+   "method": "fourierrec-parzen",
+   "gpu_model": "v100s",
+   "orientation": "flipud",
+   "shift_yx": [
+    -0.499,
+    -0.498
+   ],
+   "scale": 1.264532432122608,
+   "rel_l2": 0.044448709024993094,
+   "noise": 0.02189355384397334,
+   "edge_10_90_px": 5.75,
+   "small_disk_contrast": 0.6057995487959118
+  },
+  "tomojax-fourier-shepp-logan": {
+   "library": "tomojax",
+   "method": "fourier-shepp-logan",
+   "gpu_model": "v100s",
+   "orientation": "flipud",
+   "shift_yx": [
+    0.004,
+    0.002
+   ],
+   "scale": 1.851378658586609,
+   "rel_l2": 0.10584383417172331,
+   "noise": 0.10914888777247667,
+   "edge_10_90_px": 2.0,
+   "small_disk_contrast": 0.9951865414875852
+  }
+ },
+ "quality_by_model": {
+  "v100s": {
+   "astra-fbp": {
+    "library": "astra",
+    "method": "fbp",
+    "gpu_model": "v100s",
+    "orientation": "flipud",
+    "shift_yx": [
+     0.005,
+     0.003
+    ],
+    "scale": 0.9998951522327172,
+    "rel_l2": 0.12885638922901946,
+    "noise": 0.1332669077045638,
+    "edge_10_90_px": 1.5,
+    "small_disk_contrast": 1.0033300065088933
+   },
+   "cil-fbp": {
+    "library": "cil",
+    "method": "fbp",
+    "gpu_model": "v100s",
+    "orientation": "flipud",
+    "shift_yx": [
+     0.005,
+     0.003
+    ],
+    "scale": 1.8072250731719761,
+    "rel_l2": 0.13231065652927945,
+    "noise": 0.13690934931189672,
+    "edge_10_90_px": 1.5,
+    "small_disk_contrast": 1.0279932513031955
+   },
+   "httomo-fbp": {
+    "library": "httomo",
+    "method": "fbp",
+    "gpu_model": "v100s",
+    "orientation": "flipud",
+    "shift_yx": [
+     0.002,
+     0.003
+    ],
+    "scale": 0.8463193247721681,
+    "rel_l2": 0.2360469851298799,
+    "noise": 0.16395007372343343,
+    "edge_10_90_px": 1.75,
+    "small_disk_contrast": 1.4093322177721697
+   },
+   "httomo-lprec": {
+    "library": "httomo",
+    "method": "lprec",
+    "gpu_model": "v100s",
+    "orientation": "flipud",
+    "shift_yx": [
+     0.504,
+     -0.498
+    ],
+    "scale": 2.5445392220882312,
+    "rel_l2": 0.1886689416398497,
+    "noise": 0.19558853391190212,
+    "edge_10_90_px": 1.25,
+    "small_disk_contrast": 1.0142676949445617
+   },
+   "leap-fbp": {
+    "library": "leap",
+    "method": "fbp",
+    "gpu_model": "v100s",
+    "orientation": "id",
+    "shift_yx": [
+     0.004,
+     0.003
+    ],
+    "scale": 1851.0760273851076,
+    "rel_l2": 0.10474828783773578,
+    "noise": 0.10795307447815297,
+    "edge_10_90_px": 1.75,
+    "small_disk_contrast": 0.9958075346701258
+   },
+   "nabu-fbp": {
+    "library": "nabu",
+    "method": "fbp",
+    "gpu_model": "v100s",
+    "orientation": "flipud",
+    "shift_yx": [
+     0.001,
+     0.002
+    ],
+    "scale": 18518.37361692372,
+    "rel_l2": 0.12909486764284514,
+    "noise": 0.13349757862026876,
+    "edge_10_90_px": 1.5,
+    "small_disk_contrast": 1.003822413670734
+   },
+   "nabu-hbp": {
+    "library": "nabu",
+    "method": "hbp",
+    "gpu_model": "v100s",
+    "orientation": "flipud",
+    "shift_yx": [
+     0.001,
+     0.002
+    ],
+    "scale": 18516.81531091287,
+    "rel_l2": 0.11136161605956699,
+    "noise": 0.1149388929614177,
+    "edge_10_90_px": 1.75,
+    "small_disk_contrast": 0.9985536426659575
+   },
+   "tigre-fbp": {
+    "library": "tigre",
+    "method": "fbp",
+    "gpu_model": "v100s",
+    "orientation": "rot90",
+    "shift_yx": [
+     0.005,
+     0.003
+    ],
+    "scale": 1851.417965925128,
+    "rel_l2": 0.12887248810023827,
+    "noise": 0.13328541960221674,
+    "edge_10_90_px": 1.5,
+    "small_disk_contrast": 1.00345505144842
+   },
+   "tomocupy-fourierrec": {
+    "library": "tomocupy",
+    "method": "fourierrec",
+    "gpu_model": "v100s",
+    "orientation": "flipud",
+    "shift_yx": [
+     -0.496,
+     -0.498
+    ],
+    "scale": 1.273470542258688,
+    "rel_l2": 0.18860173223782314,
+    "noise": 0.1955028281589331,
+    "edge_10_90_px": 1.25,
+    "small_disk_contrast": 1.0130923611197633
+   },
+   "tomocupy-linerec": {
+    "library": "tomocupy",
+    "method": "linerec",
+    "gpu_model": "v100s",
+    "orientation": "flipud",
+    "shift_yx": [
+     -0.502,
+     -0.498
+    ],
+    "scale": 1.2730784700030995,
+    "rel_l2": 0.12893407520706698,
+    "noise": 0.13329017214193303,
+    "edge_10_90_px": 1.5,
+    "small_disk_contrast": 1.005328675639836
+   },
+   "tomojax-fbp": {
+    "library": "tomojax",
+    "method": "fbp",
+    "gpu_model": "v100s",
+    "orientation": "flipud",
+    "shift_yx": [
+     0.005,
+     0.005
+    ],
+    "scale": 1.8513819218569743,
+    "rel_l2": 0.1290267547854828,
+    "noise": 0.13342219069953629,
+    "edge_10_90_px": 1.5,
+    "small_disk_contrast": 1.003407096541788
+   },
+   "tomojax-fourier": {
+    "library": "tomojax",
+    "method": "fourier",
+    "gpu_model": "v100s",
+    "orientation": "flipud",
+    "shift_yx": [
+     0.005,
+     0.001
+    ],
+    "scale": 1.8521197428347962,
+    "rel_l2": 0.18951793840028236,
+    "noise": 0.19667197743577067,
+    "edge_10_90_px": 1.25,
+    "small_disk_contrast": 1.0127090073676226
+   },
+   "tomojax-fourier-ramp": {
+    "library": "tomojax",
+    "method": "fourier-ramp",
+    "gpu_model": "v100s",
+    "orientation": "flipud",
+    "shift_yx": [
+     0.005,
+     0.002
+    ],
+    "scale": 1.851605801605402,
+    "rel_l2": 0.1268884324662687,
+    "noise": 0.1313293729480068,
+    "edge_10_90_px": 1.5,
+    "small_disk_contrast": 1.0031136384522614
+   },
+   "tomopy-gridrec": {
+    "library": "tomopy",
+    "method": "gridrec",
+    "gpu_model": "v100s",
+    "orientation": "flipud",
+    "shift_yx": [
+     -0.497,
+     -0.499
+    ],
+    "scale": 1.0836078198222894,
+    "rel_l2": 0.21918825863051772,
+    "noise": 0.22268555646577132,
+    "edge_10_90_px": 1.25,
+    "small_disk_contrast": 1.0962381633714107
+   },
+   "tomocupy-fourierrec-parzen": {
+    "library": "tomocupy",
+    "method": "fourierrec-parzen",
+    "gpu_model": "v100s",
+    "orientation": "flipud",
+    "shift_yx": [
+     -0.499,
+     -0.498
+    ],
+    "scale": 1.264532432122608,
+    "rel_l2": 0.044448709024993094,
+    "noise": 0.02189355384397334,
+    "edge_10_90_px": 5.75,
+    "small_disk_contrast": 0.6057995487959118
+   },
+   "tomojax-fourier-shepp-logan": {
+    "library": "tomojax",
+    "method": "fourier-shepp-logan",
+    "gpu_model": "v100s",
+    "orientation": "flipud",
+    "shift_yx": [
+     0.004,
+     0.002
+    ],
+    "scale": 1.851378658586609,
+    "rel_l2": 0.10584383417172331,
+    "noise": 0.10914888777247667,
+    "edge_10_90_px": 2.0,
+    "small_disk_contrast": 0.9951865414875852
+   }
+  },
+  "blackwell": {
+   "astra-fbp": {
+    "library": "astra",
+    "method": "fbp",
+    "gpu_model": "blackwell",
+    "orientation": "flipud",
+    "shift_yx": [
+     0.005,
+     0.003
+    ],
+    "scale": 0.9998951522327172,
+    "rel_l2": 0.12885638922901946,
+    "noise": 0.1332669077045638,
+    "edge_10_90_px": 1.5,
+    "small_disk_contrast": 1.0033300065088933
+   },
+   "leap-fbp": {
+    "library": "leap",
+    "method": "fbp",
+    "gpu_model": "blackwell",
+    "orientation": "id",
+    "shift_yx": [
+     0.004,
+     0.003
+    ],
+    "scale": 1851.0761239750993,
+    "rel_l2": 0.10474828167763921,
+    "noise": 0.10795306927002168,
+    "edge_10_90_px": 1.75,
+    "small_disk_contrast": 0.9958075274550922
+   },
+   "nabu-fbp": {
+    "library": "nabu",
+    "method": "fbp",
+    "gpu_model": "blackwell",
+    "orientation": "flipud",
+    "shift_yx": [
+     0.001,
+     0.002
+    ],
+    "scale": 18518.373589975457,
+    "rel_l2": 0.12909486879796178,
+    "noise": 0.13349758039272466,
+    "edge_10_90_px": 1.5,
+    "small_disk_contrast": 1.003822362036417
+   },
+   "nabu-hbp": {
+    "library": "nabu",
+    "method": "hbp",
+    "gpu_model": "blackwell",
+    "orientation": "flipud",
+    "shift_yx": [
+     0.001,
+     0.002
+    ],
+    "scale": 18516.81531627668,
+    "rel_l2": 0.1113616147060129,
+    "noise": 0.11493889312948517,
+    "edge_10_90_px": 1.75,
+    "small_disk_contrast": 0.9985537138308214
+   },
+   "tigre-fbp": {
+    "library": "tigre",
+    "method": "fbp",
+    "gpu_model": "blackwell",
+    "orientation": "rot90",
+    "shift_yx": [
+     0.005,
+     0.003
+    ],
+    "scale": 1851.417965925128,
+    "rel_l2": 0.12887248810023827,
+    "noise": 0.13328541960221674,
+    "edge_10_90_px": 1.5,
+    "small_disk_contrast": 1.00345505144842
+   },
+   "tomocupy-fourierrec": {
+    "library": "tomocupy",
+    "method": "fourierrec",
+    "gpu_model": "blackwell",
+    "orientation": "flipud",
+    "shift_yx": [
+     -0.496,
+     -0.498
+    ],
+    "scale": 1.2734705172286989,
+    "rel_l2": 0.18860173704475888,
+    "noise": 0.19550283564021756,
+    "edge_10_90_px": 1.25,
+    "small_disk_contrast": 1.0130923942632226
+   },
+   "tomocupy-linerec": {
+    "library": "tomocupy",
+    "method": "linerec",
+    "gpu_model": "blackwell",
+    "orientation": "flipud",
+    "shift_yx": [
+     -0.502,
+     -0.498
+    ],
+    "scale": 1.2730784707128753,
+    "rel_l2": 0.1289340756006823,
+    "noise": 0.13329017246805064,
+    "edge_10_90_px": 1.5,
+    "small_disk_contrast": 1.0053286871168443
+   },
+   "tomojax-fbp": {
+    "library": "tomojax",
+    "method": "fbp",
+    "gpu_model": "blackwell",
+    "orientation": "flipud",
+    "shift_yx": [
+     0.005,
+     0.005
+    ],
+    "scale": 1.8513819219616259,
+    "rel_l2": 0.12902675487103327,
+    "noise": 0.13342219077546727,
+    "edge_10_90_px": 1.5,
+    "small_disk_contrast": 1.0034070986544605
+   },
+   "tomojax-fourier": {
+    "library": "tomojax",
+    "method": "fourier",
+    "gpu_model": "blackwell",
+    "orientation": "flipud",
+    "shift_yx": [
+     0.005,
+     0.001
+    ],
+    "scale": 1.8521196750358029,
+    "rel_l2": 0.18951794306313266,
+    "noise": 0.196671983225715,
+    "edge_10_90_px": 1.25,
+    "small_disk_contrast": 1.0127090272639774
+   },
+   "tomojax-fourier-ramp": {
+    "library": "tomojax",
+    "method": "fourier-ramp",
+    "gpu_model": "blackwell",
+    "orientation": "flipud",
+    "shift_yx": [
+     0.005,
+     0.002
+    ],
+    "scale": 1.8516057428194947,
+    "rel_l2": 0.1268884349973891,
+    "noise": 0.1313293762901545,
+    "edge_10_90_px": 1.5,
+    "small_disk_contrast": 1.0031136752462715
+   },
+   "cil-fbp": {
+    "library": "cil",
+    "method": "fbp",
+    "gpu_model": "blackwell",
+    "orientation": "flipud",
+    "shift_yx": [
+     0.005,
+     0.003
+    ],
+    "scale": 1.8072250731719761,
+    "rel_l2": 0.13231065652927945,
+    "noise": 0.13690934931189672,
+    "edge_10_90_px": 1.5,
+    "small_disk_contrast": 1.0279932513031955
+   },
+   "httomo-fbp": {
+    "library": "httomo",
+    "method": "fbp",
+    "gpu_model": "blackwell",
+    "orientation": "flipud",
+    "shift_yx": [
+     0.002,
+     0.003
+    ],
+    "scale": 0.8463193247721681,
+    "rel_l2": 0.2360469851298799,
+    "noise": 0.16395007372343343,
+    "edge_10_90_px": 1.75,
+    "small_disk_contrast": 1.4093322177721697
+   },
+   "httomo-lprec": {
+    "library": "httomo",
+    "method": "lprec",
+    "gpu_model": "blackwell",
+    "orientation": "flipud",
+    "shift_yx": [
+     0.504,
+     -0.498
+    ],
+    "scale": 2.544539259435812,
+    "rel_l2": 0.1886689402393276,
+    "noise": 0.1955885340489496,
+    "edge_10_90_px": 1.25,
+    "small_disk_contrast": 1.0142676849374428
+   },
+   "tomocupy-fourierrec-parzen": {
+    "library": "tomocupy",
+    "method": "fourierrec-parzen",
+    "gpu_model": "blackwell",
+    "orientation": "flipud",
+    "shift_yx": [
+     -0.499,
+     -0.498
+    ],
+    "scale": 1.2645321855008047,
+    "rel_l2": 0.0444486938189359,
+    "noise": 0.021893558395054604,
+    "edge_10_90_px": 5.75,
+    "small_disk_contrast": 0.6057996637780203
+   },
+   "tomojax-fourier-shepp-logan": {
+    "library": "tomojax",
+    "method": "fourier-shepp-logan",
+    "gpu_model": "blackwell",
+    "orientation": "flipud",
+    "shift_yx": [
+     0.004,
+     0.002
+    ],
+    "scale": 1.8513785890868157,
+    "rel_l2": 0.10584383672359901,
+    "noise": 0.10914889103862874,
+    "edge_10_90_px": 2.0,
+    "small_disk_contrast": 0.9951865790036303
+   },
+   "tomopy-gridrec": {
+    "library": "tomopy",
+    "method": "gridrec",
+    "gpu_model": "blackwell",
+    "orientation": "flipud",
+    "shift_yx": [
+     -0.497,
+     -0.499
+    ],
+    "scale": 1.0836078198222894,
+    "rel_l2": 0.21918825863051772,
+    "noise": 0.22268555646577132,
+    "edge_10_90_px": 1.25,
+    "small_disk_contrast": 1.0962381633714107
+   }
+  }
+ },
+ "setups": [
+  "1xv100s",
+  "4xv100s",
+  "1xblackwell",
+  "8xblackwell"
+ ],
+ "names": {
+  "tomojax-fourier": "TomoJAX Fourier",
+  "tomojax-fourier-ramp": "TomoJAX Fourier (ramp)",
+  "tomojax-fourier-shepp-logan": "TomoJAX Fourier (Shepp–Logan)",
+  "tomojax-fbp": "TomoJAX FBP",
+  "tomocupy-fourierrec": "tomocupy fourierrec",
+  "tomocupy-fourierrec-parzen": "tomocupy fourierrec (Parzen)",
+  "tomocupy-lprec": "tomocupy lprec",
+  "tomocupy-linerec": "tomocupy linerec",
+  "tomopy-gridrec": "TomoPy gridrec (40 CPU cores)",
+  "httomo-lprec": "httomo LPRec",
+  "httomo-fbp": "httomo FBP",
+  "astra-fbp": "ASTRA FBP",
+  "tigre-fbp": "TIGRE FBP",
+  "leap-fbp": "LEAP FBP",
+  "cil-fbp": "CIL FBP",
+  "nabu-fbp": "Nabu FBP",
+  "nabu-hbp": "Nabu HBP"
+ },
+ "series": {
+  "harness": {
+   "full": {
+    "1xv100s": {
+     "astra-fbp": {
+      "id": "k11-52544-full-astra-fbp-staged-1xv100s",
+      "series": "harness",
+      "job": "job-039",
+      "node": "node-001",
+      "seconds": [
+       718.12,
+       714.95,
+       715.36
+      ],
+      "median": 715.36,
+      "route": "none",
+      "gpu_gib": 0.91015625,
+      "host_gib": 35.21,
+      "modes": [
+       {
+        "id": "k11-52544-full-astra-fbp-staged-1xv100s",
+        "series": "harness",
+        "job": "job-039",
+        "node": "node-001",
+        "seconds": [
+         718.12,
+         714.95,
+         715.36
+        ],
+        "median": 715.36,
+        "route": "none",
+        "gpu_gib": 0.91015625,
+        "host_gib": 35.21
+       }
+      ]
+     },
+     "cil-fbp": {
+      "id": "k11-52544-full-cil-fbp-staged-1xv100s",
+      "series": "harness",
+      "job": "job-039",
+      "node": "node-001",
+      "seconds": [
+       1146.58,
+       1151.43,
+       1146.22
+      ],
+      "median": 1146.58,
+      "route": "none",
+      "gpu_gib": 7.15625,
+      "host_gib": 49.12,
+      "modes": [
+       {
+        "id": "k11-52544-full-cil-fbp-staged-1xv100s",
+        "series": "harness",
+        "job": "job-039",
+        "node": "node-001",
+        "seconds": [
+         1146.58,
+         1151.43,
+         1146.22
+        ],
+        "median": 1146.58,
+        "route": "none",
+        "gpu_gib": 7.15625,
+        "host_gib": 49.12
+       }
+      ]
+     },
+     "httomo-fbp": {
+      "id": "k11-52544-full-httomo-fbp-pipeline-1xv100s",
+      "series": "harness",
+      "job": "job-039",
+      "node": "node-001",
+      "seconds": [
+       1314.58,
+       1221.68,
+       1245.98
+      ],
+      "median": 1245.98,
+      "route": "none",
+      "gpu_gib": 28.6015625,
+      "host_gib": 174.82,
+      "modes": [
+       {
+        "id": "k11-52544-full-httomo-fbp-pipeline-1xv100s",
+        "series": "harness",
+        "job": "job-039",
+        "node": "node-001",
+        "seconds": [
+         1314.58,
+         1221.68,
+         1245.98
+        ],
+        "median": 1245.98,
+        "route": "none",
+        "gpu_gib": 28.6015625,
+        "host_gib": 174.82
+       }
+      ]
+     },
+     "httomo-lprec": {
+      "id": "k11-52544-full-httomo-lprec-pipeline-1xv100s",
+      "series": "harness",
+      "job": "job-039",
+      "node": "node-001",
+      "seconds": [
+       799.21,
+       800.58,
+       796.61
+      ],
+      "median": 799.21,
+      "route": "none",
+      "gpu_gib": 28.6015625,
+      "host_gib": 174.82,
+      "modes": [
+       {
+        "id": "k11-52544-full-httomo-lprec-pipeline-1xv100s",
+        "series": "harness",
+        "job": "job-039",
+        "node": "node-001",
+        "seconds": [
+         799.21,
+         800.58,
+         796.61
+        ],
+        "median": 799.21,
+        "route": "none",
+        "gpu_gib": 28.6015625,
+        "host_gib": 174.82
+       }
+      ]
+     },
+     "leap-fbp": {
+      "id": "k11-52544-full-leap-fbp-staged-1xv100s",
+      "series": "harness",
+      "job": "job-039",
+      "node": "node-001",
+      "seconds": [
+       709.72,
+       702.53,
+       703.54
+      ],
+      "median": 703.54,
+      "route": "none",
+      "gpu_gib": 24.390625,
+      "host_gib": 35.01,
+      "modes": [
+       {
+        "id": "k11-52544-full-leap-fbp-staged-1xv100s",
+        "series": "harness",
+        "job": "job-039",
+        "node": "node-001",
+        "seconds": [
+         709.72,
+         702.53,
+         703.54
+        ],
+        "median": 703.54,
+        "route": "none",
+        "gpu_gib": 24.390625,
+        "host_gib": 35.01
+       }
+      ]
+     },
+     "nabu-fbp": {
+      "id": "k11-52544-full-nabu-fbp-pipeline-1xv100s",
+      "series": "harness",
+      "job": "job-039",
+      "node": "node-001",
+      "seconds": [
+       580.15,
+       502.77,
+       503.17
+      ],
+      "median": 503.17,
+      "route": "none",
+      "gpu_gib": 29.771484375,
+      "host_gib": 39.63,
+      "modes": [
+       {
+        "id": "k11-52544-full-nabu-fbp-pipeline-1xv100s",
+        "series": "harness",
+        "job": "job-039",
+        "node": "node-001",
+        "seconds": [
+         580.15,
+         502.77,
+         503.17
+        ],
+        "median": 503.17,
+        "route": "none",
+        "gpu_gib": 29.771484375,
+        "host_gib": 39.63
+       }
+      ]
+     },
+     "nabu-hbp": {
+      "id": "k11-52544-full-nabu-hbp-pipeline-1xv100s",
+      "series": "harness",
+      "job": "job-039",
+      "node": "node-001",
+      "seconds": [
+       344.85,
+       301.8,
+       304.78
+      ],
+      "median": 304.78,
+      "route": "none",
+      "gpu_gib": 29.78515625,
+      "host_gib": 39.64,
+      "modes": [
+       {
+        "id": "k11-52544-full-nabu-hbp-pipeline-1xv100s",
+        "series": "harness",
+        "job": "job-039",
+        "node": "node-001",
+        "seconds": [
+         344.85,
+         301.8,
+         304.78
+        ],
+        "median": 304.78,
+        "route": "none",
+        "gpu_gib": 29.78515625,
+        "host_gib": 39.64
+       }
+      ]
+     },
+     "tigre-fbp": {
+      "id": "k11-52544-full-tigre-fbp-staged-1xv100s",
+      "series": "harness",
+      "job": "job-039",
+      "node": "node-001",
+      "seconds": [
+       562.62,
+       532.64,
+       529.93
+      ],
+      "median": 532.64,
+      "route": "none",
+      "gpu_gib": 7.181640625,
+      "host_gib": 49.11,
+      "modes": [
+       {
+        "id": "k11-52544-full-tigre-fbp-staged-1xv100s",
+        "series": "harness",
+        "job": "job-039",
+        "node": "node-001",
+        "seconds": [
+         562.62,
+         532.64,
+         529.93
+        ],
+        "median": 532.64,
+        "route": "none",
+        "gpu_gib": 7.181640625,
+        "host_gib": 49.11
+       }
+      ]
+     },
+     "tomocupy-fourierrec": {
+      "id": "k11-52544-full-tomocupy-fourierrec-pipeline-1xv100s",
+      "series": "harness",
+      "job": "job-039",
+      "node": "node-001",
+      "seconds": [
+       125.49,
+       107.9,
+       108.88
+      ],
+      "median": 108.88,
+      "route": "chunk 8",
+      "gpu_gib": 15.9765625,
+      "host_gib": 10.98,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-pipeline-1xv100s",
+        "series": "harness",
+        "job": "job-039",
+        "node": "node-001",
+        "seconds": [
+         125.49,
+         107.9,
+         108.88
+        ],
+        "median": 108.88,
+        "route": "chunk 8",
+        "gpu_gib": 15.9765625,
+        "host_gib": 10.98
+       }
+      ]
+     },
+     "tomocupy-linerec": {
+      "id": "k11-52544-full-tomocupy-linerec-pipeline-1xv100s",
+      "series": "harness",
+      "job": "job-039",
+      "node": "node-001",
+      "seconds": [
+       693.37,
+       692.13,
+       692.61
+      ],
+      "median": 692.61,
+      "route": "chunk 8",
+      "gpu_gib": 14.25390625,
+      "host_gib": 15.6,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-linerec-pipeline-1xv100s",
+        "series": "harness",
+        "job": "job-039",
+        "node": "node-001",
+        "seconds": [
+         693.37,
+         692.13,
+         692.61
+        ],
+        "median": 692.61,
+        "route": "chunk 8",
+        "gpu_gib": 14.25390625,
+        "host_gib": 15.6
+       }
+      ]
+     },
+     "tomojax-fbp": {
+      "id": "k11-52544-full-tomojax-fbp-pipeline-1xv100s",
+      "series": "harness",
+      "job": "job-039",
+      "node": "node-001",
+      "seconds": [
+       212.58,
+       212.78,
+       210.89
+      ],
+      "median": 212.58,
+      "route": "none",
+      "gpu_gib": 8.580078125,
+      "host_gib": 26.23,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fbp-pipeline-1xv100s",
+        "series": "harness",
+        "job": "job-039",
+        "node": "node-001",
+        "seconds": [
+         212.58,
+         212.78,
+         210.89
+        ],
+        "median": 212.58,
+        "route": "none",
+        "gpu_gib": 8.580078125,
+        "host_gib": 26.23
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-full-tomojax-fourier-pipeline-1xv100s",
+      "series": "harness",
+      "job": "job-039",
+      "node": "node-001",
+      "seconds": [
+       52.48,
+       52.87,
+       54.68
+      ],
+      "median": 52.87,
+      "route": "none",
+      "gpu_gib": 8.234375,
+      "host_gib": 25.31,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-pipeline-1xv100s",
+        "series": "harness",
+        "job": "job-039",
+        "node": "node-001",
+        "seconds": [
+         52.48,
+         52.87,
+         54.68
+        ],
+        "median": 52.87,
+        "route": "none",
+        "gpu_gib": 8.234375,
+        "host_gib": 25.31
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-1xv100s",
+      "series": "harness",
+      "job": "job-039",
+      "node": "node-001",
+      "seconds": [
+       58.28,
+       54.29,
+       55.65
+      ],
+      "median": 55.65,
+      "route": "none",
+      "gpu_gib": 8.234375,
+      "host_gib": 25.21,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-1xv100s",
+        "series": "harness",
+        "job": "job-039",
+        "node": "node-001",
+        "seconds": [
+         58.28,
+         54.29,
+         55.65
+        ],
+        "median": 55.65,
+        "route": "none",
+        "gpu_gib": 8.234375,
+        "host_gib": 25.21
+       }
+      ]
+     },
+     "tomopy-gridrec": {
+      "id": "k11-52544-full-tomopy-gridrec-staged-cpu-v100s",
+      "series": "harness",
+      "job": "job-039",
+      "node": "node-001",
+      "seconds": [
+       383.53,
+       377.84,
+       378.74
+      ],
+      "median": 378.74,
+      "route": "none",
+      "gpu_gib": 0.0,
+      "host_gib": 71.98,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomopy-gridrec-staged-cpu-v100s",
+        "series": "harness",
+        "job": "job-039",
+        "node": "node-001",
+        "seconds": [
+         383.53,
+         377.84,
+         378.74
+        ],
+        "median": 378.74,
+        "route": "none",
+        "gpu_gib": 0.0,
+        "host_gib": 71.98
+       }
+      ]
+     }
+    },
+    "4xv100s": {
+     "astra-fbp": {
+      "id": "k11-52544-full-astra-fbp-staged-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       198.37,
+       197.55,
+       195.96
+      ],
+      "median": 197.55,
+      "route": "row split",
+      "gpu_gib": 0.91015625,
+      "host_gib": 129.93,
+      "modes": [
+       {
+        "id": "k11-52544-full-astra-fbp-staged-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         198.37,
+         197.55,
+         195.96
+        ],
+        "median": 197.55,
+        "route": "row split",
+        "gpu_gib": 0.91015625,
+        "host_gib": 129.93
+       }
+      ]
+     },
+     "cil-fbp": {
+      "id": "k11-52544-full-cil-fbp-staged-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       308.24,
+       309.08,
+       308.47
+      ],
+      "median": 308.47,
+      "route": "row split",
+      "gpu_gib": 7.15625,
+      "host_gib": 196.2,
+      "modes": [
+       {
+        "id": "k11-52544-full-cil-fbp-staged-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         308.24,
+         309.08,
+         308.47
+        ],
+        "median": 308.47,
+        "route": "row split",
+        "gpu_gib": 7.15625,
+        "host_gib": 196.2
+       }
+      ]
+     },
+     "httomo-fbp": {
+      "id": "k11-52544-full-httomo-fbp-pipeline-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       524.6,
+       522.39,
+       520.5
+      ],
+      "median": 522.39,
+      "route": "mpi",
+      "gpu_gib": 28.728515625,
+      "host_gib": 95.67,
+      "modes": [
+       {
+        "id": "k11-52544-full-httomo-fbp-pipeline-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         524.6,
+         522.39,
+         520.5
+        ],
+        "median": 522.39,
+        "route": "mpi",
+        "gpu_gib": 28.728515625,
+        "host_gib": 95.67
+       }
+      ]
+     },
+     "httomo-lprec": {
+      "id": "k11-52544-full-httomo-lprec-pipeline-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       408.29,
+       410.46,
+       409.19
+      ],
+      "median": 409.19,
+      "route": "mpi",
+      "gpu_gib": 28.728515625,
+      "host_gib": 95.67,
+      "modes": [
+       {
+        "id": "k11-52544-full-httomo-lprec-pipeline-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         408.29,
+         410.46,
+         409.19
+        ],
+        "median": 409.19,
+        "route": "mpi",
+        "gpu_gib": 28.728515625,
+        "host_gib": 95.67
+       }
+      ]
+     },
+     "leap-fbp": {
+      "id": "k11-52544-full-leap-fbp-staged-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       196.16,
+       193.94,
+       188.0
+      ],
+      "median": 193.94,
+      "route": "row split",
+      "gpu_gib": 24.390625,
+      "host_gib": 139.32,
+      "modes": [
+       {
+        "id": "k11-52544-full-leap-fbp-staged-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         196.16,
+         193.94,
+         188.0
+        ],
+        "median": 193.94,
+        "route": "row split",
+        "gpu_gib": 24.390625,
+        "host_gib": 139.32
+       },
+       {
+        "id": "k11-52544-full-leap-native-fbp-staged-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         325.51,
+         329.14,
+         328.22
+        ],
+        "median": 328.22,
+        "route": "native",
+        "gpu_gib": 12.66015625,
+        "host_gib": 35.39
+       }
+      ]
+     },
+     "nabu-fbp": {
+      "id": "k11-52544-full-nabu-fbp-pipeline-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       182.37,
+       178.9,
+       170.25
+      ],
+      "median": 178.9,
+      "route": "row split",
+      "gpu_gib": 29.771484375,
+      "host_gib": 158.53,
+      "modes": [
+       {
+        "id": "k11-52544-full-nabu-fbp-pipeline-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         182.37,
+         178.9,
+         170.25
+        ],
+        "median": 178.9,
+        "route": "row split",
+        "gpu_gib": 29.771484375,
+        "host_gib": 158.53
+       }
+      ]
+     },
+     "nabu-hbp": {
+      "id": "k11-52544-full-nabu-hbp-pipeline-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       119.31,
+       120.99,
+       119.74
+      ],
+      "median": 119.74,
+      "route": "row split",
+      "gpu_gib": 29.78515625,
+      "host_gib": 158.56,
+      "modes": [
+       {
+        "id": "k11-52544-full-nabu-hbp-pipeline-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         119.31,
+         120.99,
+         119.74
+        ],
+        "median": 119.74,
+        "route": "row split",
+        "gpu_gib": 29.78515625,
+        "host_gib": 158.56
+       }
+      ]
+     },
+     "tigre-fbp": {
+      "id": "k11-52544-full-tigre-fbp-staged-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       165.67,
+       161.19,
+       155.69
+      ],
+      "median": 161.19,
+      "route": "row split",
+      "gpu_gib": 7.181640625,
+      "host_gib": 195.93,
+      "modes": [
+       {
+        "id": "k11-52544-full-tigre-fbp-staged-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         165.67,
+         161.19,
+         155.69
+        ],
+        "median": 161.19,
+        "route": "row split",
+        "gpu_gib": 7.181640625,
+        "host_gib": 195.93
+       },
+       {
+        "id": "k11-52544-full-tigre-native-fbp-staged-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         353.08,
+         354.14,
+         353.39
+        ],
+        "median": 353.39,
+        "route": "native",
+        "gpu_gib": 2.25390625,
+        "host_gib": 49.47
+       }
+      ]
+     },
+     "tomocupy-fourierrec": {
+      "id": "k11-52544-full-tomocupy-fourierrec-pipeline-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       71.78,
+       65.37,
+       58.57
+      ],
+      "median": 65.37,
+      "route": "chunk 8",
+      "gpu_gib": 15.9765625,
+      "host_gib": 28.0,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-pipeline-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         71.78,
+         65.37,
+         58.57
+        ],
+        "median": 65.37,
+        "route": "chunk 8",
+        "gpu_gib": 15.9765625,
+        "host_gib": 28.0
+       }
+      ]
+     },
+     "tomocupy-linerec": {
+      "id": "k11-52544-full-tomocupy-linerec-pipeline-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       189.44,
+       188.88,
+       188.73
+      ],
+      "median": 188.88,
+      "route": "chunk 8",
+      "gpu_gib": 14.25390625,
+      "host_gib": 62.16,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-linerec-pipeline-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         189.44,
+         188.88,
+         188.73
+        ],
+        "median": 188.88,
+        "route": "chunk 8",
+        "gpu_gib": 14.25390625,
+        "host_gib": 62.16
+       }
+      ]
+     },
+     "tomojax-fbp": {
+      "id": "k11-52544-full-tomojax-fbp-pipeline-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       64.42,
+       66.47,
+       63.43
+      ],
+      "median": 64.42,
+      "route": "devices",
+      "gpu_gib": 8.58203125,
+      "host_gib": 27.99,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fbp-pipeline-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         64.42,
+         66.47,
+         63.43
+        ],
+        "median": 64.42,
+        "route": "devices",
+        "gpu_gib": 8.58203125,
+        "host_gib": 27.99
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-full-tomojax-fourier-pipeline-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       46.33,
+       50.87,
+       45.7
+      ],
+      "median": 46.33,
+      "route": "devices",
+      "gpu_gib": 8.23828125,
+      "host_gib": 27.68,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-pipeline-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         46.33,
+         50.87,
+         45.7
+        ],
+        "median": 46.33,
+        "route": "devices",
+        "gpu_gib": 8.23828125,
+        "host_gib": 27.68
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       44.92,
+       51.19,
+       48.6
+      ],
+      "median": 48.6,
+      "route": "devices",
+      "gpu_gib": 8.23828125,
+      "host_gib": 27.75,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         44.92,
+         51.19,
+         48.6
+        ],
+        "median": 48.6,
+        "route": "devices",
+        "gpu_gib": 8.23828125,
+        "host_gib": 27.75
+       }
+      ]
+     }
+    },
+    "1xblackwell": {
+     "astra-fbp": {
+      "id": "k11-52544-full-astra-fbp-staged-1xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       177.15,
+       175.38,
+       173.49
+      ],
+      "median": 175.38,
+      "route": "none",
+      "gpu_gib": 1.1513671875,
+      "host_gib": 34.73,
+      "modes": [
+       {
+        "id": "k11-52544-full-astra-fbp-staged-1xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         177.15,
+         175.38,
+         173.49
+        ],
+        "median": 175.38,
+        "route": "none",
+        "gpu_gib": 1.1513671875,
+        "host_gib": 34.73
+       }
+      ]
+     },
+     "cil-fbp": {
+      "id": "k11-52544-full-cil-fbp-staged-1xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       323.73,
+       314.03,
+       313.98
+      ],
+      "median": 314.03,
+      "route": "none",
+      "gpu_gib": 7.3974609375,
+      "host_gib": 49.17,
+      "modes": [
+       {
+        "id": "k11-52544-full-cil-fbp-staged-1xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         323.73,
+         314.03,
+         313.98
+        ],
+        "median": 314.03,
+        "route": "none",
+        "gpu_gib": 7.3974609375,
+        "host_gib": 49.17
+       }
+      ]
+     },
+     "httomo-fbp": {
+      "id": "k11-52544-full-httomo-fbp-pipeline-1xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       329.4,
+       329.18,
+       327.16
+      ],
+      "median": 329.18,
+      "route": "none",
+      "gpu_gib": 85.6552734375,
+      "host_gib": 200.18,
+      "modes": [
+       {
+        "id": "k11-52544-full-httomo-fbp-pipeline-1xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         329.4,
+         329.18,
+         327.16
+        ],
+        "median": 329.18,
+        "route": "none",
+        "gpu_gib": 85.6552734375,
+        "host_gib": 200.18
+       }
+      ]
+     },
+     "httomo-lprec": {
+      "id": "k11-52544-full-httomo-lprec-pipeline-1xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       205.0,
+       205.19,
+       203.5
+      ],
+      "median": 205.0,
+      "route": "none",
+      "gpu_gib": 85.6552734375,
+      "host_gib": 200.18,
+      "modes": [
+       {
+        "id": "k11-52544-full-httomo-lprec-pipeline-1xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         205.0,
+         205.19,
+         203.5
+        ],
+        "median": 205.0,
+        "route": "none",
+        "gpu_gib": 85.6552734375,
+        "host_gib": 200.18
+       }
+      ]
+     },
+     "leap-fbp": {
+      "id": "k11-52544-full-leap-fbp-staged-1xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       217.7,
+       217.5,
+       219.35
+      ],
+      "median": 217.7,
+      "route": "none",
+      "gpu_gib": 48.7021484375,
+      "host_gib": 35.07,
+      "modes": [
+       {
+        "id": "k11-52544-full-leap-fbp-staged-1xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         217.7,
+         217.5,
+         219.35
+        ],
+        "median": 217.7,
+        "route": "none",
+        "gpu_gib": 48.7021484375,
+        "host_gib": 35.07
+       }
+      ]
+     },
+     "nabu-fbp": {
+      "id": "k11-52544-full-nabu-fbp-pipeline-1xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       190.32,
+       185.33,
+       182.3
+      ],
+      "median": 185.33,
+      "route": "none",
+      "gpu_gib": 86.4326171875,
+      "host_gib": 117.47,
+      "modes": [
+       {
+        "id": "k11-52544-full-nabu-fbp-pipeline-1xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         190.32,
+         185.33,
+         182.3
+        ],
+        "median": 185.33,
+        "route": "none",
+        "gpu_gib": 86.4326171875,
+        "host_gib": 117.47
+       }
+      ]
+     },
+     "nabu-hbp": {
+      "id": "k11-52544-full-nabu-hbp-pipeline-1xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       133.39,
+       132.58,
+       131.42
+      ],
+      "median": 132.58,
+      "route": "none",
+      "gpu_gib": 86.4462890625,
+      "host_gib": 117.47,
+      "modes": [
+       {
+        "id": "k11-52544-full-nabu-hbp-pipeline-1xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         133.39,
+         132.58,
+         131.42
+        ],
+        "median": 132.58,
+        "route": "none",
+        "gpu_gib": 86.4462890625,
+        "host_gib": 117.47
+       }
+      ]
+     },
+     "tigre-fbp": {
+      "id": "k11-52544-full-tigre-fbp-staged-1xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       176.35,
+       176.21,
+       170.78
+      ],
+      "median": 176.21,
+      "route": "none",
+      "gpu_gib": 7.4248046875,
+      "host_gib": 49.15,
+      "modes": [
+       {
+        "id": "k11-52544-full-tigre-fbp-staged-1xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         176.35,
+         176.21,
+         170.78
+        ],
+        "median": 176.21,
+        "route": "none",
+        "gpu_gib": 7.4248046875,
+        "host_gib": 49.15
+       }
+      ]
+     },
+     "tomocupy-fourierrec": {
+      "id": "k11-52544-full-tomocupy-fourierrec-pipeline-1xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       76.3,
+       72.68,
+       71.86
+      ],
+      "median": 72.68,
+      "route": "chunk 8",
+      "gpu_gib": 16.2490234375,
+      "host_gib": 15.95,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-pipeline-1xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         76.3,
+         72.68,
+         71.86
+        ],
+        "median": 72.68,
+        "route": "chunk 8",
+        "gpu_gib": 16.2490234375,
+        "host_gib": 15.95
+       }
+      ]
+     },
+     "tomocupy-linerec": {
+      "id": "k11-52544-full-tomocupy-linerec-pipeline-1xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       178.99,
+       178.49,
+       177.9
+      ],
+      "median": 178.49,
+      "route": "chunk 8",
+      "gpu_gib": 14.5263671875,
+      "host_gib": 15.81,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-linerec-pipeline-1xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         178.99,
+         178.49,
+         177.9
+        ],
+        "median": 178.49,
+        "route": "chunk 8",
+        "gpu_gib": 14.5263671875,
+        "host_gib": 15.81
+       }
+      ]
+     },
+     "tomojax-fbp": {
+      "id": "k11-52544-full-tomojax-fbp-pipeline-1xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       64.89,
+       64.54,
+       64.3
+      ],
+      "median": 64.54,
+      "route": "none",
+      "gpu_gib": 8.5830078125,
+      "host_gib": 26.01,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fbp-pipeline-1xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         64.89,
+         64.54,
+         64.3
+        ],
+        "median": 64.54,
+        "route": "none",
+        "gpu_gib": 8.5830078125,
+        "host_gib": 26.01
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-full-tomojax-fourier-pipeline-1xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       32.63,
+       17.65,
+       17.09
+      ],
+      "median": 17.65,
+      "route": "none",
+      "gpu_gib": 8.5517578125,
+      "host_gib": 25.39,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-pipeline-1xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         32.63,
+         17.65,
+         17.09
+        ],
+        "median": 17.65,
+        "route": "none",
+        "gpu_gib": 8.5517578125,
+        "host_gib": 25.39
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-1xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       18.83,
+       18.71,
+       18.22
+      ],
+      "median": 18.71,
+      "route": "none",
+      "gpu_gib": 6.7373046875,
+      "host_gib": 25.42,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-1xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         18.83,
+         18.71,
+         18.22
+        ],
+        "median": 18.71,
+        "route": "none",
+        "gpu_gib": 6.7373046875,
+        "host_gib": 25.42
+       }
+      ]
+     },
+     "tomopy-gridrec": {
+      "id": "k11-52544-full-tomopy-gridrec-staged-cpu-blackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       146.9,
+       148.4,
+       142.92
+      ],
+      "median": 146.9,
+      "route": "none",
+      "gpu_gib": 0.0,
+      "host_gib": 72.26,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomopy-gridrec-staged-cpu-blackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         146.9,
+         148.4,
+         142.92
+        ],
+        "median": 146.9,
+        "route": "none",
+        "gpu_gib": 0.0,
+        "host_gib": 72.26
+       }
+      ]
+     }
+    },
+    "8xblackwell": {
+     "astra-fbp": {
+      "id": "k11-52544-full-astra-fbp-staged-8xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       44.23,
+       42.51,
+       44.57
+      ],
+      "median": 44.23,
+      "route": "row split",
+      "gpu_gib": 1.1513671875,
+      "host_gib": 254.87,
+      "modes": [
+       {
+        "id": "k11-52544-full-astra-fbp-staged-8xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         44.23,
+         42.51,
+         44.57
+        ],
+        "median": 44.23,
+        "route": "row split",
+        "gpu_gib": 1.1513671875,
+        "host_gib": 254.87
+       }
+      ]
+     },
+     "cil-fbp": {
+      "id": "k11-52544-full-cil-fbp-staged-8xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       79.21,
+       78.61,
+       77.15
+      ],
+      "median": 78.61,
+      "route": "row split",
+      "gpu_gib": 7.3486328125,
+      "host_gib": 389.92,
+      "modes": [
+       {
+        "id": "k11-52544-full-cil-fbp-staged-8xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         79.21,
+         78.61,
+         77.15
+        ],
+        "median": 78.61,
+        "route": "row split",
+        "gpu_gib": 7.3486328125,
+        "host_gib": 389.92
+       }
+      ]
+     },
+     "httomo-fbp": {
+      "id": "k11-52544-full-httomo-fbp-pipeline-8xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       135.9,
+       137.45,
+       136.63
+      ],
+      "median": 136.63,
+      "route": "mpi",
+      "gpu_gib": 75.7998046875,
+      "host_gib": 55.01,
+      "modes": [
+       {
+        "id": "k11-52544-full-httomo-fbp-pipeline-8xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         135.9,
+         137.45,
+         136.63
+        ],
+        "median": 136.63,
+        "route": "mpi",
+        "gpu_gib": 75.7998046875,
+        "host_gib": 55.01
+       }
+      ]
+     },
+     "leap-fbp": {
+      "id": "k11-52544-full-leap-fbp-staged-8xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       48.2,
+       48.69,
+       48.4
+      ],
+      "median": 48.4,
+      "route": "row split",
+      "gpu_gib": 48.5009765625,
+      "host_gib": 276.73,
+      "modes": [
+       {
+        "id": "k11-52544-full-leap-fbp-staged-8xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         48.2,
+         48.69,
+         48.4
+        ],
+        "median": 48.4,
+        "route": "row split",
+        "gpu_gib": 48.5009765625,
+        "host_gib": 276.73
+       },
+       {
+        "id": "k11-52544-full-leap-native-fbp-staged-8xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         95.34,
+         95.45,
+         95.31
+        ],
+        "median": 95.34,
+        "route": "native",
+        "gpu_gib": 7.0400390625,
+        "host_gib": 36.12
+       }
+      ]
+     },
+     "nabu-fbp": {
+      "id": "k11-52544-full-nabu-fbp-pipeline-8xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       70.97,
+       70.64,
+       68.98
+      ],
+      "median": 70.64,
+      "route": "row split",
+      "gpu_gib": 29.0048828125,
+      "host_gib": 306.48,
+      "modes": [
+       {
+        "id": "k11-52544-full-nabu-fbp-pipeline-8xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         70.97,
+         70.64,
+         68.98
+        ],
+        "median": 70.64,
+        "route": "row split",
+        "gpu_gib": 29.0048828125,
+        "host_gib": 306.48
+       }
+      ]
+     },
+     "nabu-hbp": {
+      "id": "k11-52544-full-nabu-hbp-pipeline-8xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       63.99,
+       65.32,
+       63.78
+      ],
+      "median": 63.99,
+      "route": "row split",
+      "gpu_gib": 29.0185546875,
+      "host_gib": 306.55,
+      "modes": [
+       {
+        "id": "k11-52544-full-nabu-hbp-pipeline-8xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         63.99,
+         65.32,
+         63.78
+        ],
+        "median": 63.99,
+        "route": "row split",
+        "gpu_gib": 29.0185546875,
+        "host_gib": 306.55
+       }
+      ]
+     },
+     "tigre-fbp": {
+      "id": "k11-52544-full-tigre-fbp-staged-8xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       50.4,
+       49.06,
+       47.84
+      ],
+      "median": 49.06,
+      "route": "row split",
+      "gpu_gib": 7.3759765625,
+      "host_gib": 389.24,
+      "modes": [
+       {
+        "id": "k11-52544-full-tigre-fbp-staged-8xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         50.4,
+         49.06,
+         47.84
+        ],
+        "median": 49.06,
+        "route": "row split",
+        "gpu_gib": 7.3759765625,
+        "host_gib": 389.24
+       },
+       {
+        "id": "k11-52544-full-tigre-native-fbp-staged-8xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         136.08,
+         136.27,
+         135.66
+        ],
+        "median": 136.08,
+        "route": "native",
+        "gpu_gib": 1.6689453125,
+        "host_gib": 50.2
+       }
+      ]
+     },
+     "tomocupy-fourierrec": {
+      "id": "k11-52544-full-tomocupy-fourierrec-pipeline-8xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       47.05,
+       44.57,
+       43.81
+      ],
+      "median": 44.57,
+      "route": "chunk 8",
+      "gpu_gib": 16.2490234375,
+      "host_gib": 50.09,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-pipeline-8xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         47.05,
+         44.57,
+         43.81
+        ],
+        "median": 44.57,
+        "route": "chunk 8",
+        "gpu_gib": 16.2490234375,
+        "host_gib": 50.09
+       }
+      ]
+     },
+     "tomocupy-linerec": {
+      "id": "k11-52544-full-tomocupy-linerec-pipeline-8xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       46.38,
+       46.8,
+       47.15
+      ],
+      "median": 46.8,
+      "route": "chunk 8",
+      "gpu_gib": 14.5263671875,
+      "host_gib": 50.09,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-linerec-pipeline-8xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         46.38,
+         46.8,
+         47.15
+        ],
+        "median": 46.8,
+        "route": "chunk 8",
+        "gpu_gib": 14.5263671875,
+        "host_gib": 50.09
+       }
+      ]
+     },
+     "tomojax-fbp": {
+      "id": "k11-52544-full-tomojax-fbp-pipeline-8xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       26.81,
+       25.01,
+       25.1
+      ],
+      "median": 25.1,
+      "route": "devices",
+      "gpu_gib": 8.5869140625,
+      "host_gib": 29.57,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fbp-pipeline-8xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         26.81,
+         25.01,
+         25.1
+        ],
+        "median": 25.1,
+        "route": "devices",
+        "gpu_gib": 8.5869140625,
+        "host_gib": 29.57
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-full-tomojax-fourier-pipeline-8xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       20.63,
+       20.01,
+       20.28
+      ],
+      "median": 20.28,
+      "route": "devices",
+      "gpu_gib": 8.7451171875,
+      "host_gib": 29.53,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-pipeline-8xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         20.63,
+         20.01,
+         20.28
+        ],
+        "median": 20.28,
+        "route": "devices",
+        "gpu_gib": 8.7451171875,
+        "host_gib": 29.53
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-8xblackwell",
+      "series": "harness",
+      "job": "job-038",
+      "node": "node-006",
+      "seconds": [
+       19.86,
+       19.44,
+       19.21
+      ],
+      "median": 19.44,
+      "route": "devices",
+      "gpu_gib": 6.7451171875,
+      "host_gib": 29.53,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-8xblackwell",
+        "series": "harness",
+        "job": "job-038",
+        "node": "node-006",
+        "seconds": [
+         19.86,
+         19.44,
+         19.21
+        ],
+        "median": 19.44,
+        "route": "devices",
+        "gpu_gib": 6.7451171875,
+        "host_gib": 29.53
+       }
+      ]
+     }
+    }
+   },
+   "band256": {
+    "1xv100s": {
+     "astra-fbp": {
+      "id": "k11-52544-band256-astra-fbp-staged-1xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       88.79,
+       87.26,
+       85.82
+      ],
+      "median": 87.26,
+      "route": "none",
+      "gpu_gib": 0.91015625,
+      "host_gib": 32.15,
+      "modes": [
+       {
+        "id": "k11-52544-band256-astra-fbp-staged-1xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         88.79,
+         87.26,
+         85.82
+        ],
+        "median": 87.26,
+        "route": "none",
+        "gpu_gib": 0.91015625,
+        "host_gib": 32.15
+       }
+      ]
+     },
+     "cil-fbp": {
+      "id": "k11-52544-band256-cil-fbp-staged-1xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       142.04,
+       142.37,
+       141.29
+      ],
+      "median": 142.04,
+      "route": "none",
+      "gpu_gib": 6.75,
+      "host_gib": 46.2,
+      "modes": [
+       {
+        "id": "k11-52544-band256-cil-fbp-staged-1xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         142.04,
+         142.37,
+         141.29
+        ],
+        "median": 142.04,
+        "route": "none",
+        "gpu_gib": 6.75,
+        "host_gib": 46.2
+       }
+      ]
+     },
+     "httomo-fbp": {
+      "id": "k11-52544-band256-httomo-fbp-pipeline-1xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       155.95,
+       154.14,
+       154.74
+      ],
+      "median": 154.74,
+      "route": "none",
+      "gpu_gib": 28.60546875,
+      "host_gib": 33.66,
+      "modes": [
+       {
+        "id": "k11-52544-band256-httomo-fbp-pipeline-1xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         155.95,
+         154.14,
+         154.74
+        ],
+        "median": 154.74,
+        "route": "none",
+        "gpu_gib": 28.60546875,
+        "host_gib": 33.66
+       }
+      ]
+     },
+     "httomo-lprec": {
+      "id": "k11-52544-band256-httomo-lprec-pipeline-1xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       104.73,
+       103.82,
+       104.27
+      ],
+      "median": 104.27,
+      "route": "none",
+      "gpu_gib": 28.60546875,
+      "host_gib": 33.66,
+      "modes": [
+       {
+        "id": "k11-52544-band256-httomo-lprec-pipeline-1xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         104.73,
+         103.82,
+         104.27
+        ],
+        "median": 104.27,
+        "route": "none",
+        "gpu_gib": 28.60546875,
+        "host_gib": 33.66
+       }
+      ]
+     },
+     "leap-fbp": {
+      "id": "k11-52544-band256-leap-fbp-staged-1xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       88.47,
+       86.51,
+       85.12
+      ],
+      "median": 86.51,
+      "route": "none",
+      "gpu_gib": 22.97265625,
+      "host_gib": 32.8,
+      "modes": [
+       {
+        "id": "k11-52544-band256-leap-fbp-staged-1xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         88.47,
+         86.51,
+         85.12
+        ],
+        "median": 86.51,
+        "route": "none",
+        "gpu_gib": 22.97265625,
+        "host_gib": 32.8
+       }
+      ]
+     },
+     "nabu-fbp": {
+      "id": "k11-52544-band256-nabu-fbp-pipeline-1xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       110.81,
+       107.1,
+       99.71
+      ],
+      "median": 107.1,
+      "route": "none",
+      "gpu_gib": 27.353515625,
+      "host_gib": 36.31,
+      "modes": [
+       {
+        "id": "k11-52544-band256-nabu-fbp-pipeline-1xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         110.81,
+         107.1,
+         99.71
+        ],
+        "median": 107.1,
+        "route": "none",
+        "gpu_gib": 27.353515625,
+        "host_gib": 36.31
+       }
+      ]
+     },
+     "nabu-hbp": {
+      "id": "k11-52544-band256-nabu-hbp-pipeline-1xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       74.6,
+       74.86,
+       74.5
+      ],
+      "median": 74.6,
+      "route": "none",
+      "gpu_gib": 27.3671875,
+      "host_gib": 36.31,
+      "modes": [
+       {
+        "id": "k11-52544-band256-nabu-hbp-pipeline-1xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         74.6,
+         74.86,
+         74.5
+        ],
+        "median": 74.6,
+        "route": "none",
+        "gpu_gib": 27.3671875,
+        "host_gib": 36.31
+       }
+      ]
+     },
+     "tigre-fbp": {
+      "id": "k11-52544-band256-tigre-fbp-staged-1xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       68.53,
+       67.7,
+       64.59
+      ],
+      "median": 67.7,
+      "route": "none",
+      "gpu_gib": 6.712890625,
+      "host_gib": 46.12,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tigre-fbp-staged-1xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         68.53,
+         67.7,
+         64.59
+        ],
+        "median": 67.7,
+        "route": "none",
+        "gpu_gib": 6.712890625,
+        "host_gib": 46.12
+       }
+      ]
+     },
+     "tomocupy-fourierrec": {
+      "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-1xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       29.51,
+       29.27,
+       23.78
+      ],
+      "median": 29.27,
+      "route": "chunk 8",
+      "gpu_gib": 15.9765625,
+      "host_gib": 9.84,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-1xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         29.51,
+         29.27,
+         23.78
+        ],
+        "median": 29.27,
+        "route": "chunk 8",
+        "gpu_gib": 15.9765625,
+        "host_gib": 9.84
+       }
+      ]
+     },
+     "tomocupy-linerec": {
+      "id": "k11-52544-band256-tomocupy-linerec-pipeline-1xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       94.83,
+       94.61,
+       94.92
+      ],
+      "median": 94.83,
+      "route": "chunk 8",
+      "gpu_gib": 14.25390625,
+      "host_gib": 13.54,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-linerec-pipeline-1xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         94.83,
+         94.61,
+         94.92
+        ],
+        "median": 94.83,
+        "route": "chunk 8",
+        "gpu_gib": 14.25390625,
+        "host_gib": 13.54
+       }
+      ]
+     },
+     "tomojax-fbp": {
+      "id": "k11-52544-band256-tomojax-fbp-pipeline-1xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       35.06,
+       34.3,
+       34.4
+      ],
+      "median": 34.4,
+      "route": "none",
+      "gpu_gib": 8.580078125,
+      "host_gib": 12.33,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fbp-pipeline-1xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         35.06,
+         34.3,
+         34.4
+        ],
+        "median": 34.4,
+        "route": "none",
+        "gpu_gib": 8.580078125,
+        "host_gib": 12.33
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-band256-tomojax-fourier-pipeline-1xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       21.1,
+       20.7,
+       13.24
+      ],
+      "median": 20.7,
+      "route": "none",
+      "gpu_gib": 6.234375,
+      "host_gib": 11.43,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-pipeline-1xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         21.1,
+         20.7,
+         13.24
+        ],
+        "median": 20.7,
+        "route": "none",
+        "gpu_gib": 6.234375,
+        "host_gib": 11.43
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       12.33,
+       12.86,
+       12.49
+      ],
+      "median": 12.49,
+      "route": "none",
+      "gpu_gib": 6.234375,
+      "host_gib": 11.44,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         12.33,
+         12.86,
+         12.49
+        ],
+        "median": 12.49,
+        "route": "none",
+        "gpu_gib": 6.234375,
+        "host_gib": 11.44
+       }
+      ]
+     },
+     "tomopy-gridrec": {
+      "id": "k11-52544-band256-tomopy-gridrec-staged-cpu-v100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       42.87,
+       43.32,
+       46.63
+      ],
+      "median": 43.32,
+      "route": "none",
+      "gpu_gib": 0.0,
+      "host_gib": 69.09,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomopy-gridrec-staged-cpu-v100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         42.87,
+         43.32,
+         46.63
+        ],
+        "median": 43.32,
+        "route": "none",
+        "gpu_gib": 0.0,
+        "host_gib": 69.09
+       }
+      ]
+     }
+    },
+    "4xv100s": {
+     "astra-fbp": {
+      "id": "k11-52544-band256-astra-fbp-staged-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       26.18,
+       25.98,
+       26.11
+      ],
+      "median": 26.11,
+      "route": "row split",
+      "gpu_gib": 0.91015625,
+      "host_gib": 30.61,
+      "modes": [
+       {
+        "id": "k11-52544-band256-astra-fbp-staged-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         26.18,
+         25.98,
+         26.11
+        ],
+        "median": 26.11,
+        "route": "row split",
+        "gpu_gib": 0.91015625,
+        "host_gib": 30.61
+       }
+      ]
+     },
+     "cil-fbp": {
+      "id": "k11-52544-band256-cil-fbp-staged-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       40.35,
+       40.78,
+       40.93
+      ],
+      "median": 40.78,
+      "route": "row split",
+      "gpu_gib": 1.91796875,
+      "host_gib": 47.34,
+      "modes": [
+       {
+        "id": "k11-52544-band256-cil-fbp-staged-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         40.35,
+         40.78,
+         40.93
+        ],
+        "median": 40.78,
+        "route": "row split",
+        "gpu_gib": 1.91796875,
+        "host_gib": 47.34
+       }
+      ]
+     },
+     "httomo-fbp": {
+      "id": "k11-52544-band256-httomo-fbp-pipeline-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       90.39,
+       90.59,
+       91.5
+      ],
+      "median": 90.59,
+      "route": "mpi",
+      "gpu_gib": 20.49609375,
+      "host_gib": 14.21,
+      "modes": [
+       {
+        "id": "k11-52544-band256-httomo-fbp-pipeline-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         90.39,
+         90.59,
+         91.5
+        ],
+        "median": 90.59,
+        "route": "mpi",
+        "gpu_gib": 20.49609375,
+        "host_gib": 14.21
+       }
+      ]
+     },
+     "httomo-lprec": {
+      "id": "k11-52544-band256-httomo-lprec-pipeline-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       65.97,
+       66.29,
+       66.11
+      ],
+      "median": 66.11,
+      "route": "mpi",
+      "gpu_gib": 22.658203125,
+      "host_gib": 14.21,
+      "modes": [
+       {
+        "id": "k11-52544-band256-httomo-lprec-pipeline-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         65.97,
+         66.29,
+         66.11
+        ],
+        "median": 66.11,
+        "route": "mpi",
+        "gpu_gib": 22.658203125,
+        "host_gib": 14.21
+       }
+      ]
+     },
+     "leap-fbp": {
+      "id": "k11-52544-band256-leap-fbp-staged-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       25.39,
+       25.32,
+       25.13
+      ],
+      "median": 25.32,
+      "route": "row split",
+      "gpu_gib": 11.64453125,
+      "host_gib": 33.58,
+      "modes": [
+       {
+        "id": "k11-52544-band256-leap-fbp-staged-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         25.39,
+         25.32,
+         25.13
+        ],
+        "median": 25.32,
+        "route": "row split",
+        "gpu_gib": 11.64453125,
+        "host_gib": 33.58
+       },
+       {
+        "id": "k11-52544-band256-leap-native-fbp-staged-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         39.98,
+         40.77,
+         39.92
+        ],
+        "median": 39.98,
+        "route": "native",
+        "gpu_gib": 11.64453125,
+        "host_gib": 33.29
+       }
+      ]
+     },
+     "nabu-fbp": {
+      "id": "k11-52544-band256-nabu-fbp-pipeline-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       58.78,
+       58.74,
+       58.04
+      ],
+      "median": 58.74,
+      "route": "row split",
+      "gpu_gib": 8.00390625,
+      "host_gib": 42.6,
+      "modes": [
+       {
+        "id": "k11-52544-band256-nabu-fbp-pipeline-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         58.78,
+         58.74,
+         58.04
+        ],
+        "median": 58.74,
+        "route": "row split",
+        "gpu_gib": 8.00390625,
+        "host_gib": 42.6
+       }
+      ]
+     },
+     "nabu-hbp": {
+      "id": "k11-52544-band256-nabu-hbp-pipeline-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       52.67,
+       53.12,
+       52.34
+      ],
+      "median": 52.67,
+      "route": "row split",
+      "gpu_gib": 8.017578125,
+      "host_gib": 42.6,
+      "modes": [
+       {
+        "id": "k11-52544-band256-nabu-hbp-pipeline-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         52.67,
+         53.12,
+         52.34
+        ],
+        "median": 52.67,
+        "route": "row split",
+        "gpu_gib": 8.017578125,
+        "host_gib": 42.6
+       }
+      ]
+     },
+     "tigre-fbp": {
+      "id": "k11-52544-band256-tigre-fbp-staged-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       21.82,
+       22.26,
+       21.84
+      ],
+      "median": 21.84,
+      "route": "row split",
+      "gpu_gib": 1.908203125,
+      "host_gib": 46.97,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tigre-fbp-staged-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         21.82,
+         22.26,
+         21.84
+        ],
+        "median": 21.84,
+        "route": "row split",
+        "gpu_gib": 1.908203125,
+        "host_gib": 46.97
+       },
+       {
+        "id": "k11-52544-band256-tigre-native-fbp-staged-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         42.71,
+         42.9,
+         42.63
+        ],
+        "median": 42.71,
+        "route": "native",
+        "gpu_gib": 2.076171875,
+        "host_gib": 46.47
+       }
+      ]
+     },
+     "tomocupy-fourierrec": {
+      "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       18.52,
+       17.73,
+       18.0
+      ],
+      "median": 18.0,
+      "route": "chunk 8",
+      "gpu_gib": 15.9765625,
+      "host_gib": 24.64,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         18.52,
+         17.73,
+         18.0
+        ],
+        "median": 18.0,
+        "route": "chunk 8",
+        "gpu_gib": 15.9765625,
+        "host_gib": 24.64
+       }
+      ]
+     },
+     "tomocupy-linerec": {
+      "id": "k11-52544-band256-tomocupy-linerec-pipeline-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       34.76,
+       35.33,
+       33.71
+      ],
+      "median": 34.76,
+      "route": "chunk 8",
+      "gpu_gib": 14.25390625,
+      "host_gib": 24.61,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-linerec-pipeline-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         34.76,
+         35.33,
+         33.71
+        ],
+        "median": 34.76,
+        "route": "chunk 8",
+        "gpu_gib": 14.25390625,
+        "host_gib": 24.61
+       }
+      ]
+     },
+     "tomojax-fbp": {
+      "id": "k11-52544-band256-tomojax-fbp-pipeline-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       19.11,
+       17.45,
+       16.7
+      ],
+      "median": 17.45,
+      "route": "devices",
+      "gpu_gib": 8.58203125,
+      "host_gib": 14.12,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fbp-pipeline-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         19.11,
+         17.45,
+         16.7
+        ],
+        "median": 17.45,
+        "route": "devices",
+        "gpu_gib": 8.58203125,
+        "host_gib": 14.12
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-band256-tomojax-fourier-pipeline-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       12.98,
+       13.11,
+       11.96
+      ],
+      "median": 12.98,
+      "route": "devices",
+      "gpu_gib": 6.23828125,
+      "host_gib": 13.12,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-pipeline-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         12.98,
+         13.11,
+         11.96
+        ],
+        "median": 12.98,
+        "route": "devices",
+        "gpu_gib": 6.23828125,
+        "host_gib": 13.12
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-4xv100s",
+      "series": "harness",
+      "job": "job-037",
+      "node": "node-002",
+      "seconds": [
+       12.76,
+       12.57,
+       11.96
+      ],
+      "median": 12.57,
+      "route": "devices",
+      "gpu_gib": 6.23828125,
+      "host_gib": 13.12,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-4xv100s",
+        "series": "harness",
+        "job": "job-037",
+        "node": "node-002",
+        "seconds": [
+         12.76,
+         12.57,
+         11.96
+        ],
+        "median": 12.57,
+        "route": "devices",
+        "gpu_gib": 6.23828125,
+        "host_gib": 13.12
+       }
+      ]
+     }
+    },
+    "1xblackwell": {
+     "astra-fbp": {
+      "id": "k11-52544-band256-astra-fbp-staged-1xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       23.79,
+       22.71,
+       22.72
+      ],
+      "median": 22.72,
+      "route": "none",
+      "gpu_gib": 1.1513671875,
+      "host_gib": 31.74,
+      "modes": [
+       {
+        "id": "k11-52544-band256-astra-fbp-staged-1xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         23.79,
+         22.71,
+         22.72
+        ],
+        "median": 22.72,
+        "route": "none",
+        "gpu_gib": 1.1513671875,
+        "host_gib": 31.74
+       }
+      ]
+     },
+     "cil-fbp": {
+      "id": "k11-52544-band256-cil-fbp-staged-1xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       50.4,
+       41.42,
+       45.49
+      ],
+      "median": 45.49,
+      "route": "none",
+      "gpu_gib": 6.9931640625,
+      "host_gib": 46.25,
+      "modes": [
+       {
+        "id": "k11-52544-band256-cil-fbp-staged-1xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         50.4,
+         41.42,
+         45.49
+        ],
+        "median": 45.49,
+        "route": "none",
+        "gpu_gib": 6.9931640625,
+        "host_gib": 46.25
+       }
+      ]
+     },
+     "httomo-fbp": {
+      "id": "k11-52544-band256-httomo-fbp-pipeline-1xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       59.46,
+       54.31,
+       69.92
+      ],
+      "median": 59.46,
+      "route": "none",
+      "gpu_gib": 75.7607421875,
+      "host_gib": 49.65,
+      "modes": [
+       {
+        "id": "k11-52544-band256-httomo-fbp-pipeline-1xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         59.46,
+         54.31,
+         69.92
+        ],
+        "median": 59.46,
+        "route": "none",
+        "gpu_gib": 75.7607421875,
+        "host_gib": 49.65
+       }
+      ]
+     },
+     "httomo-lprec": {
+      "id": "k11-52544-band256-httomo-lprec-pipeline-1xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       45.85,
+       43.85,
+       44.87
+      ],
+      "median": 44.87,
+      "route": "none",
+      "gpu_gib": 84.6923828125,
+      "host_gib": 49.65,
+      "modes": [
+       {
+        "id": "k11-52544-band256-httomo-lprec-pipeline-1xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         45.85,
+         43.85,
+         44.87
+        ],
+        "median": 44.87,
+        "route": "none",
+        "gpu_gib": 84.6923828125,
+        "host_gib": 49.65
+       }
+      ]
+     },
+     "leap-fbp": {
+      "id": "k11-52544-band256-leap-fbp-staged-1xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       28.83,
+       28.21,
+       27.98
+      ],
+      "median": 28.21,
+      "route": "none",
+      "gpu_gib": 45.8701171875,
+      "host_gib": 32.82,
+      "modes": [
+       {
+        "id": "k11-52544-band256-leap-fbp-staged-1xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         28.83,
+         28.21,
+         27.98
+        ],
+        "median": 28.21,
+        "route": "none",
+        "gpu_gib": 45.8701171875,
+        "host_gib": 32.82
+       }
+      ]
+     },
+     "nabu-fbp": {
+      "id": "k11-52544-band256-nabu-fbp-pipeline-1xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       57.39,
+       52.04,
+       53.41
+      ],
+      "median": 53.41,
+      "route": "none",
+      "gpu_gib": 27.5947265625,
+      "host_gib": 36.37,
+      "modes": [
+       {
+        "id": "k11-52544-band256-nabu-fbp-pipeline-1xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         57.39,
+         52.04,
+         53.41
+        ],
+        "median": 53.41,
+        "route": "none",
+        "gpu_gib": 27.5947265625,
+        "host_gib": 36.37
+       }
+      ]
+     },
+     "nabu-hbp": {
+      "id": "k11-52544-band256-nabu-hbp-pipeline-1xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       44.02,
+       44.22,
+       44.98
+      ],
+      "median": 44.22,
+      "route": "none",
+      "gpu_gib": 27.6083984375,
+      "host_gib": 36.37,
+      "modes": [
+       {
+        "id": "k11-52544-band256-nabu-hbp-pipeline-1xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         44.02,
+         44.22,
+         44.98
+        ],
+        "median": 44.22,
+        "route": "none",
+        "gpu_gib": 27.6083984375,
+        "host_gib": 36.37
+       }
+      ]
+     },
+     "tigre-fbp": {
+      "id": "k11-52544-band256-tigre-fbp-staged-1xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       25.81,
+       23.9,
+       23.36
+      ],
+      "median": 23.9,
+      "route": "none",
+      "gpu_gib": 6.9560546875,
+      "host_gib": 46.16,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tigre-fbp-staged-1xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         25.81,
+         23.9,
+         23.36
+        ],
+        "median": 23.9,
+        "route": "none",
+        "gpu_gib": 6.9560546875,
+        "host_gib": 46.16
+       }
+      ]
+     },
+     "tomocupy-fourierrec": {
+      "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-1xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       23.14,
+       19.25,
+       17.77
+      ],
+      "median": 19.25,
+      "route": "chunk 8",
+      "gpu_gib": 16.2490234375,
+      "host_gib": 14.05,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-1xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         23.14,
+         19.25,
+         17.77
+        ],
+        "median": 19.25,
+        "route": "chunk 8",
+        "gpu_gib": 16.2490234375,
+        "host_gib": 14.05
+       }
+      ]
+     },
+     "tomocupy-linerec": {
+      "id": "k11-52544-band256-tomocupy-linerec-pipeline-1xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       30.12,
+       29.84,
+       30.64
+      ],
+      "median": 30.12,
+      "route": "chunk 8",
+      "gpu_gib": 14.5263671875,
+      "host_gib": 13.44,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-linerec-pipeline-1xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         30.12,
+         29.84,
+         30.64
+        ],
+        "median": 30.12,
+        "route": "chunk 8",
+        "gpu_gib": 14.5263671875,
+        "host_gib": 13.44
+       }
+      ]
+     },
+     "tomojax-fbp": {
+      "id": "k11-52544-band256-tomojax-fbp-pipeline-1xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       12.48,
+       12.64,
+       12.33
+      ],
+      "median": 12.48,
+      "route": "none",
+      "gpu_gib": 8.5830078125,
+      "host_gib": 12.43,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fbp-pipeline-1xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         12.48,
+         12.64,
+         12.33
+        ],
+        "median": 12.48,
+        "route": "none",
+        "gpu_gib": 8.5830078125,
+        "host_gib": 12.43
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-band256-tomojax-fourier-pipeline-1xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       5.76,
+       7.19,
+       6.23
+      ],
+      "median": 6.23,
+      "route": "none",
+      "gpu_gib": 6.7373046875,
+      "host_gib": 11.63,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-pipeline-1xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         5.76,
+         7.19,
+         6.23
+        ],
+        "median": 6.23,
+        "route": "none",
+        "gpu_gib": 6.7373046875,
+        "host_gib": 11.63
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       5.95,
+       6.11,
+       5.96
+      ],
+      "median": 5.96,
+      "route": "none",
+      "gpu_gib": 6.7373046875,
+      "host_gib": 11.55,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         5.95,
+         6.11,
+         5.96
+        ],
+        "median": 5.96,
+        "route": "none",
+        "gpu_gib": 6.7373046875,
+        "host_gib": 11.55
+       }
+      ]
+     },
+     "tomopy-gridrec": {
+      "id": "k11-52544-band256-tomopy-gridrec-staged-cpu-blackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       20.76,
+       18.23,
+       21.16
+      ],
+      "median": 20.76,
+      "route": "none",
+      "gpu_gib": 0.0,
+      "host_gib": 69.36,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomopy-gridrec-staged-cpu-blackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         20.76,
+         18.23,
+         21.16
+        ],
+        "median": 20.76,
+        "route": "none",
+        "gpu_gib": 0.0,
+        "host_gib": 69.36
+       }
+      ]
+     }
+    },
+    "8xblackwell": {
+     "astra-fbp": {
+      "id": "k11-52544-band256-astra-fbp-staged-8xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       10.02,
+       11.08,
+       9.93
+      ],
+      "median": 10.02,
+      "route": "row split",
+      "gpu_gib": 1.1513671875,
+      "host_gib": 31.13,
+      "modes": [
+       {
+        "id": "k11-52544-band256-astra-fbp-staged-8xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         10.02,
+         11.08,
+         9.93
+        ],
+        "median": 10.02,
+        "route": "row split",
+        "gpu_gib": 1.1513671875,
+        "host_gib": 31.13
+       }
+      ]
+     },
+     "cil-fbp": {
+      "id": "k11-52544-band256-cil-fbp-staged-8xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       18.57,
+       16.21,
+       19.81
+      ],
+      "median": 18.57,
+      "route": "row split",
+      "gpu_gib": 1.3544921875,
+      "host_gib": 49.27,
+      "modes": [
+       {
+        "id": "k11-52544-band256-cil-fbp-staged-8xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         18.57,
+         16.21,
+         19.81
+        ],
+        "median": 18.57,
+        "route": "row split",
+        "gpu_gib": 1.3544921875,
+        "host_gib": 49.27
+       }
+      ]
+     },
+     "httomo-fbp": {
+      "id": "k11-52544-band256-httomo-fbp-pipeline-8xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       44.58,
+       39.23,
+       39.78
+      ],
+      "median": 39.78,
+      "route": "mpi",
+      "gpu_gib": 12.537109375,
+      "host_gib": 7.35,
+      "modes": [
+       {
+        "id": "k11-52544-band256-httomo-fbp-pipeline-8xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         44.58,
+         39.23,
+         39.78
+        ],
+        "median": 39.78,
+        "route": "mpi",
+        "gpu_gib": 12.537109375,
+        "host_gib": 7.35
+       }
+      ]
+     },
+     "httomo-lprec": {
+      "id": "k11-52544-band256-httomo-lprec-pipeline-8xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       44.31,
+       37.0,
+       42.65
+      ],
+      "median": 42.65,
+      "route": "mpi",
+      "gpu_gib": 15.37890625,
+      "host_gib": 7.32,
+      "modes": [
+       {
+        "id": "k11-52544-band256-httomo-lprec-pipeline-8xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         44.31,
+         37.0,
+         42.65
+        ],
+        "median": 42.65,
+        "route": "mpi",
+        "gpu_gib": 15.37890625,
+        "host_gib": 7.32
+       }
+      ]
+     },
+     "leap-fbp": {
+      "id": "k11-52544-band256-leap-fbp-staged-8xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       9.0,
+       10.3,
+       8.68
+      ],
+      "median": 9.0,
+      "route": "row split",
+      "gpu_gib": 6.2216796875,
+      "host_gib": 34.79,
+      "modes": [
+       {
+        "id": "k11-52544-band256-leap-fbp-staged-8xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         9.0,
+         10.3,
+         8.68
+        ],
+        "median": 9.0,
+        "route": "row split",
+        "gpu_gib": 6.2216796875,
+        "host_gib": 34.79
+       },
+       {
+        "id": "k11-52544-band256-leap-native-fbp-staged-8xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         13.72,
+         14.16,
+         13.68
+        ],
+        "median": 13.72,
+        "route": "native",
+        "gpu_gib": 6.2255859375,
+        "host_gib": 34.0
+       }
+      ]
+     },
+     "nabu-fbp": {
+      "id": "k11-52544-band256-nabu-fbp-pipeline-8xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       44.08,
+       43.33,
+       45.83
+      ],
+      "median": 44.08,
+      "route": "row split",
+      "gpu_gib": 5.0205078125,
+      "host_gib": 85.2,
+      "modes": [
+       {
+        "id": "k11-52544-band256-nabu-fbp-pipeline-8xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         44.08,
+         43.33,
+         45.83
+        ],
+        "median": 44.08,
+        "route": "row split",
+        "gpu_gib": 5.0205078125,
+        "host_gib": 85.2
+       }
+      ]
+     },
+     "nabu-hbp": {
+      "id": "k11-52544-band256-nabu-hbp-pipeline-8xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       44.12,
+       43.31,
+       45.62
+      ],
+      "median": 44.12,
+      "route": "row split",
+      "gpu_gib": 5.0341796875,
+      "host_gib": 85.2,
+      "modes": [
+       {
+        "id": "k11-52544-band256-nabu-hbp-pipeline-8xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         44.12,
+         43.31,
+         45.62
+        ],
+        "median": 44.12,
+        "route": "row split",
+        "gpu_gib": 5.0341796875,
+        "host_gib": 85.2
+       }
+      ]
+     },
+     "tigre-fbp": {
+      "id": "k11-52544-band256-tigre-fbp-staged-8xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       9.92,
+       7.72,
+       9.21
+      ],
+      "median": 9.21,
+      "route": "row split",
+      "gpu_gib": 1.3505859375,
+      "host_gib": 49.2,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tigre-fbp-staged-8xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         9.92,
+         7.72,
+         9.21
+        ],
+        "median": 9.21,
+        "route": "row split",
+        "gpu_gib": 1.3505859375,
+        "host_gib": 49.2
+       },
+       {
+        "id": "k11-52544-band256-tigre-native-fbp-staged-8xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         18.0,
+         17.84,
+         18.17
+        ],
+        "median": 18.0,
+        "route": "native",
+        "gpu_gib": 1.5400390625,
+        "host_gib": 47.18
+       }
+      ]
+     },
+     "tomocupy-fourierrec": {
+      "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-8xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       19.89,
+       18.89,
+       19.51
+      ],
+      "median": 19.51,
+      "route": "chunk 8",
+      "gpu_gib": 16.2490234375,
+      "host_gib": 40.55,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-8xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         19.89,
+         18.89,
+         19.51
+        ],
+        "median": 19.51,
+        "route": "chunk 8",
+        "gpu_gib": 16.2490234375,
+        "host_gib": 40.55
+       }
+      ]
+     },
+     "tomocupy-linerec": {
+      "id": "k11-52544-band256-tomocupy-linerec-pipeline-8xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       18.46,
+       19.27,
+       19.49
+      ],
+      "median": 19.27,
+      "route": "chunk 8",
+      "gpu_gib": 14.5263671875,
+      "host_gib": 40.56,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-linerec-pipeline-8xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         18.46,
+         19.27,
+         19.49
+        ],
+        "median": 19.27,
+        "route": "chunk 8",
+        "gpu_gib": 14.5263671875,
+        "host_gib": 40.56
+       }
+      ]
+     },
+     "tomojax-fbp": {
+      "id": "k11-52544-band256-tomojax-fbp-pipeline-8xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       9.03,
+       9.31,
+       10.19
+      ],
+      "median": 9.31,
+      "route": "devices",
+      "gpu_gib": 4.5869140625,
+      "host_gib": 15.9,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fbp-pipeline-8xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         9.03,
+         9.31,
+         10.19
+        ],
+        "median": 9.31,
+        "route": "devices",
+        "gpu_gib": 4.5869140625,
+        "host_gib": 15.9
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-band256-tomojax-fourier-pipeline-8xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       7.83,
+       7.86,
+       7.85
+      ],
+      "median": 7.85,
+      "route": "devices",
+      "gpu_gib": 6.7431640625,
+      "host_gib": 15.38,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-pipeline-8xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         7.83,
+         7.86,
+         7.85
+        ],
+        "median": 7.85,
+        "route": "devices",
+        "gpu_gib": 6.7431640625,
+        "host_gib": 15.38
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-8xblackwell",
+      "series": "harness",
+      "job": "job-036",
+      "node": "node-004",
+      "seconds": [
+       7.77,
+       7.91,
+       7.75
+      ],
+      "median": 7.77,
+      "route": "devices",
+      "gpu_gib": 6.7451171875,
+      "host_gib": 15.38,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-8xblackwell",
+        "series": "harness",
+        "job": "job-036",
+        "node": "node-004",
+        "seconds": [
+         7.77,
+         7.91,
+         7.75
+        ],
+        "median": 7.77,
+        "route": "devices",
+        "gpu_gib": 6.7451171875,
+        "host_gib": 15.38
+       }
+      ]
+     }
+    }
+   }
+  },
+  "tuning": {
+   "full": {
+    "1xv100s": {
+     "tomocupy-fourierrec-parzen": {
+      "id": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-1xv100s",
+      "series": "tuning",
+      "job": "job-043",
+      "node": "node-005",
+      "seconds": [
+       101.57,
+       103.51,
+       101.56
+      ],
+      "median": 101.57,
+      "route": "chunk 8",
+      "gpu_gib": 15.9765625,
+      "host_gib": 14.35,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-1xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         101.57,
+         103.51,
+         101.56
+        ],
+        "median": 101.57,
+        "route": "chunk 8",
+        "gpu_gib": 15.9765625,
+        "host_gib": 14.35
+       },
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino16-1xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         105.79,
+         106.26,
+         105.6
+        ],
+        "median": 105.79,
+        "route": "chunk 16",
+        "gpu_gib": 31.421875,
+        "host_gib": 14.33
+       }
+      ]
+     },
+     "tomocupy-fourierrec": {
+      "id": "k11-52544-full-tomocupy-fourierrec-pipeline-nsino16-1xv100s",
+      "series": "tuning",
+      "job": "job-043",
+      "node": "node-005",
+      "seconds": [
+       103.87,
+       105.82,
+       103.57
+      ],
+      "median": 103.87,
+      "route": "chunk 16",
+      "gpu_gib": 31.421875,
+      "host_gib": 16.96,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-pipeline-1xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         105.07,
+         104.64,
+         103.55
+        ],
+        "median": 104.64,
+        "route": "chunk 8",
+        "gpu_gib": 15.9765625,
+        "host_gib": 9.63
+       },
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-pipeline-nsino16-1xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         103.87,
+         105.82,
+         103.57
+        ],
+        "median": 103.87,
+        "route": "chunk 16",
+        "gpu_gib": 31.421875,
+        "host_gib": 16.96
+       }
+      ]
+     },
+     "tomocupy-linerec": {
+      "id": "k11-52544-full-tomocupy-linerec-pipeline-1xv100s",
+      "series": "tuning",
+      "job": "job-043",
+      "node": "node-005",
+      "seconds": [
+       686.79,
+       686.68,
+       686.41
+      ],
+      "median": 686.68,
+      "route": "chunk 8",
+      "gpu_gib": 14.25390625,
+      "host_gib": 15.62,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-linerec-pipeline-1xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         686.79,
+         686.68,
+         686.41
+        ],
+        "median": 686.68,
+        "route": "chunk 8",
+        "gpu_gib": 14.25390625,
+        "host_gib": 15.62
+       },
+       {
+        "id": "k11-52544-full-tomocupy-linerec-pipeline-nsino16-1xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         689.24,
+         692.1,
+         690.39
+        ],
+        "median": 690.39,
+        "route": "chunk 16",
+        "gpu_gib": 28.134765625,
+        "host_gib": 30.58
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-full-tomojax-fourier-pipeline-1xv100s",
+      "series": "tuning",
+      "job": "job-043",
+      "node": "node-005",
+      "seconds": [
+       50.94,
+       49.87,
+       53.47
+      ],
+      "median": 50.94,
+      "route": "none",
+      "gpu_gib": 8.734375,
+      "host_gib": 25.3,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-pipeline-1xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         50.94,
+         49.87,
+         53.47
+        ],
+        "median": 50.94,
+        "route": "none",
+        "gpu_gib": 8.734375,
+        "host_gib": 25.3
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-1xv100s",
+      "series": "tuning",
+      "job": "job-043",
+      "node": "node-005",
+      "seconds": [
+       54.83,
+       54.15,
+       52.2
+      ],
+      "median": 54.15,
+      "route": "none",
+      "gpu_gib": 6.734375,
+      "host_gib": 25.23,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-1xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         54.83,
+         54.15,
+         52.2
+        ],
+        "median": 54.15,
+        "route": "none",
+        "gpu_gib": 6.734375,
+        "host_gib": 25.23
+       }
+      ]
+     }
+    },
+    "4xv100s": {
+     "tomocupy-fourierrec-parzen": {
+      "id": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino16-4xv100s",
+      "series": "tuning",
+      "job": "job-043",
+      "node": "node-005",
+      "seconds": [
+       50.72,
+       50.22,
+       50.46
+      ],
+      "median": 50.46,
+      "route": "chunk 16",
+      "gpu_gib": 31.421875,
+      "host_gib": 48.23,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-4xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         58.24,
+         56.7,
+         59.8
+        ],
+        "median": 58.24,
+        "route": "chunk 8",
+        "gpu_gib": 15.9765625,
+        "host_gib": 29.83
+       },
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino16-4xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         50.72,
+         50.22,
+         50.46
+        ],
+        "median": 50.46,
+        "route": "chunk 16",
+        "gpu_gib": 31.421875,
+        "host_gib": 48.23
+       }
+      ]
+     },
+     "tomocupy-fourierrec": {
+      "id": "k11-52544-full-tomocupy-fourierrec-pipeline-nsino16-4xv100s",
+      "series": "tuning",
+      "job": "job-043",
+      "node": "node-005",
+      "seconds": [
+       49.7,
+       50.71,
+       52.44
+      ],
+      "median": 50.71,
+      "route": "chunk 16",
+      "gpu_gib": 31.421875,
+      "host_gib": 47.06,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-pipeline-4xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         57.09,
+         58.84,
+         55.07
+        ],
+        "median": 57.09,
+        "route": "chunk 8",
+        "gpu_gib": 15.9765625,
+        "host_gib": 28.7
+       },
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-pipeline-nsino16-4xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         49.7,
+         50.71,
+         52.44
+        ],
+        "median": 50.71,
+        "route": "chunk 16",
+        "gpu_gib": 31.421875,
+        "host_gib": 47.06
+       }
+      ]
+     },
+     "tomocupy-linerec": {
+      "id": "k11-52544-full-tomocupy-linerec-pipeline-4xv100s",
+      "series": "tuning",
+      "job": "job-043",
+      "node": "node-005",
+      "seconds": [
+       184.33,
+       184.1,
+       184.49
+      ],
+      "median": 184.33,
+      "route": "chunk 8",
+      "gpu_gib": 14.25390625,
+      "host_gib": 62.2,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-linerec-pipeline-4xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         184.33,
+         184.1,
+         184.49
+        ],
+        "median": 184.33,
+        "route": "chunk 8",
+        "gpu_gib": 14.25390625,
+        "host_gib": 62.2
+       },
+       {
+        "id": "k11-52544-full-tomocupy-linerec-pipeline-nsino16-4xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         187.92,
+         187.78,
+         188.37
+        ],
+        "median": 187.92,
+        "route": "chunk 16",
+        "gpu_gib": 28.134765625,
+        "host_gib": 101.76
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-full-tomojax-fourier-pipeline-4xv100s",
+      "series": "tuning",
+      "job": "job-043",
+      "node": "node-005",
+      "seconds": [
+       45.25,
+       45.95,
+       50.86
+      ],
+      "median": 45.95,
+      "route": "devices",
+      "gpu_gib": 6.73828125,
+      "host_gib": 27.59,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-pipeline-4xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         45.25,
+         45.95,
+         50.86
+        ],
+        "median": 45.95,
+        "route": "devices",
+        "gpu_gib": 6.73828125,
+        "host_gib": 27.59
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-4xv100s",
+      "series": "tuning",
+      "job": "job-043",
+      "node": "node-005",
+      "seconds": [
+       47.2,
+       44.61,
+       49.35
+      ],
+      "median": 47.2,
+      "route": "devices",
+      "gpu_gib": 8.73828125,
+      "host_gib": 27.8,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-4xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         47.2,
+         44.61,
+         49.35
+        ],
+        "median": 47.2,
+        "route": "devices",
+        "gpu_gib": 8.73828125,
+        "host_gib": 27.8
+       }
+      ]
+     }
+    },
+    "1xblackwell": {
+     "tomocupy-fourierrec": {
+      "id": "k11-52544-full-tomocupy-fourierrec-pipeline-nsino16-1xblackwell",
+      "series": "tuning",
+      "job": "job-044",
+      "node": "node-006",
+      "seconds": [
+       65.22,
+       64.94,
+       64.61
+      ],
+      "median": 64.94,
+      "route": "chunk 16",
+      "gpu_gib": 31.6943359375,
+      "host_gib": 31.01,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-pipeline-1xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         67.1,
+         65.51,
+         66.06
+        ],
+        "median": 66.06,
+        "route": "chunk 8",
+        "gpu_gib": 16.2490234375,
+        "host_gib": 15.96
+       },
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-pipeline-nsino16-1xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         65.22,
+         64.94,
+         64.61
+        ],
+        "median": 64.94,
+        "route": "chunk 16",
+        "gpu_gib": 31.6943359375,
+        "host_gib": 31.01
+       },
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-pipeline-nsino32-1xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         68.05,
+         67.34,
+         66.03
+        ],
+        "median": 67.34,
+        "route": "chunk 32",
+        "gpu_gib": 62.5986328125,
+        "host_gib": 37.79
+       }
+      ]
+     },
+     "tomocupy-linerec": {
+      "id": "k11-52544-full-tomocupy-linerec-pipeline-1xblackwell",
+      "series": "tuning",
+      "job": "job-044",
+      "node": "node-006",
+      "seconds": [
+       177.81,
+       177.48,
+       177.74
+      ],
+      "median": 177.74,
+      "route": "chunk 8",
+      "gpu_gib": 14.5263671875,
+      "host_gib": 15.82,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-linerec-pipeline-1xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         177.81,
+         177.48,
+         177.74
+        ],
+        "median": 177.74,
+        "route": "chunk 8",
+        "gpu_gib": 14.5263671875,
+        "host_gib": 15.82
+       },
+       {
+        "id": "k11-52544-full-tomocupy-linerec-pipeline-nsino16-1xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         178.51,
+         178.72,
+         178.96
+        ],
+        "median": 178.72,
+        "route": "chunk 16",
+        "gpu_gib": 28.4072265625,
+        "host_gib": 30.77
+       },
+       {
+        "id": "k11-52544-full-tomocupy-linerec-pipeline-nsino32-1xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         182.39,
+         182.28,
+         182.19
+        ],
+        "median": 182.28,
+        "route": "chunk 32",
+        "gpu_gib": 56.1806640625,
+        "host_gib": 60.83
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-full-tomojax-fourier-pipeline-1xblackwell",
+      "series": "tuning",
+      "job": "job-044",
+      "node": "node-006",
+      "seconds": [
+       18.31,
+       17.96,
+       17.84
+      ],
+      "median": 17.96,
+      "route": "none",
+      "gpu_gib": 8.4892578125,
+      "host_gib": 25.43,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-pipeline-1xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         18.31,
+         17.96,
+         17.84
+        ],
+        "median": 17.96,
+        "route": "none",
+        "gpu_gib": 8.4892578125,
+        "host_gib": 25.43
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-1xblackwell",
+      "series": "tuning",
+      "job": "job-044",
+      "node": "node-006",
+      "seconds": [
+       18.09,
+       17.9,
+       19.12
+      ],
+      "median": 18.09,
+      "route": "none",
+      "gpu_gib": 8.5498046875,
+      "host_gib": 25.41,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-1xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         18.09,
+         17.9,
+         19.12
+        ],
+        "median": 18.09,
+        "route": "none",
+        "gpu_gib": 8.5498046875,
+        "host_gib": 25.41
+       }
+      ]
+     }
+    },
+    "8xblackwell": {
+     "httomo-lprec": {
+      "id": "k11-52544-full-httomo-lprec-pipeline-8xblackwell",
+      "series": "tuning",
+      "job": "job-044",
+      "node": "node-006",
+      "seconds": [
+       157.76,
+       160.11,
+       155.91
+      ],
+      "median": 157.76,
+      "route": "mpi",
+      "gpu_gib": 17.328125,
+      "host_gib": 9.63,
+      "modes": [
+       {
+        "id": "k11-52544-full-httomo-lprec-pipeline-8xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         157.76,
+         160.11,
+         155.91
+        ],
+        "median": 157.76,
+        "route": "mpi",
+        "gpu_gib": 17.328125,
+        "host_gib": 9.63
+       }
+      ]
+     },
+     "tomocupy-fourierrec": {
+      "id": "k11-52544-full-tomocupy-fourierrec-pipeline-nsino32-8xblackwell",
+      "series": "tuning",
+      "job": "job-044",
+      "node": "node-006",
+      "seconds": [
+       39.34,
+       39.19,
+       39.35
+      ],
+      "median": 39.34,
+      "route": "chunk 32",
+      "gpu_gib": 62.5986328125,
+      "host_gib": 164.26,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-pipeline-8xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         45.22,
+         45.13,
+         45.72
+        ],
+        "median": 45.22,
+        "route": "chunk 8",
+        "gpu_gib": 16.2490234375,
+        "host_gib": 48.05
+       },
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-pipeline-nsino16-8xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         39.07,
+         39.64,
+         40.69
+        ],
+        "median": 39.64,
+        "route": "chunk 16",
+        "gpu_gib": 31.6943359375,
+        "host_gib": 86.97
+       },
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-pipeline-nsino32-8xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         39.34,
+         39.19,
+         39.35
+        ],
+        "median": 39.34,
+        "route": "chunk 32",
+        "gpu_gib": 62.5986328125,
+        "host_gib": 164.26
+       }
+      ]
+     },
+     "tomocupy-linerec": {
+      "id": "k11-52544-full-tomocupy-linerec-pipeline-nsino16-8xblackwell",
+      "series": "tuning",
+      "job": "job-044",
+      "node": "node-006",
+      "seconds": [
+       40.95,
+       40.36,
+       40.56
+      ],
+      "median": 40.56,
+      "route": "chunk 16",
+      "gpu_gib": 28.4072265625,
+      "host_gib": 88.72,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-linerec-pipeline-8xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         45.29,
+         43.63,
+         43.12
+        ],
+        "median": 43.63,
+        "route": "chunk 8",
+        "gpu_gib": 14.5263671875,
+        "host_gib": 51.37
+       },
+       {
+        "id": "k11-52544-full-tomocupy-linerec-pipeline-nsino16-8xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         40.95,
+         40.36,
+         40.56
+        ],
+        "median": 40.56,
+        "route": "chunk 16",
+        "gpu_gib": 28.4072265625,
+        "host_gib": 88.72
+       },
+       {
+        "id": "k11-52544-full-tomocupy-linerec-pipeline-nsino32-8xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         48.47,
+         47.93,
+         48.92
+        ],
+        "median": 48.47,
+        "route": "chunk 32",
+        "gpu_gib": 56.1806640625,
+        "host_gib": 165.57
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-full-tomojax-fourier-pipeline-8xblackwell",
+      "series": "tuning",
+      "job": "job-044",
+      "node": "node-006",
+      "seconds": [
+       19.29,
+       19.29,
+       19.34
+      ],
+      "median": 19.29,
+      "route": "devices",
+      "gpu_gib": 8.5595703125,
+      "host_gib": 29.48,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-pipeline-8xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         19.29,
+         19.29,
+         19.34
+        ],
+        "median": 19.29,
+        "route": "devices",
+        "gpu_gib": 8.5595703125,
+        "host_gib": 29.48
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-8xblackwell",
+      "series": "tuning",
+      "job": "job-044",
+      "node": "node-006",
+      "seconds": [
+       19.65,
+       19.52,
+       19.41
+      ],
+      "median": 19.52,
+      "route": "devices",
+      "gpu_gib": 8.7451171875,
+      "host_gib": 29.55,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-8xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         19.65,
+         19.52,
+         19.41
+        ],
+        "median": 19.52,
+        "route": "devices",
+        "gpu_gib": 8.7451171875,
+        "host_gib": 29.55
+       }
+      ]
+     }
+    }
+   },
+   "band256": {
+    "1xv100s": {
+     "tomocupy-fourierrec-parzen": {
+      "id": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-1xv100s",
+      "series": "tuning",
+      "job": "job-043",
+      "node": "node-005",
+      "seconds": [
+       23.52,
+       23.7,
+       23.57
+      ],
+      "median": 23.57,
+      "route": "chunk 8",
+      "gpu_gib": 15.9765625,
+      "host_gib": 10.71,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-1xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         23.52,
+         23.7,
+         23.57
+        ],
+        "median": 23.57,
+        "route": "chunk 8",
+        "gpu_gib": 15.9765625,
+        "host_gib": 10.71
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino16-1xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         25.56,
+         25.22,
+         25.45
+        ],
+        "median": 25.45,
+        "route": "chunk 16",
+        "gpu_gib": 31.421875,
+        "host_gib": 14.19
+       }
+      ]
+     },
+     "tomocupy-fourierrec": {
+      "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino8-1xv100s",
+      "series": "tuning",
+      "job": "job-043",
+      "node": "node-005",
+      "seconds": [
+       22.94,
+       23.38,
+       23.53
+      ],
+      "median": 23.38,
+      "route": "chunk 8",
+      "gpu_gib": 15.9765625,
+      "host_gib": 10.31,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-1xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         22.95,
+         23.54,
+         24.06
+        ],
+        "median": 23.54,
+        "route": "chunk 8",
+        "gpu_gib": 15.9765625,
+        "host_gib": 10.42
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino16-1xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         24.86,
+         25.38,
+         25.53
+        ],
+        "median": 25.38,
+        "route": "chunk 16",
+        "gpu_gib": 31.421875,
+        "host_gib": 13.52
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino8-1xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         22.94,
+         23.38,
+         23.53
+        ],
+        "median": 23.38,
+        "route": "chunk 8",
+        "gpu_gib": 15.9765625,
+        "host_gib": 10.31
+       }
+      ]
+     },
+     "tomocupy-linerec": {
+      "id": "k11-52544-band256-tomocupy-linerec-pipeline-nsino8-1xv100s",
+      "series": "tuning",
+      "job": "job-043",
+      "node": "node-005",
+      "seconds": [
+       92.6,
+       92.2,
+       91.8
+      ],
+      "median": 92.2,
+      "route": "chunk 8",
+      "gpu_gib": 14.25390625,
+      "host_gib": 13.53,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-linerec-pipeline-1xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         92.32,
+         92.27,
+         92.4
+        ],
+        "median": 92.32,
+        "route": "chunk 8",
+        "gpu_gib": 14.25390625,
+        "host_gib": 13.54
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-linerec-pipeline-nsino16-1xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         94.67,
+         94.98,
+         94.66
+        ],
+        "median": 94.67,
+        "route": "chunk 16",
+        "gpu_gib": 28.134765625,
+        "host_gib": 16.28
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-linerec-pipeline-nsino8-1xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         92.6,
+         92.2,
+         91.8
+        ],
+        "median": 92.2,
+        "route": "chunk 8",
+        "gpu_gib": 14.25390625,
+        "host_gib": 13.53
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-band256-tomojax-fourier-pipeline-1xv100s",
+      "series": "tuning",
+      "job": "job-043",
+      "node": "node-005",
+      "seconds": [
+       13.38,
+       13.11,
+       17.27
+      ],
+      "median": 13.38,
+      "route": "none",
+      "gpu_gib": 6.234375,
+      "host_gib": 11.46,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-pipeline-1xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         13.38,
+         13.11,
+         17.27
+        ],
+        "median": 13.38,
+        "route": "none",
+        "gpu_gib": 6.234375,
+        "host_gib": 11.46
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xv100s",
+      "series": "tuning",
+      "job": "job-043",
+      "node": "node-005",
+      "seconds": [
+       11.97,
+       12.14,
+       11.97
+      ],
+      "median": 11.97,
+      "route": "none",
+      "gpu_gib": 6.234375,
+      "host_gib": 11.45,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         11.97,
+         12.14,
+         11.97
+        ],
+        "median": 11.97,
+        "route": "none",
+        "gpu_gib": 6.234375,
+        "host_gib": 11.45
+       }
+      ]
+     }
+    },
+    "4xv100s": {
+     "tomocupy-fourierrec-parzen": {
+      "id": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-4xv100s",
+      "series": "tuning",
+      "job": "job-043",
+      "node": "node-005",
+      "seconds": [
+       17.4,
+       17.39,
+       18.19
+      ],
+      "median": 17.4,
+      "route": "chunk 8",
+      "gpu_gib": 15.9765625,
+      "host_gib": 24.61,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-4xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         17.4,
+         17.39,
+         18.19
+        ],
+        "median": 17.4,
+        "route": "chunk 8",
+        "gpu_gib": 15.9765625,
+        "host_gib": 24.61
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino16-4xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         21.16,
+         20.81,
+         21.34
+        ],
+        "median": 21.16,
+        "route": "chunk 16",
+        "gpu_gib": 31.421875,
+        "host_gib": 36.81
+       }
+      ]
+     },
+     "tomocupy-fourierrec": {
+      "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-4xv100s",
+      "series": "tuning",
+      "job": "job-043",
+      "node": "node-005",
+      "seconds": [
+       17.62,
+       17.17,
+       17.93
+      ],
+      "median": 17.62,
+      "route": "chunk 8",
+      "gpu_gib": 15.9765625,
+      "host_gib": 24.63,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-4xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         17.62,
+         17.17,
+         17.93
+        ],
+        "median": 17.62,
+        "route": "chunk 8",
+        "gpu_gib": 15.9765625,
+        "host_gib": 24.63
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino16-4xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         20.47,
+         20.85,
+         20.61
+        ],
+        "median": 20.61,
+        "route": "chunk 16",
+        "gpu_gib": 31.421875,
+        "host_gib": 36.8
+       }
+      ]
+     },
+     "tomocupy-linerec": {
+      "id": "k11-52544-band256-tomocupy-linerec-pipeline-4xv100s",
+      "series": "tuning",
+      "job": "job-043",
+      "node": "node-005",
+      "seconds": [
+       33.54,
+       33.84,
+       33.84
+      ],
+      "median": 33.84,
+      "route": "chunk 8",
+      "gpu_gib": 14.25390625,
+      "host_gib": 24.62,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-linerec-pipeline-4xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         33.54,
+         33.84,
+         33.84
+        ],
+        "median": 33.84,
+        "route": "chunk 8",
+        "gpu_gib": 14.25390625,
+        "host_gib": 24.62
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-linerec-pipeline-nsino16-4xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         37.42,
+         37.24,
+         37.31
+        ],
+        "median": 37.31,
+        "route": "chunk 16",
+        "gpu_gib": 28.134765625,
+        "host_gib": 36.8
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-band256-tomojax-fourier-pipeline-4xv100s",
+      "series": "tuning",
+      "job": "job-043",
+      "node": "node-005",
+      "seconds": [
+       12.67,
+       13.07,
+       13.33
+      ],
+      "median": 13.07,
+      "route": "devices",
+      "gpu_gib": 6.23828125,
+      "host_gib": 13.1,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-pipeline-4xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         12.67,
+         13.07,
+         13.33
+        ],
+        "median": 13.07,
+        "route": "devices",
+        "gpu_gib": 6.23828125,
+        "host_gib": 13.1
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-4xv100s",
+      "series": "tuning",
+      "job": "job-043",
+      "node": "node-005",
+      "seconds": [
+       12.81,
+       11.91,
+       13.42
+      ],
+      "median": 12.81,
+      "route": "devices",
+      "gpu_gib": 6.23828125,
+      "host_gib": 13.12,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-4xv100s",
+        "series": "tuning",
+        "job": "job-043",
+        "node": "node-005",
+        "seconds": [
+         12.81,
+         11.91,
+         13.42
+        ],
+        "median": 12.81,
+        "route": "devices",
+        "gpu_gib": 6.23828125,
+        "host_gib": 13.12
+       }
+      ]
+     }
+    },
+    "1xblackwell": {
+     "tomocupy-fourierrec": {
+      "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino8-1xblackwell",
+      "series": "tuning",
+      "job": "job-044",
+      "node": "node-006",
+      "seconds": [
+       16.98,
+       16.61,
+       17.21
+      ],
+      "median": 16.98,
+      "route": "chunk 8",
+      "gpu_gib": 16.2490234375,
+      "host_gib": 13.13,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-1xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         17.0,
+         17.42,
+         17.54
+        ],
+        "median": 17.42,
+        "route": "chunk 8",
+        "gpu_gib": 16.2490234375,
+        "host_gib": 11.66
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino16-1xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         17.46,
+         17.77,
+         17.7
+        ],
+        "median": 17.7,
+        "route": "chunk 16",
+        "gpu_gib": 31.6943359375,
+        "host_gib": 16.24
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino32-1xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         20.53,
+         20.19,
+         20.42
+        ],
+        "median": 20.42,
+        "route": "chunk 32",
+        "gpu_gib": 62.5986328125,
+        "host_gib": 23.15
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino8-1xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         16.98,
+         16.61,
+         17.21
+        ],
+        "median": 16.98,
+        "route": "chunk 8",
+        "gpu_gib": 16.2490234375,
+        "host_gib": 13.13
+       }
+      ]
+     },
+     "tomocupy-linerec": {
+      "id": "k11-52544-band256-tomocupy-linerec-pipeline-nsino8-1xblackwell",
+      "series": "tuning",
+      "job": "job-044",
+      "node": "node-006",
+      "seconds": [
+       29.58,
+       29.86,
+       29.6
+      ],
+      "median": 29.6,
+      "route": "chunk 8",
+      "gpu_gib": 14.5263671875,
+      "host_gib": 13.45,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-linerec-pipeline-1xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         30.01,
+         29.55,
+         29.81
+        ],
+        "median": 29.81,
+        "route": "chunk 8",
+        "gpu_gib": 14.5263671875,
+        "host_gib": 13.73
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-linerec-pipeline-nsino16-1xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         30.56,
+         30.37,
+         30.58
+        ],
+        "median": 30.56,
+        "route": "chunk 16",
+        "gpu_gib": 28.4072265625,
+        "host_gib": 16.46
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-linerec-pipeline-nsino32-1xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         33.25,
+         32.49,
+         33.23
+        ],
+        "median": 33.23,
+        "route": "chunk 32",
+        "gpu_gib": 56.1806640625,
+        "host_gib": 21.92
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-linerec-pipeline-nsino8-1xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         29.58,
+         29.86,
+         29.6
+        ],
+        "median": 29.6,
+        "route": "chunk 8",
+        "gpu_gib": 14.5263671875,
+        "host_gib": 13.45
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-band256-tomojax-fourier-pipeline-1xblackwell",
+      "series": "tuning",
+      "job": "job-044",
+      "node": "node-006",
+      "seconds": [
+       6.5,
+       6.18,
+       6.34
+      ],
+      "median": 6.34,
+      "route": "none",
+      "gpu_gib": 6.7373046875,
+      "host_gib": 11.63,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-pipeline-1xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         6.5,
+         6.18,
+         6.34
+        ],
+        "median": 6.34,
+        "route": "none",
+        "gpu_gib": 6.7373046875,
+        "host_gib": 11.63
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xblackwell",
+      "series": "tuning",
+      "job": "job-044",
+      "node": "node-006",
+      "seconds": [
+       5.91,
+       5.88,
+       6.2
+      ],
+      "median": 5.91,
+      "route": "none",
+      "gpu_gib": 6.6123046875,
+      "host_gib": 11.59,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         5.91,
+         5.88,
+         6.2
+        ],
+        "median": 5.91,
+        "route": "none",
+        "gpu_gib": 6.6123046875,
+        "host_gib": 11.59
+       }
+      ]
+     }
+    },
+    "8xblackwell": {
+     "tomocupy-fourierrec": {
+      "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino16-8xblackwell",
+      "series": "tuning",
+      "job": "job-044",
+      "node": "node-006",
+      "seconds": [
+       19.34,
+       18.76,
+       18.88
+      ],
+      "median": 18.88,
+      "route": "chunk 16",
+      "gpu_gib": 31.6943359375,
+      "host_gib": 64.93,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-8xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         18.97,
+         19.43,
+         18.86
+        ],
+        "median": 18.97,
+        "route": "chunk 8",
+        "gpu_gib": 16.2490234375,
+        "host_gib": 40.55
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino16-8xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         19.34,
+         18.76,
+         18.88
+        ],
+        "median": 18.88,
+        "route": "chunk 16",
+        "gpu_gib": 31.6943359375,
+        "host_gib": 64.93
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino32-8xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         23.37,
+         23.04,
+         23.51
+        ],
+        "median": 23.37,
+        "route": "chunk 32",
+        "gpu_gib": 62.5986328125,
+        "host_gib": 113.48
+       }
+      ]
+     },
+     "tomocupy-linerec": {
+      "id": "k11-52544-band256-tomocupy-linerec-pipeline-8xblackwell",
+      "series": "tuning",
+      "job": "job-044",
+      "node": "node-006",
+      "seconds": [
+       20.15,
+       17.95,
+       17.72
+      ],
+      "median": 17.95,
+      "route": "chunk 8",
+      "gpu_gib": 14.5263671875,
+      "host_gib": 40.54,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-linerec-pipeline-8xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         20.15,
+         17.95,
+         17.72
+        ],
+        "median": 17.95,
+        "route": "chunk 8",
+        "gpu_gib": 14.5263671875,
+        "host_gib": 40.54
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-linerec-pipeline-nsino16-8xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         19.97,
+         19.92,
+         19.91
+        ],
+        "median": 19.92,
+        "route": "chunk 16",
+        "gpu_gib": 28.4072265625,
+        "host_gib": 64.92
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-linerec-pipeline-nsino32-8xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         24.57,
+         24.62,
+         24.44
+        ],
+        "median": 24.57,
+        "route": "chunk 32",
+        "gpu_gib": 56.1806640625,
+        "host_gib": 113.46
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-band256-tomojax-fourier-pipeline-8xblackwell",
+      "series": "tuning",
+      "job": "job-044",
+      "node": "node-006",
+      "seconds": [
+       7.97,
+       7.99,
+       8.06
+      ],
+      "median": 7.99,
+      "route": "devices",
+      "gpu_gib": 6.7431640625,
+      "host_gib": 15.38,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-pipeline-8xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         7.97,
+         7.99,
+         8.06
+        ],
+        "median": 7.99,
+        "route": "devices",
+        "gpu_gib": 6.7431640625,
+        "host_gib": 15.38
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-8xblackwell",
+      "series": "tuning",
+      "job": "job-044",
+      "node": "node-006",
+      "seconds": [
+       7.99,
+       7.96,
+       8.36
+      ],
+      "median": 7.99,
+      "route": "devices",
+      "gpu_gib": 6.7451171875,
+      "host_gib": 15.41,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-8xblackwell",
+        "series": "tuning",
+        "job": "job-044",
+        "node": "node-006",
+        "seconds": [
+         7.99,
+         7.96,
+         8.36
+        ],
+        "median": 7.99,
+        "route": "devices",
+        "gpu_gib": 6.7451171875,
+        "host_gib": 15.41
+       }
+      ]
+     }
+    }
+   }
+  },
+  "filters": {
+   "full": {
+    "1xv100s": {
+     "tomocupy-fourierrec-parzen": {
+      "id": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino16-1xv100s",
+      "series": "filters",
+      "job": "job-033",
+      "node": "node-005",
+      "seconds": [
+       105.5,
+       106.26,
+       104.29
+      ],
+      "median": 105.5,
+      "route": "chunk 16",
+      "gpu_gib": 31.421875,
+      "host_gib": 14.09,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-1xv100s",
+        "series": "filters",
+        "job": "job-033",
+        "node": "node-005",
+        "seconds": [
+         104.31,
+         105.77,
+         106.54
+        ],
+        "median": 105.77,
+        "route": "chunk 8",
+        "gpu_gib": 15.9765625,
+        "host_gib": 9.02
+       },
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino16-1xv100s",
+        "series": "filters",
+        "job": "job-033",
+        "node": "node-005",
+        "seconds": [
+         105.5,
+         106.26,
+         104.29
+        ],
+        "median": 105.5,
+        "route": "chunk 16",
+        "gpu_gib": 31.421875,
+        "host_gib": 14.09
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-full-tomojax-fourier-pipeline-1xv100s",
+      "series": "filters",
+      "job": "job-033",
+      "node": "node-005",
+      "seconds": [
+       56.12,
+       53.23,
+       49.56
+      ],
+      "median": 53.23,
+      "route": "none",
+      "gpu_gib": 6.734375,
+      "host_gib": 25.23,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-pipeline-1xv100s",
+        "series": "filters",
+        "job": "job-033",
+        "node": "node-005",
+        "seconds": [
+         56.12,
+         53.23,
+         49.56
+        ],
+        "median": 53.23,
+        "route": "none",
+        "gpu_gib": 6.734375,
+        "host_gib": 25.23
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-1xv100s",
+      "series": "filters",
+      "job": "job-033",
+      "node": "node-005",
+      "seconds": [
+       56.03,
+       51.7,
+       52.7
+      ],
+      "median": 52.7,
+      "route": "none",
+      "gpu_gib": 8.734375,
+      "host_gib": 25.29,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-1xv100s",
+        "series": "filters",
+        "job": "job-033",
+        "node": "node-005",
+        "seconds": [
+         56.03,
+         51.7,
+         52.7
+        ],
+        "median": 52.7,
+        "route": "none",
+        "gpu_gib": 8.734375,
+        "host_gib": 25.29
+       }
+      ]
+     },
+     "tomojax-fourier-shepp-logan": {
+      "id": "k11-52544-full-tomojax-fourier-shepp-logan-pipeline-1xv100s",
+      "series": "filters",
+      "job": "job-033",
+      "node": "node-005",
+      "seconds": [
+       55.91,
+       52.38,
+       57.4
+      ],
+      "median": 55.91,
+      "route": "none",
+      "gpu_gib": 8.734375,
+      "host_gib": 25.31,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-shepp-logan-pipeline-1xv100s",
+        "series": "filters",
+        "job": "job-033",
+        "node": "node-005",
+        "seconds": [
+         55.91,
+         52.38,
+         57.4
+        ],
+        "median": 55.91,
+        "route": "none",
+        "gpu_gib": 8.734375,
+        "host_gib": 25.31
+       }
+      ]
+     }
+    },
+    "4xv100s": {
+     "tomocupy-fourierrec-parzen": {
+      "id": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino16-4xv100s",
+      "series": "filters",
+      "job": "job-033",
+      "node": "node-005",
+      "seconds": [
+       50.45,
+       53.41,
+       50.85
+      ],
+      "median": 50.85,
+      "route": "chunk 16",
+      "gpu_gib": 31.421875,
+      "host_gib": 48.43,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-4xv100s",
+        "series": "filters",
+        "job": "job-033",
+        "node": "node-005",
+        "seconds": [
+         60.29,
+         58.95,
+         58.53
+        ],
+        "median": 58.95,
+        "route": "chunk 8",
+        "gpu_gib": 15.9765625,
+        "host_gib": 29.74
+       },
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino16-4xv100s",
+        "series": "filters",
+        "job": "job-033",
+        "node": "node-005",
+        "seconds": [
+         50.45,
+         53.41,
+         50.85
+        ],
+        "median": 50.85,
+        "route": "chunk 16",
+        "gpu_gib": 31.421875,
+        "host_gib": 48.43
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-full-tomojax-fourier-pipeline-4xv100s",
+      "series": "filters",
+      "job": "job-033",
+      "node": "node-005",
+      "seconds": [
+       52.77,
+       45.33,
+       47.06
+      ],
+      "median": 47.06,
+      "route": "devices",
+      "gpu_gib": 8.73828125,
+      "host_gib": 27.75,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-pipeline-4xv100s",
+        "series": "filters",
+        "job": "job-033",
+        "node": "node-005",
+        "seconds": [
+         52.77,
+         45.33,
+         47.06
+        ],
+        "median": 47.06,
+        "route": "devices",
+        "gpu_gib": 8.73828125,
+        "host_gib": 27.75
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-4xv100s",
+      "series": "filters",
+      "job": "job-033",
+      "node": "node-005",
+      "seconds": [
+       50.35,
+       47.51,
+       45.66
+      ],
+      "median": 47.51,
+      "route": "devices",
+      "gpu_gib": 6.73828125,
+      "host_gib": 27.75,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-4xv100s",
+        "series": "filters",
+        "job": "job-033",
+        "node": "node-005",
+        "seconds": [
+         50.35,
+         47.51,
+         45.66
+        ],
+        "median": 47.51,
+        "route": "devices",
+        "gpu_gib": 6.73828125,
+        "host_gib": 27.75
+       }
+      ]
+     },
+     "tomojax-fourier-shepp-logan": {
+      "id": "k11-52544-full-tomojax-fourier-shepp-logan-pipeline-4xv100s",
+      "series": "filters",
+      "job": "job-033",
+      "node": "node-005",
+      "seconds": [
+       48.33,
+       46.66,
+       46.48
+      ],
+      "median": 46.66,
+      "route": "devices",
+      "gpu_gib": 8.23828125,
+      "host_gib": 27.59,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-shepp-logan-pipeline-4xv100s",
+        "series": "filters",
+        "job": "job-033",
+        "node": "node-005",
+        "seconds": [
+         48.33,
+         46.66,
+         46.48
+        ],
+        "median": 46.66,
+        "route": "devices",
+        "gpu_gib": 8.23828125,
+        "host_gib": 27.59
+       }
+      ]
+     }
+    },
+    "1xblackwell": {
+     "tomocupy-fourierrec-parzen": {
+      "id": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-1xblackwell",
+      "series": "filters",
+      "job": "job-032",
+      "node": "node-004",
+      "seconds": [
+       67.1,
+       66.87,
+       66.95
+      ],
+      "median": 66.95,
+      "route": "chunk 8",
+      "gpu_gib": 16.2490234375,
+      "host_gib": 15.95,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-1xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         67.1,
+         66.87,
+         66.95
+        ],
+        "median": 66.95,
+        "route": "chunk 8",
+        "gpu_gib": 16.2490234375,
+        "host_gib": 15.95
+       },
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino16-1xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         68.16,
+         68.1,
+         67.93
+        ],
+        "median": 68.1,
+        "route": "chunk 16",
+        "gpu_gib": 31.6943359375,
+        "host_gib": 30.97
+       },
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino32-1xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         68.43,
+         68.96,
+         68.7
+        ],
+        "median": 68.7,
+        "route": "chunk 32",
+        "gpu_gib": 62.5986328125,
+        "host_gib": 44.67
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-full-tomojax-fourier-pipeline-1xblackwell",
+      "series": "filters",
+      "job": "job-032",
+      "node": "node-004",
+      "seconds": [
+       18.88,
+       17.59,
+       17.47
+      ],
+      "median": 17.59,
+      "route": "none",
+      "gpu_gib": 8.4892578125,
+      "host_gib": 25.41,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-pipeline-1xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         18.88,
+         17.59,
+         17.47
+        ],
+        "median": 17.59,
+        "route": "none",
+        "gpu_gib": 8.4892578125,
+        "host_gib": 25.41
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-1xblackwell",
+      "series": "filters",
+      "job": "job-032",
+      "node": "node-004",
+      "seconds": [
+       18.27,
+       18.12,
+       18.42
+      ],
+      "median": 18.27,
+      "route": "none",
+      "gpu_gib": 8.5517578125,
+      "host_gib": 25.4,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-1xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         18.27,
+         18.12,
+         18.42
+        ],
+        "median": 18.27,
+        "route": "none",
+        "gpu_gib": 8.5517578125,
+        "host_gib": 25.4
+       }
+      ]
+     },
+     "tomojax-fourier-shepp-logan": {
+      "id": "k11-52544-full-tomojax-fourier-shepp-logan-pipeline-1xblackwell",
+      "series": "filters",
+      "job": "job-032",
+      "node": "node-004",
+      "seconds": [
+       17.99,
+       18.12,
+       18.3
+      ],
+      "median": 18.12,
+      "route": "none",
+      "gpu_gib": 8.5517578125,
+      "host_gib": 25.41,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-shepp-logan-pipeline-1xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         17.99,
+         18.12,
+         18.3
+        ],
+        "median": 18.12,
+        "route": "none",
+        "gpu_gib": 8.5517578125,
+        "host_gib": 25.41
+       }
+      ]
+     }
+    },
+    "8xblackwell": {
+     "tomocupy-fourierrec-parzen": {
+      "id": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino16-8xblackwell",
+      "series": "filters",
+      "job": "job-032",
+      "node": "node-004",
+      "seconds": [
+       37.99,
+       38.94,
+       39.48
+      ],
+      "median": 38.94,
+      "route": "chunk 16",
+      "gpu_gib": 31.6943359375,
+      "host_gib": 90.17,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-8xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         45.5,
+         45.88,
+         45.34
+        ],
+        "median": 45.5,
+        "route": "chunk 8",
+        "gpu_gib": 16.2490234375,
+        "host_gib": 48.64
+       },
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino16-8xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         37.99,
+         38.94,
+         39.48
+        ],
+        "median": 38.94,
+        "route": "chunk 16",
+        "gpu_gib": 31.6943359375,
+        "host_gib": 90.17
+       },
+       {
+        "id": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino32-8xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         38.89,
+         40.15,
+         39.67
+        ],
+        "median": 39.67,
+        "route": "chunk 32",
+        "gpu_gib": 62.5986328125,
+        "host_gib": 165.91
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-full-tomojax-fourier-pipeline-8xblackwell",
+      "series": "filters",
+      "job": "job-032",
+      "node": "node-004",
+      "seconds": [
+       19.24,
+       19.63,
+       19.28
+      ],
+      "median": 19.28,
+      "route": "devices",
+      "gpu_gib": 8.7451171875,
+      "host_gib": 29.51,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-pipeline-8xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         19.24,
+         19.63,
+         19.28
+        ],
+        "median": 19.28,
+        "route": "devices",
+        "gpu_gib": 8.7451171875,
+        "host_gib": 29.51
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-8xblackwell",
+      "series": "filters",
+      "job": "job-032",
+      "node": "node-004",
+      "seconds": [
+       19.39,
+       19.55,
+       19.5
+      ],
+      "median": 19.5,
+      "route": "devices",
+      "gpu_gib": 8.5576171875,
+      "host_gib": 29.56,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-ramp-pipeline-8xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         19.39,
+         19.55,
+         19.5
+        ],
+        "median": 19.5,
+        "route": "devices",
+        "gpu_gib": 8.5576171875,
+        "host_gib": 29.56
+       }
+      ]
+     },
+     "tomojax-fourier-shepp-logan": {
+      "id": "k11-52544-full-tomojax-fourier-shepp-logan-pipeline-8xblackwell",
+      "series": "filters",
+      "job": "job-032",
+      "node": "node-004",
+      "seconds": [
+       19.44,
+       19.0,
+       19.47
+      ],
+      "median": 19.44,
+      "route": "devices",
+      "gpu_gib": 6.5576171875,
+      "host_gib": 29.5,
+      "modes": [
+       {
+        "id": "k11-52544-full-tomojax-fourier-shepp-logan-pipeline-8xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         19.44,
+         19.0,
+         19.47
+        ],
+        "median": 19.44,
+        "route": "devices",
+        "gpu_gib": 6.5576171875,
+        "host_gib": 29.5
+       }
+      ]
+     }
+    }
+   },
+   "band256": {
+    "1xv100s": {
+     "tomocupy-fourierrec-parzen": {
+      "id": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-1xv100s",
+      "series": "filters",
+      "job": "job-033",
+      "node": "node-005",
+      "seconds": [
+       24.12,
+       24.15,
+       25.21
+      ],
+      "median": 24.15,
+      "route": "chunk 8",
+      "gpu_gib": 15.9765625,
+      "host_gib": 10.04,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-1xv100s",
+        "series": "filters",
+        "job": "job-033",
+        "node": "node-005",
+        "seconds": [
+         24.12,
+         24.15,
+         25.21
+        ],
+        "median": 24.15,
+        "route": "chunk 8",
+        "gpu_gib": 15.9765625,
+        "host_gib": 10.04
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino16-1xv100s",
+        "series": "filters",
+        "job": "job-033",
+        "node": "node-005",
+        "seconds": [
+         25.4,
+         26.75,
+         26.42
+        ],
+        "median": 26.42,
+        "route": "chunk 16",
+        "gpu_gib": 31.421875,
+        "host_gib": 14.15
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-band256-tomojax-fourier-pipeline-1xv100s",
+      "series": "filters",
+      "job": "job-033",
+      "node": "node-005",
+      "seconds": [
+       12.98,
+       12.81,
+       13.02
+      ],
+      "median": 12.98,
+      "route": "none",
+      "gpu_gib": 6.234375,
+      "host_gib": 11.45,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-pipeline-1xv100s",
+        "series": "filters",
+        "job": "job-033",
+        "node": "node-005",
+        "seconds": [
+         12.98,
+         12.81,
+         13.02
+        ],
+        "median": 12.98,
+        "route": "none",
+        "gpu_gib": 6.234375,
+        "host_gib": 11.45
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xv100s",
+      "series": "filters",
+      "job": "job-033",
+      "node": "node-005",
+      "seconds": [
+       12.63,
+       12.47,
+       12.7
+      ],
+      "median": 12.63,
+      "route": "none",
+      "gpu_gib": 6.234375,
+      "host_gib": 11.46,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xv100s",
+        "series": "filters",
+        "job": "job-033",
+        "node": "node-005",
+        "seconds": [
+         12.63,
+         12.47,
+         12.7
+        ],
+        "median": 12.63,
+        "route": "none",
+        "gpu_gib": 6.234375,
+        "host_gib": 11.46
+       }
+      ]
+     },
+     "tomojax-fourier-shepp-logan": {
+      "id": "k11-52544-band256-tomojax-fourier-shepp-logan-pipeline-1xv100s",
+      "series": "filters",
+      "job": "job-033",
+      "node": "node-005",
+      "seconds": [
+       11.93,
+       12.73,
+       12.48
+      ],
+      "median": 12.48,
+      "route": "none",
+      "gpu_gib": 6.234375,
+      "host_gib": 11.46,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-shepp-logan-pipeline-1xv100s",
+        "series": "filters",
+        "job": "job-033",
+        "node": "node-005",
+        "seconds": [
+         11.93,
+         12.73,
+         12.48
+        ],
+        "median": 12.48,
+        "route": "none",
+        "gpu_gib": 6.234375,
+        "host_gib": 11.46
+       }
+      ]
+     }
+    },
+    "4xv100s": {
+     "tomocupy-fourierrec-parzen": {
+      "id": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-4xv100s",
+      "series": "filters",
+      "job": "job-033",
+      "node": "node-005",
+      "seconds": [
+       17.63,
+       19.32,
+       18.73
+      ],
+      "median": 18.73,
+      "route": "chunk 8",
+      "gpu_gib": 15.9765625,
+      "host_gib": 24.62,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-4xv100s",
+        "series": "filters",
+        "job": "job-033",
+        "node": "node-005",
+        "seconds": [
+         17.63,
+         19.32,
+         18.73
+        ],
+        "median": 18.73,
+        "route": "chunk 8",
+        "gpu_gib": 15.9765625,
+        "host_gib": 24.62
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino16-4xv100s",
+        "series": "filters",
+        "job": "job-033",
+        "node": "node-005",
+        "seconds": [
+         21.29,
+         21.01,
+         21.64
+        ],
+        "median": 21.29,
+        "route": "chunk 16",
+        "gpu_gib": 31.421875,
+        "host_gib": 36.8
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-band256-tomojax-fourier-pipeline-4xv100s",
+      "series": "filters",
+      "job": "job-033",
+      "node": "node-005",
+      "seconds": [
+       12.89,
+       12.6,
+       12.16
+      ],
+      "median": 12.6,
+      "route": "devices",
+      "gpu_gib": 6.23828125,
+      "host_gib": 13.11,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-pipeline-4xv100s",
+        "series": "filters",
+        "job": "job-033",
+        "node": "node-005",
+        "seconds": [
+         12.89,
+         12.6,
+         12.16
+        ],
+        "median": 12.6,
+        "route": "devices",
+        "gpu_gib": 6.23828125,
+        "host_gib": 13.11
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-4xv100s",
+      "series": "filters",
+      "job": "job-033",
+      "node": "node-005",
+      "seconds": [
+       13.52,
+       12.49,
+       12.53
+      ],
+      "median": 12.53,
+      "route": "devices",
+      "gpu_gib": 6.23828125,
+      "host_gib": 13.12,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-4xv100s",
+        "series": "filters",
+        "job": "job-033",
+        "node": "node-005",
+        "seconds": [
+         13.52,
+         12.49,
+         12.53
+        ],
+        "median": 12.53,
+        "route": "devices",
+        "gpu_gib": 6.23828125,
+        "host_gib": 13.12
+       }
+      ]
+     },
+     "tomojax-fourier-shepp-logan": {
+      "id": "k11-52544-band256-tomojax-fourier-shepp-logan-pipeline-4xv100s",
+      "series": "filters",
+      "job": "job-033",
+      "node": "node-005",
+      "seconds": [
+       12.33,
+       12.97,
+       12.01
+      ],
+      "median": 12.33,
+      "route": "devices",
+      "gpu_gib": 6.23828125,
+      "host_gib": 13.1,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-shepp-logan-pipeline-4xv100s",
+        "series": "filters",
+        "job": "job-033",
+        "node": "node-005",
+        "seconds": [
+         12.33,
+         12.97,
+         12.01
+        ],
+        "median": 12.33,
+        "route": "devices",
+        "gpu_gib": 6.23828125,
+        "host_gib": 13.1
+       }
+      ]
+     }
+    },
+    "1xblackwell": {
+     "tomocupy-fourierrec-parzen": {
+      "id": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-1xblackwell",
+      "series": "filters",
+      "job": "job-032",
+      "node": "node-004",
+      "seconds": [
+       17.75,
+       17.41,
+       17.89
+      ],
+      "median": 17.75,
+      "route": "chunk 8",
+      "gpu_gib": 16.2490234375,
+      "host_gib": 13.76,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-1xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         17.75,
+         17.41,
+         17.89
+        ],
+        "median": 17.75,
+        "route": "chunk 8",
+        "gpu_gib": 16.2490234375,
+        "host_gib": 13.76
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino16-1xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         18.84,
+         18.31,
+         18.08
+        ],
+        "median": 18.31,
+        "route": "chunk 16",
+        "gpu_gib": 31.6943359375,
+        "host_gib": 16.25
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino32-1xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         20.81,
+         20.91,
+         20.75
+        ],
+        "median": 20.81,
+        "route": "chunk 32",
+        "gpu_gib": 62.5986328125,
+        "host_gib": 23.14
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-band256-tomojax-fourier-pipeline-1xblackwell",
+      "series": "filters",
+      "job": "job-032",
+      "node": "node-004",
+      "seconds": [
+       6.31,
+       5.95,
+       6.24
+      ],
+      "median": 6.24,
+      "route": "none",
+      "gpu_gib": 6.6123046875,
+      "host_gib": 11.55,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-pipeline-1xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         6.31,
+         5.95,
+         6.24
+        ],
+        "median": 6.24,
+        "route": "none",
+        "gpu_gib": 6.6123046875,
+        "host_gib": 11.55
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xblackwell",
+      "series": "filters",
+      "job": "job-032",
+      "node": "node-004",
+      "seconds": [
+       5.96,
+       6.09,
+       6.03
+      ],
+      "median": 6.03,
+      "route": "none",
+      "gpu_gib": 6.7373046875,
+      "host_gib": 11.57,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         5.96,
+         6.09,
+         6.03
+        ],
+        "median": 6.03,
+        "route": "none",
+        "gpu_gib": 6.7373046875,
+        "host_gib": 11.57
+       }
+      ]
+     },
+     "tomojax-fourier-shepp-logan": {
+      "id": "k11-52544-band256-tomojax-fourier-shepp-logan-pipeline-1xblackwell",
+      "series": "filters",
+      "job": "job-032",
+      "node": "node-004",
+      "seconds": [
+       5.94,
+       5.98,
+       5.81
+      ],
+      "median": 5.94,
+      "route": "none",
+      "gpu_gib": 6.4892578125,
+      "host_gib": 11.59,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-shepp-logan-pipeline-1xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         5.94,
+         5.98,
+         5.81
+        ],
+        "median": 5.94,
+        "route": "none",
+        "gpu_gib": 6.4892578125,
+        "host_gib": 11.59
+       }
+      ]
+     }
+    },
+    "8xblackwell": {
+     "tomocupy-fourierrec-parzen": {
+      "id": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-8xblackwell",
+      "series": "filters",
+      "job": "job-032",
+      "node": "node-004",
+      "seconds": [
+       19.34,
+       19.26,
+       19.29
+      ],
+      "median": 19.29,
+      "route": "chunk 8",
+      "gpu_gib": 16.2490234375,
+      "host_gib": 40.57,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-8xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         19.34,
+         19.26,
+         19.29
+        ],
+        "median": 19.29,
+        "route": "chunk 8",
+        "gpu_gib": 16.2490234375,
+        "host_gib": 40.57
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino16-8xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         19.15,
+         19.83,
+         20.13
+        ],
+        "median": 19.83,
+        "route": "chunk 16",
+        "gpu_gib": 31.6943359375,
+        "host_gib": 64.89
+       },
+       {
+        "id": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino32-8xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         24.01,
+         23.88,
+         24.04
+        ],
+        "median": 24.01,
+        "route": "chunk 32",
+        "gpu_gib": 62.5986328125,
+        "host_gib": 113.47
+       }
+      ]
+     },
+     "tomojax-fourier": {
+      "id": "k11-52544-band256-tomojax-fourier-pipeline-8xblackwell",
+      "series": "filters",
+      "job": "job-032",
+      "node": "node-004",
+      "seconds": [
+       8.06,
+       8.5,
+       8.32
+      ],
+      "median": 8.32,
+      "route": "devices",
+      "gpu_gib": 6.7431640625,
+      "host_gib": 15.37,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-pipeline-8xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         8.06,
+         8.5,
+         8.32
+        ],
+        "median": 8.32,
+        "route": "devices",
+        "gpu_gib": 6.7431640625,
+        "host_gib": 15.37
+       }
+      ]
+     },
+     "tomojax-fourier-ramp": {
+      "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-8xblackwell",
+      "series": "filters",
+      "job": "job-032",
+      "node": "node-004",
+      "seconds": [
+       8.14,
+       8.46,
+       8.06
+      ],
+      "median": 8.14,
+      "route": "devices",
+      "gpu_gib": 6.7451171875,
+      "host_gib": 15.39,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-ramp-pipeline-8xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         8.14,
+         8.46,
+         8.06
+        ],
+        "median": 8.14,
+        "route": "devices",
+        "gpu_gib": 6.7451171875,
+        "host_gib": 15.39
+       }
+      ]
+     },
+     "tomojax-fourier-shepp-logan": {
+      "id": "k11-52544-band256-tomojax-fourier-shepp-logan-pipeline-8xblackwell",
+      "series": "filters",
+      "job": "job-032",
+      "node": "node-004",
+      "seconds": [
+       7.85,
+       8.03,
+       7.89
+      ],
+      "median": 7.89,
+      "route": "devices",
+      "gpu_gib": 6.7431640625,
+      "host_gib": 15.37,
+      "modes": [
+       {
+        "id": "k11-52544-band256-tomojax-fourier-shepp-logan-pipeline-8xblackwell",
+        "series": "filters",
+        "job": "job-032",
+        "node": "node-004",
+        "seconds": [
+         7.85,
+         8.03,
+         7.89
+        ],
+        "median": 7.89,
+        "route": "devices",
+        "gpu_gib": 6.7431640625,
+        "host_gib": 15.37
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ "comparisons": [
+  {
+   "region": "full",
+   "setup": "1xv100s",
+   "job": "job-043",
+   "quality_device": "v100s",
+   "series": "tuning",
+   "other": "tomocupy-fourierrec-parzen",
+   "other_s": 101.57,
+   "tomojax": "tomojax-fourier",
+   "tomojax_s": 50.94,
+   "ratio": 1.9939144091087553,
+   "matched_ratios_by_repeat": [],
+   "matched": null,
+   "matched_s": null,
+   "matched_ratio": null,
+   "fastest_comparable": {
+    "other": "tomocupy-fourierrec",
+    "other_s": 103.87,
+    "tomojax": "tomojax-fourier",
+    "tomojax_s": 50.94,
+    "job": "job-043",
+    "ratio": 2.0390655673341187,
+    "ratios_by_repeat": [
+     2.0390655673341187,
+     2.121916984158813,
+     1.9369740041144565
+    ]
+   }
+  },
+  {
+   "region": "full",
+   "setup": "4xv100s",
+   "job": "job-043",
+   "quality_device": "v100s",
+   "series": "tuning",
+   "other": "tomocupy-fourierrec-parzen",
+   "other_s": 50.46,
+   "tomojax": "tomojax-fourier",
+   "tomojax_s": 45.95,
+   "ratio": 1.0981501632208923,
+   "matched_ratios_by_repeat": [],
+   "matched": null,
+   "matched_s": null,
+   "matched_ratio": null,
+   "fastest_comparable": {
+    "other": "tomocupy-fourierrec",
+    "other_s": 50.71,
+    "tomojax": "tomojax-fourier",
+    "tomojax_s": 45.95,
+    "job": "job-043",
+    "ratio": 1.1035908596300326,
+    "ratios_by_repeat": [
+     1.0983425414364643,
+     1.1035908596300326,
+     1.0310656704679513
+    ]
+   }
+  },
+  {
+   "region": "full",
+   "setup": "1xblackwell",
+   "job": "job-044",
+   "quality_device": "blackwell",
+   "series": "tuning",
+   "other": "tomocupy-fourierrec",
+   "other_s": 64.94,
+   "tomojax": "tomojax-fourier",
+   "tomojax_s": 17.96,
+   "ratio": 3.6158129175946545,
+   "matched_ratios_by_repeat": [
+    3.56198798470781,
+    3.6158129175946545,
+    3.6216367713004485
+   ],
+   "matched": "tomojax-fourier",
+   "matched_s": 17.96,
+   "matched_ratio": 3.6158129175946545
+  },
+  {
+   "region": "full",
+   "setup": "8xblackwell",
+   "job": "job-032",
+   "quality_device": "blackwell",
+   "series": "filters",
+   "other": "tomocupy-fourierrec-parzen",
+   "other_s": 38.94,
+   "tomojax": "tomojax-fourier",
+   "tomojax_s": 19.28,
+   "ratio": 2.0197095435684647,
+   "matched_ratios_by_repeat": [],
+   "matched": null,
+   "matched_s": null,
+   "matched_ratio": null,
+   "fastest_comparable": {
+    "other": "tomocupy-fourierrec",
+    "other_s": 39.34,
+    "tomojax": "tomojax-fourier",
+    "tomojax_s": 19.29,
+    "job": "job-044",
+    "ratio": 2.039398652151374,
+    "ratios_by_repeat": [
+     2.039398652151374,
+     2.031622602384655,
+     2.03464322647363
+    ]
+   }
+  },
+  {
+   "region": "band256",
+   "setup": "1xv100s",
+   "job": "job-043",
+   "quality_device": "v100s",
+   "series": "tuning",
+   "other": "tomocupy-fourierrec",
+   "other_s": 23.38,
+   "tomojax": "tomojax-fourier-ramp",
+   "tomojax_s": 11.97,
+   "ratio": 1.9532163742690056,
+   "matched_ratios_by_repeat": [
+    1.7144992526158445,
+    1.7833714721586575,
+    1.3624782860451652
+   ],
+   "matched": "tomojax-fourier",
+   "matched_s": 13.38,
+   "matched_ratio": 1.7473841554559042
+  },
+  {
+   "region": "band256",
+   "setup": "4xv100s",
+   "job": "job-043",
+   "quality_device": "v100s",
+   "series": "tuning",
+   "other": "tomocupy-fourierrec-parzen",
+   "other_s": 17.4,
+   "tomojax": "tomojax-fourier-ramp",
+   "tomojax_s": 12.81,
+   "ratio": 1.3583138173302105,
+   "matched_ratios_by_repeat": [],
+   "matched": null,
+   "matched_s": null,
+   "matched_ratio": null,
+   "fastest_comparable": {
+    "other": "tomocupy-fourierrec",
+    "other_s": 17.62,
+    "tomojax": "tomojax-fourier",
+    "tomojax_s": 13.07,
+    "job": "job-043",
+    "ratio": 1.3481254781943381,
+    "ratios_by_repeat": [
+     1.3906866614048936,
+     1.3136954858454477,
+     1.345086271567892
+    ]
+   }
+  },
+  {
+   "region": "band256",
+   "setup": "1xblackwell",
+   "job": "job-044",
+   "quality_device": "blackwell",
+   "series": "tuning",
+   "other": "tomocupy-fourierrec",
+   "other_s": 16.98,
+   "tomojax": "tomojax-fourier-ramp",
+   "tomojax_s": 5.91,
+   "ratio": 2.8730964467005076,
+   "matched_ratios_by_repeat": [
+    2.6123076923076924,
+    2.6877022653721685,
+    2.7145110410094637
+   ],
+   "matched": "tomojax-fourier",
+   "matched_s": 6.34,
+   "matched_ratio": 2.6782334384858046
+  },
+  {
+   "region": "band256",
+   "setup": "8xblackwell",
+   "job": "job-036",
+   "quality_device": "blackwell",
+   "series": "harness",
+   "other": "leap-fbp",
+   "other_s": 9.0,
+   "tomojax": "tomojax-fourier-ramp",
+   "tomojax_s": 7.77,
+   "ratio": 1.1583011583011584,
+   "matched_ratios_by_repeat": [],
+   "matched": null,
+   "matched_s": null,
+   "matched_ratio": null,
+   "fastest_comparable": {
+    "other": "tigre-fbp",
+    "other_s": 9.21,
+    "tomojax": "tomojax-fourier-ramp",
+    "tomojax_s": 7.77,
+    "job": "job-036",
+    "ratio": 1.1853281853281854,
+    "ratios_by_repeat": [
+     1.2767052767052767,
+     0.9759797724399494,
+     1.1883870967741936
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+tomojax cone128 check
+astra cone128 check
+tigre cone128 check
+leap cone128 check
+cil cone128 check
+tomojax cone128 sirt --budgets 2,20 --repeats 1 --tag smoke
+tomojax cone128 sirt --budgets 2,20 --repeats 1 --relax 1.0 --tag smoke
+astra cone128 sirt --budgets 2,20 --repeats 1 --tag smoke
+astra cone128 sirt --budgets 2,20 --repeats 1 --relax 1.75 --tag smoke
+tigre cone128 sirt --budgets 2,20 --repeats 1 --tag smoke
+tigre cone128 sirt --budgets 2,20 --repeats 1 --relax 1.75 --tag smoke
+leap cone128 sirt --budgets 2,20 --repeats 1 --tag smoke
+cil cone128 sirt --budgets 2,20 --repeats 1 --tag smoke
+cil cone128 sirt --budgets 2,20 --repeats 1 --relax 1.75 --tag smoke
+tomojax cone128 cgls --budgets 2,20 --repeats 1 --tag smoke
+leap cone128 cgls --budgets 2,20 --repeats 1 --tag smoke
+tomojax cone128 default --repeats 0 --methods cgls,sirt

@@ -1,0 +1,392 @@
+{
+ "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino16-1xv100s": {
+  "reference": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-1xv100s",
+  "relative_l2": 9.083375333490004e-06,
+  "max_abs": 2.5902409106492996e-08,
+  "job": "job-043"
+ },
+ "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-nsino16-4xv100s": {
+  "reference": "k11-52544-band256-tomocupy-fourierrec-parzen-pipeline-4xv100s",
+  "relative_l2": 9.08520187954325e-06,
+  "max_abs": 2.5902409106492996e-08,
+  "job": "job-043"
+ },
+ "k11-52544-band256-tomocupy-fourierrec-pipeline-1xblackwell": {
+  "reference": "k11-52544-band256-tomocupy-fourierrec-pipeline-1xblackwell",
+  "relative_l2": 1.9558185957119598e-07,
+  "max_abs": 6.111804395914078e-10,
+  "job": "job-044"
+ },
+ "k11-52544-band256-tomocupy-fourierrec-pipeline-1xv100s": {
+  "reference": "k11-52544-band256-tomocupy-fourierrec-pipeline-1xv100s",
+  "relative_l2": 1.6142286065069518e-07,
+  "max_abs": 4.802132025361061e-10,
+  "job": "job-043"
+ },
+ "k11-52544-band256-tomocupy-fourierrec-pipeline-4xv100s": {
+  "reference": "k11-52544-band256-tomocupy-fourierrec-pipeline-4xv100s",
+  "relative_l2": 1.5403228665218598e-07,
+  "max_abs": 4.656612873077393e-10,
+  "job": "job-043"
+ },
+ "k11-52544-band256-tomocupy-fourierrec-pipeline-8xblackwell": {
+  "reference": "k11-52544-band256-tomocupy-fourierrec-pipeline-8xblackwell",
+  "relative_l2": 1.9140431776837852e-07,
+  "max_abs": 5.093170329928398e-10,
+  "job": "job-044"
+ },
+ "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino16-1xblackwell": {
+  "reference": "k11-52544-band256-tomocupy-fourierrec-pipeline-1xblackwell",
+  "relative_l2": 0.008970409891840055,
+  "max_abs": 3.1174393370747566e-05,
+  "job": "job-044"
+ },
+ "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino16-1xv100s": {
+  "reference": "k11-52544-band256-tomocupy-fourierrec-pipeline-1xv100s",
+  "relative_l2": 0.008970411620199837,
+  "max_abs": 3.117416054010391e-05,
+  "job": "job-043"
+ },
+ "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino16-4xv100s": {
+  "reference": "k11-52544-band256-tomocupy-fourierrec-pipeline-4xv100s",
+  "relative_l2": 0.008970411738808318,
+  "max_abs": 3.1174393370747566e-05,
+  "job": "job-043"
+ },
+ "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino16-8xblackwell": {
+  "reference": "k11-52544-band256-tomocupy-fourierrec-pipeline-8xblackwell",
+  "relative_l2": 0.00897041016154928,
+  "max_abs": 3.1174393370747566e-05,
+  "job": "job-044"
+ },
+ "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino32-1xblackwell": {
+  "reference": "k11-52544-band256-tomocupy-fourierrec-pipeline-1xblackwell",
+  "relative_l2": 0.008941053183614718,
+  "max_abs": 1.894710658234544e-05,
+  "job": "job-044"
+ },
+ "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino32-8xblackwell": {
+  "reference": "k11-52544-band256-tomocupy-fourierrec-pipeline-8xblackwell",
+  "relative_l2": 0.008941053401415582,
+  "max_abs": 1.8946891941595823e-05,
+  "job": "job-044"
+ },
+ "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino8-1xblackwell": {
+  "reference": "k11-52544-band256-tomocupy-fourierrec-pipeline-1xblackwell",
+  "relative_l2": 1.9466346075127897e-07,
+  "max_abs": 5.820766091346741e-10,
+  "job": "job-044"
+ },
+ "k11-52544-band256-tomocupy-fourierrec-pipeline-nsino8-1xv100s": {
+  "reference": "k11-52544-band256-tomocupy-fourierrec-pipeline-1xv100s",
+  "relative_l2": 1.5591142227295324e-07,
+  "max_abs": 4.665707820095122e-10,
+  "job": "job-043"
+ },
+ "k11-52544-band256-tomocupy-linerec-pipeline-1xblackwell": {
+  "reference": "k11-52544-band256-tomocupy-linerec-pipeline-1xblackwell",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-044"
+ },
+ "k11-52544-band256-tomocupy-linerec-pipeline-1xv100s": {
+  "reference": "k11-52544-band256-tomocupy-linerec-pipeline-1xv100s",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-043"
+ },
+ "k11-52544-band256-tomocupy-linerec-pipeline-4xv100s": {
+  "reference": "k11-52544-band256-tomocupy-linerec-pipeline-4xv100s",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-043"
+ },
+ "k11-52544-band256-tomocupy-linerec-pipeline-8xblackwell": {
+  "reference": "k11-52544-band256-tomocupy-linerec-pipeline-8xblackwell",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-044"
+ },
+ "k11-52544-band256-tomocupy-linerec-pipeline-nsino16-1xblackwell": {
+  "reference": "k11-52544-band256-tomocupy-linerec-pipeline-1xblackwell",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-044"
+ },
+ "k11-52544-band256-tomocupy-linerec-pipeline-nsino16-1xv100s": {
+  "reference": "k11-52544-band256-tomocupy-linerec-pipeline-1xv100s",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-043"
+ },
+ "k11-52544-band256-tomocupy-linerec-pipeline-nsino16-4xv100s": {
+  "reference": "k11-52544-band256-tomocupy-linerec-pipeline-4xv100s",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-043"
+ },
+ "k11-52544-band256-tomocupy-linerec-pipeline-nsino16-8xblackwell": {
+  "reference": "k11-52544-band256-tomocupy-linerec-pipeline-8xblackwell",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-044"
+ },
+ "k11-52544-band256-tomocupy-linerec-pipeline-nsino32-1xblackwell": {
+  "reference": "k11-52544-band256-tomocupy-linerec-pipeline-1xblackwell",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-044"
+ },
+ "k11-52544-band256-tomocupy-linerec-pipeline-nsino32-8xblackwell": {
+  "reference": "k11-52544-band256-tomocupy-linerec-pipeline-8xblackwell",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-044"
+ },
+ "k11-52544-band256-tomocupy-linerec-pipeline-nsino8-1xblackwell": {
+  "reference": "k11-52544-band256-tomocupy-linerec-pipeline-1xblackwell",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-044"
+ },
+ "k11-52544-band256-tomocupy-linerec-pipeline-nsino8-1xv100s": {
+  "reference": "k11-52544-band256-tomocupy-linerec-pipeline-1xv100s",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-043"
+ },
+ "k11-52544-band256-tomojax-fourier-pipeline-1xblackwell": {
+  "reference": "k11-52544-band256-tomojax-fourier-pipeline-1xblackwell",
+  "relative_l2": 1.0709615449408399e-07,
+  "max_abs": 6.984919309616089e-10,
+  "job": "job-044"
+ },
+ "k11-52544-band256-tomojax-fourier-pipeline-1xv100s": {
+  "reference": "k11-52544-band256-tomojax-fourier-pipeline-1xv100s",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-043"
+ },
+ "k11-52544-band256-tomojax-fourier-pipeline-4xv100s": {
+  "reference": "k11-52544-band256-tomojax-fourier-pipeline-4xv100s",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-043"
+ },
+ "k11-52544-band256-tomojax-fourier-pipeline-8xblackwell": {
+  "reference": "k11-52544-band256-tomojax-fourier-pipeline-8xblackwell",
+  "relative_l2": 1.0687689405060349e-07,
+  "max_abs": 6.984919309616089e-10,
+  "job": "job-044"
+ },
+ "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xblackwell": {
+  "reference": "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xblackwell",
+  "relative_l2": 1.025453524885399e-07,
+  "max_abs": 6.984919309616089e-10,
+  "job": "job-044"
+ },
+ "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xv100s": {
+  "reference": "k11-52544-band256-tomojax-fourier-ramp-pipeline-1xv100s",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-043"
+ },
+ "k11-52544-band256-tomojax-fourier-ramp-pipeline-4xv100s": {
+  "reference": "k11-52544-band256-tomojax-fourier-ramp-pipeline-4xv100s",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-043"
+ },
+ "k11-52544-band256-tomojax-fourier-ramp-pipeline-8xblackwell": {
+  "reference": "k11-52544-band256-tomojax-fourier-ramp-pipeline-8xblackwell",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-044"
+ },
+ "k11-52544-full-httomo-lprec-pipeline-8xblackwell": {
+  "reference": "k11-52544-full-httomo-lprec-pipeline-1xblackwell",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-044"
+ },
+ "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino16-1xv100s": {
+  "reference": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-1xv100s",
+  "relative_l2": 9.840251477518745e-06,
+  "max_abs": 2.7881469577550888e-08,
+  "job": "job-043"
+ },
+ "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-nsino16-4xv100s": {
+  "reference": "k11-52544-full-tomocupy-fourierrec-parzen-pipeline-4xv100s",
+  "relative_l2": 9.083231989437906e-06,
+  "max_abs": 2.584420144557953e-08,
+  "job": "job-043"
+ },
+ "k11-52544-full-tomocupy-fourierrec-pipeline-1xblackwell": {
+  "reference": "k11-52544-full-tomocupy-fourierrec-pipeline-1xblackwell",
+  "relative_l2": 2.1724805306447254e-07,
+  "max_abs": 6.129994289949536e-10,
+  "job": "job-044"
+ },
+ "k11-52544-full-tomocupy-fourierrec-pipeline-1xv100s": {
+  "reference": "k11-52544-full-tomocupy-fourierrec-pipeline-1xv100s",
+  "relative_l2": 1.562034587581128e-07,
+  "max_abs": 5.056790541857481e-10,
+  "job": "job-043"
+ },
+ "k11-52544-full-tomocupy-fourierrec-pipeline-4xv100s": {
+  "reference": "k11-52544-full-tomocupy-fourierrec-pipeline-4xv100s",
+  "relative_l2": 1.630079652707543e-07,
+  "max_abs": 5.093170329928398e-10,
+  "job": "job-043"
+ },
+ "k11-52544-full-tomocupy-fourierrec-pipeline-8xblackwell": {
+  "reference": "k11-52544-full-tomocupy-fourierrec-pipeline-8xblackwell",
+  "relative_l2": 2.0262875775087634e-07,
+  "max_abs": 6.912159733474255e-10,
+  "job": "job-044"
+ },
+ "k11-52544-full-tomocupy-fourierrec-pipeline-nsino16-1xblackwell": {
+  "reference": "k11-52544-full-tomocupy-fourierrec-pipeline-1xblackwell",
+  "relative_l2": 0.008980014787923072,
+  "max_abs": 2.699415199458599e-05,
+  "job": "job-044"
+ },
+ "k11-52544-full-tomocupy-fourierrec-pipeline-nsino16-1xv100s": {
+  "reference": "k11-52544-full-tomocupy-fourierrec-pipeline-1xv100s",
+  "relative_l2": 0.008980020780348012,
+  "max_abs": 2.699415199458599e-05,
+  "job": "job-043"
+ },
+ "k11-52544-full-tomocupy-fourierrec-pipeline-nsino16-4xv100s": {
+  "reference": "k11-52544-full-tomocupy-fourierrec-pipeline-4xv100s",
+  "relative_l2": 0.008970411571104396,
+  "max_abs": 3.117416054010391e-05,
+  "job": "job-043"
+ },
+ "k11-52544-full-tomocupy-fourierrec-pipeline-nsino16-8xblackwell": {
+  "reference": "k11-52544-full-tomocupy-fourierrec-pipeline-8xblackwell",
+  "relative_l2": 0.00897040963761693,
+  "max_abs": 3.1174393370747566e-05,
+  "job": "job-044"
+ },
+ "k11-52544-full-tomocupy-fourierrec-pipeline-nsino32-1xblackwell": {
+  "reference": "k11-52544-full-tomocupy-fourierrec-pipeline-1xblackwell",
+  "relative_l2": 0.008845003062503798,
+  "max_abs": 1.9540137145668268e-05,
+  "job": "job-044"
+ },
+ "k11-52544-full-tomocupy-fourierrec-pipeline-nsino32-8xblackwell": {
+  "reference": "k11-52544-full-tomocupy-fourierrec-pipeline-8xblackwell",
+  "relative_l2": 0.008941052753376932,
+  "max_abs": 1.894728120532818e-05,
+  "job": "job-044"
+ },
+ "k11-52544-full-tomocupy-linerec-pipeline-1xblackwell": {
+  "reference": "k11-52544-full-tomocupy-linerec-pipeline-1xblackwell",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-044"
+ },
+ "k11-52544-full-tomocupy-linerec-pipeline-1xv100s": {
+  "reference": "k11-52544-full-tomocupy-linerec-pipeline-1xv100s",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-043"
+ },
+ "k11-52544-full-tomocupy-linerec-pipeline-4xv100s": {
+  "reference": "k11-52544-full-tomocupy-linerec-pipeline-4xv100s",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-043"
+ },
+ "k11-52544-full-tomocupy-linerec-pipeline-8xblackwell": {
+  "reference": "k11-52544-full-tomocupy-linerec-pipeline-8xblackwell",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-044"
+ },
+ "k11-52544-full-tomocupy-linerec-pipeline-nsino16-1xblackwell": {
+  "reference": "k11-52544-full-tomocupy-linerec-pipeline-1xblackwell",
+  "relative_l2": 1.6778000806644268e-07,
+  "max_abs": 8.149072527885437e-10,
+  "job": "job-044"
+ },
+ "k11-52544-full-tomocupy-linerec-pipeline-nsino16-1xv100s": {
+  "reference": "k11-52544-full-tomocupy-linerec-pipeline-1xv100s",
+  "relative_l2": 1.6799969314130182e-07,
+  "max_abs": 6.984919309616089e-10,
+  "job": "job-043"
+ },
+ "k11-52544-full-tomocupy-linerec-pipeline-nsino16-4xv100s": {
+  "reference": "k11-52544-full-tomocupy-linerec-pipeline-4xv100s",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-043"
+ },
+ "k11-52544-full-tomocupy-linerec-pipeline-nsino16-8xblackwell": {
+  "reference": "k11-52544-full-tomocupy-linerec-pipeline-8xblackwell",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-044"
+ },
+ "k11-52544-full-tomocupy-linerec-pipeline-nsino32-1xblackwell": {
+  "reference": "k11-52544-full-tomocupy-linerec-pipeline-1xblackwell",
+  "relative_l2": 1.6778000806644268e-07,
+  "max_abs": 8.149072527885437e-10,
+  "job": "job-044"
+ },
+ "k11-52544-full-tomocupy-linerec-pipeline-nsino32-8xblackwell": {
+  "reference": "k11-52544-full-tomocupy-linerec-pipeline-8xblackwell",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-044"
+ },
+ "k11-52544-full-tomojax-fourier-pipeline-1xblackwell": {
+  "reference": "k11-52544-full-tomojax-fourier-pipeline-1xblackwell",
+  "relative_l2": 7.959865836372794e-08,
+  "max_abs": 6.984919309616089e-10,
+  "job": "job-044"
+ },
+ "k11-52544-full-tomojax-fourier-pipeline-1xv100s": {
+  "reference": "k11-52544-full-tomojax-fourier-pipeline-1xv100s",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-043"
+ },
+ "k11-52544-full-tomojax-fourier-pipeline-4xv100s": {
+  "reference": "k11-52544-full-tomojax-fourier-pipeline-4xv100s",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-043"
+ },
+ "k11-52544-full-tomojax-fourier-pipeline-8xblackwell": {
+  "reference": "k11-52544-full-tomojax-fourier-pipeline-8xblackwell",
+  "relative_l2": 1.0690830316550551e-07,
+  "max_abs": 6.984919309616089e-10,
+  "job": "job-044"
+ },
+ "k11-52544-full-tomojax-fourier-ramp-pipeline-1xblackwell": {
+  "reference": "k11-52544-full-tomojax-fourier-ramp-pipeline-1xblackwell",
+  "relative_l2": 1.0241215135117839e-07,
+  "max_abs": 6.984919309616089e-10,
+  "job": "job-044"
+ },
+ "k11-52544-full-tomojax-fourier-ramp-pipeline-1xv100s": {
+  "reference": "k11-52544-full-tomojax-fourier-ramp-pipeline-1xv100s",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-043"
+ },
+ "k11-52544-full-tomojax-fourier-ramp-pipeline-4xv100s": {
+  "reference": "k11-52544-full-tomojax-fourier-ramp-pipeline-4xv100s",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-043"
+ },
+ "k11-52544-full-tomojax-fourier-ramp-pipeline-8xblackwell": {
+  "reference": "k11-52544-full-tomojax-fourier-ramp-pipeline-8xblackwell",
+  "relative_l2": 0.0,
+  "max_abs": 0.0,
+  "job": "job-044"
+ }
+}
