@@ -55,7 +55,7 @@ def parallel(case, stride, rings, align):
 
 
 def walnut(stride, calibrated, size):
-    # The upstream importer applies FIPS portrait readout and reverse view order.
+    # The upstream importer applies CWI FleX-ray portrait readout and reverse view order.
     sys.path.insert(0, str(CHECKOUT / "examples"))
     from _walnut import COLUMNS, ROWS, VIEWS, load_orbit
 

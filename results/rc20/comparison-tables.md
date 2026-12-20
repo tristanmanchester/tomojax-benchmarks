@@ -173,10 +173,10 @@ At the tightest shared error (0.07488), the measured curves give:
 | CIL, relaxation 1.75 | 2558 |
 | CIL, default (1) | target not reached |
 
-### FIPS Walnut 1, three orbits
+### CWI Walnut 1, three orbits
 
 
-**FDK, FIPS Walnut 1, three orbits**
+**FDK, CWI Walnut 1, three orbits**
 
 | Library | Warm (s) | First call in a fresh process (s) | Peak GPU (GiB) | Error |
 |---|---:|---:|---:|---:|
@@ -184,7 +184,7 @@ At the tightest shared error (0.07488), the measured curves give:
 | ASTRA | 4 | 4.12 | 3.32 | 0.1021 |
 | LEAP | 3.01 | 3.12 | 3.3 | 0.08641 |
 
-**CGLS, FIPS Walnut 1, three orbits**
+**CGLS, CWI Walnut 1, three orbits**
 
 | Library | 20 iterations (s), median [runs] | Peak GPU (GiB) | Error at 20 | Lowest error on the curve (iterations) |
 |---|---:|---:|---:|---:|
@@ -194,7 +194,7 @@ At the tightest shared error (0.07488), the measured curves give:
 | LEAP | 163 [3] | 2.05 | 0.04138 | 0.04138 (20) |
 | CIL | 79.3 [3] | 3.32 | 0.09431 | 0.03289 (40) |
 
-**SIRT (nonnegative), FIPS Walnut 1, three orbits**
+**SIRT (nonnegative), CWI Walnut 1, three orbits**
 
 | Library and relaxation | 50 iterations (s), median [runs] | Peak GPU (GiB) | Error at 50 | Lowest error on the curve (iterations) |
 |---|---:|---:|---:|---:|
@@ -207,9 +207,9 @@ At the tightest shared error (0.07488), the measured curves give:
 | CIL, relaxation 1.75 | 206 [3] | 3.32 | 0.1555 | 0.05406 (200) |
 | CIL, default (1) | 199 [3] | 3.32 | 0.2222 | 0.08802 (200) |
 
-TomoJAX with default settings (FIPS Walnut 1, three orbits), warm where available: CGLS 0.04024 after 64 iterations (held_out_prediction) in 114.0 s; SIRT 0.03733 after 50 iterations (iteration_limit) in 148.9 s
+TomoJAX with default settings (CWI Walnut 1, three orbits), warm where available: CGLS 0.04024 after 64 iterations (held_out_prediction) in 114.0 s; SIRT 0.03733 after 50 iterations (iteration_limit) in 148.9 s
 
-**CGLS at equal error, FIPS Walnut 1, three orbits: time to reach 0.05 (the highest of the libraries' lowest errors)**
+**CGLS at equal error, CWI Walnut 1, three orbits: time to reach 0.05 (the highest of the libraries' lowest errors)**
 
 | Library | Iterations to reach it | Time (s) | Against TomoJAX |
 |---|---:|---:|---:|
@@ -219,7 +219,7 @@ TomoJAX with default settings (FIPS Walnut 1, three orbits), warm where availabl
 | LEAP | 18 | 146 | 2.50× |
 | TIGRE | 30 | 171 | 2.94× |
 
-**SIRT at equal error, FIPS Walnut 1, three orbits: time to reach 0.1238 (the highest of the libraries' lowest errors)**
+**SIRT at equal error, CWI Walnut 1, three orbits: time to reach 0.1238 (the highest of the libraries' lowest errors)**
 
 | Library | Iterations to reach it | Time (s) | Against TomoJAX |
 |---|---:|---:|---:|

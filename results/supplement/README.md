@@ -53,7 +53,7 @@ Agreement with Savu on the saved mask, with Savu as reference. No detector data 
 | TomoJAX · FBP | 0.0426 | 0.9863 | 9.8468e-05 |
 | TomoJAX · Fourier | 0.0760 | 0.9565 | 0.00017551 |
 
-## FIPS walnut collection
+## CWI walnut collection
 
 The median absolute height error of the 84 non-anchor orbits is 0.19 voxels at 0.1 mm per voxel. Two download failures preceded successful retries. All 42 specimens enter the medians, including Walnut 41.
 
@@ -69,3 +69,13 @@ The median absolute height error of the 84 non-anchor orbits is 0.19 voxels at 0
 | Calibrated | 0.157 | 1.415 |
 
 ![All 42 specimens with fitted heights and reconstruction errors including the Walnut 41 outlier](walnuts.png)
+## Antikythera Mechanism Fragment A6
+
+Public laboratory cone-beam scan (10.7910/DVN/UCXZWU, CC BY) reconstructed on one NVIDIA GeForce RTX 4070 Laptop GPU (8 GB) with TomoJAX 1.0.0 (25edfc769).
+
+| Check | Result |
+|---|---|
+| Native 2,048³ out-of-core FDK (16 × 128-slice slabs) | 995.48 s (16.6 min); half-scan correlation 0.937 at depth 288 |
+| 512³ CGLS (68 withheld views) | Rel. L2 0.2248 -> 0.1323 (16 iters) |
+| 6-DOF alignment (296 withheld views, 20 native sections) | Edge error improved on 241/296 views; alternating-view corr. improved on 18/20 sections |
+

@@ -27,7 +27,7 @@ The fastest setting can change image quality. On K11 the Parzen window reduced n
 - [K11 runs](results/rc20/speed-tables.md) include file access and durable output. Where a library needed row-chunked input, preparing a fresh scan took another 96 seconds.
 - [Cone beam and laminography](results/rc20/comparison-tables.md) separate first calls, warm calls and time to a common error. TomoJAX lost all three first-call FDK comparisons.
 - [Centre finding](results/rc20/heldout.md) separates planted axes from known crop shifts. [Alignment and autograd](results/rc20/pose-and-torch.md) pair timings with errors.
-- [Failed launches](results/rc20/failed-cases.md) include unsuccessful settings and retries. [Additional experiments](results/supplement/README.md) cover long CGLS runs, Fourier response, half-acquisition, I13 and all 42 FIPS walnuts.
+- [Failed launches](results/rc20/failed-cases.md) include unsuccessful settings and retries. [Additional experiments](results/supplement/README.md) cover long CGLS runs, Fourier response, half-acquisition, I13, all 42 CWI walnuts and the Antikythera Mechanism Fragment A6 case study.
 
 ## Citation and reuse
 

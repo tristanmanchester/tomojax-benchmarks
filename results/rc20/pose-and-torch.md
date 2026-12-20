@@ -11,7 +11,7 @@ Times start with the scan decoded. Each native-pitch fit ran in a fresh process 
 
 On the K11 ruby sphere the fitted tilt was -35.1943° and the center correction was 2.8930 native pixels. The independent track gave −35.3102° and +2.659 px.
 
-On FIPS Walnut 1 the first fit took 313.0 s and the median of two warm fits was 291.9 s. With orbit 1 fixed the recovered heights were -0.385 and -0.753 mm, against -0.397 and -0.794 mm in the authors’ corrected geometry.
+On CWI Walnut 1 the first fit took 313.0 s and the median of two warm fits was 291.9 s. With orbit 1 fixed the recovered heights were -0.385 and -0.753 mm, against -0.397 and -0.794 mm in the authors’ corrected geometry.
 
 ### Translation-only twin
 

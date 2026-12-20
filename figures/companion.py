@@ -164,7 +164,7 @@ def geometry():
 
 
 def walnuts():
-    print("## FIPS walnut collection\n")
+    print("## CWI walnut collection\n")
     records = sorted(
         (r for r in read("walnuts/collection.json") if "error" not in r),
         key=lambda r: r["walnut"],
@@ -223,8 +223,45 @@ def walnuts():
     )
 
 
+def antikythera():
+    print("## Antikythera Mechanism Fragment A6\n")
+    s = read("antikythera/summary.json")
+    slabs = [
+        float(line.split()[3])
+        for line in (ROOT / "antikythera/slabs.tsv").read_text().splitlines()
+        if line.strip()
+    ]
+    assert len(slabs) == s["native_fdk"]["slab_count"]
+    assert abs(sum(slabs) - s["native_fdk"]["summed_section_seconds"]) < 0.02
+    fdk = s["native_fdk"]
+    cgls = s["survey_cgls_512"]
+    pose = s["pose6_alignment"]
+    print(
+        f"Public laboratory cone-beam scan ({s['source_doi']}, {s['source_license']}) reconstructed on one {s['software']['gpu']} "
+        f"with TomoJAX {s['software']['tomojax_version']} ({s['software']['commit']}).\n"
+    )
+    table(
+        ["Check", "Result"],
+        [
+            [
+                "Native 2,048³ out-of-core FDK (16 × 128-slice slabs)",
+                f"{sum(slabs):.2f} s ({sum(slabs) / 60:.1f} min); half-scan correlation {fdk['half_scan_correlation_depth_288']:.3f} at depth 288",
+            ],
+            [
+                "512³ CGLS (68 withheld views)",
+                f"Rel. L2 {cgls['withheld_relative_l2']['fdk_init']:.4f} -> {cgls['withheld_relative_l2']['cgls_16']:.4f} (16 iters)",
+            ],
+            [
+                "6-DOF alignment (296 withheld views, 20 native sections)",
+                f"Edge error improved on {pose['withheld_edge_views_improved_vs_local']}/{pose['withheld_views']} views; alternating-view corr. improved on {pose['native_sections_improved_vs_local']}/{pose['native_sections_checked']} sections",
+            ],
+        ],
+    )
+
+
 if __name__ == "__main__":
     print("# Additional numerical results\n")
     convergence()
     geometry()
     walnuts()
+    antikythera()

@@ -341,7 +341,7 @@ def tv():
 
 
 if __name__ == "__main__":
-    cases = [("cone512", "512³ circular cone"), ("cone1024", "1024³ circular cone"), ("walnut", "FIPS Walnut 1, three orbits"),
+    cases = [("cone512", "512³ circular cone"), ("cone1024", "1024³ circular cone"), ("walnut", "CWI Walnut 1, three orbits"),
              ("lamino512", "512 × 512 × 128 laminography"), ("lamino1024", "1024 × 1024 × 256 laminography")]
     for case, title in cases:
         if not (R / case).exists():

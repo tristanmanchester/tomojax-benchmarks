@@ -1,0 +1,61 @@
+{
+  "dataset": "Antikythera Mechanism Fragment A, scan A6",
+  "source_doi": "10.7910/DVN/UCXZWU",
+  "source_license": "CC BY",
+  "credit": "X-ray data courtesy X-Tek Systems Ltd (now Nikon Metrology), 2005; archived by Adam Gibson on Harvard Dataverse (Pakzad et al., PLOS ONE 2018, doi:10.1371/journal.pone.0207430).",
+  "software": {
+    "tomojax_version": "1.0.0",
+    "commit": "25edfc769",
+    "dates": ["2026-12-18", "2026-12-19"],
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU (8 GB)"
+  },
+  "input": {
+    "archive_frames": 2982,
+    "discarded_placeholder_frames": 26,
+    "usable_projections": 2956,
+    "detector_shape": [2048, 2048]
+  },
+  "native_fdk": {
+    "volume_shape": [2048, 2048, 2048],
+    "dtype": "float32",
+    "volume_bytes": 34359738368,
+    "slab_slices": 128,
+    "slab_count": 16,
+    "summed_section_seconds": 995.48,
+    "interleaved_half_views": 1478,
+    "half_scan_correlation_depth_288": 0.937
+  },
+  "survey_cgls_512": {
+    "volume_shape": [512, 512, 512],
+    "detector_binning": 4,
+    "fitted_views": 739,
+    "withheld_views": 68,
+    "withheld_relative_l2": {
+      "fdk_init": 0.2248,
+      "cgls_8": 0.1423,
+      "cgls_16": 0.1323
+    }
+  },
+  "pose6_alignment": {
+    "global_detector_roll_deg": -0.156,
+    "residual_center_shift_rms_px": {
+      "horizontal": 0.2176329,
+      "vertical": 0.11840005
+    },
+    "rotation_vector_rms_deg": [0.01210705, 0.01086431, 0.02176105],
+    "withheld_views": 296,
+    "withheld_edge_relative_l2": {
+      "calibrated": 0.42508833,
+      "earlier_local_shifts": 0.42398826,
+      "six_axis_update_3": 0.42244335
+    },
+    "withheld_edge_views_improved_vs_local": 241,
+    "native_sections_checked": 20,
+    "native_alternating_correlation": {
+      "calibrated": 0.496335355,
+      "earlier_local_shifts": 0.499900628,
+      "six_axis_fit": 0.500895133
+    },
+    "native_sections_improved_vs_local": 18
+  }
+}

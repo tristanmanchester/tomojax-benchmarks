@@ -30,7 +30,7 @@ w = read(J / "align/walnut-rc20.json")
 warm = median(r["seconds"] for r in w["rows"] if not r["cold"])
 a, b = w["orbit_heights_mm"][1:]
 x, y = w["authors_heights_mm"][1:]
-print(f"On FIPS Walnut 1 the first fit took {w['rows'][0]['seconds']:.1f} s and the median of two warm fits was {warm:.1f} s. With orbit 1 fixed the recovered heights were {a:.3f} and {b:.3f} mm, against {x:.3f} and {y:.3f} mm in the authors’ corrected geometry.\n")
+print(f"On CWI Walnut 1 the first fit took {w['rows'][0]['seconds']:.1f} s and the median of two warm fits was {warm:.1f} s. With orbit 1 fixed the recovered heights were {a:.3f} and {b:.3f} mm, against {x:.3f} and {y:.3f} mm in the authors’ corrected geometry.\n")
 
 print("### Translation-only twin\n")
 print("The 720-view, 256 × 256 twin has known per-view drift, slips and jitter. Times cover alignment in TomoJAX on one V100S or TomoPy on 20 CPU cores, within the same allocation. Both signs of the TomoPy shifts were scored and the lower landmark RMS is shown.\n")
